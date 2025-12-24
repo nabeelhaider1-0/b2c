@@ -1,0 +1,17 @@
+.visaBGTopLeft {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 10%;
+  left: 0%;
+}
+
+@media (max-width: 600px) {
+  .visaBGTopLeft {
+    width: 6vh !important;
+    height: auto !important;
+    position: absolute;
+    top: 13%;
+    left: 0%;
+  }
+}

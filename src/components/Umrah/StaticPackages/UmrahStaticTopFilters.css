@@ -1,0 +1,13 @@
+.umrahSortbyName {
+  width: 16vw;
+}
+.umrahSortOptions {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .umrahSortbyName {
+    width: 16vh;
+  }
+}

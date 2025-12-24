@@ -1,0 +1,100 @@
+.umrahStaticPackagesIternerary {
+  width: 100%;
+  margin: 2vw 0;
+}
+
+.umrahStaticPackagesIterneraryTitle {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+  margin-bottom: 2vw;
+}
+
+.umrahStaticPackagesIterneraryDayMain {
+  margin-bottom: 1.2vw;
+}
+
+.umrahStaticPackagesIterneraryDayMainTitle {
+  font-weight: 500;
+  font-size: 1.2vw;
+  line-height: 100%;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+.umrahStaticPackagesIterneraryStepsRow {
+  display: flex;
+  flex-wrap: wrap; /* responsive */
+  gap: 2vw; /* spacing between steps */
+  margin: 1.5vw 0vw;
+}
+
+.umrahStaticPackagesIterneraryStep {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.umrahStaticPackagesIterneraryTickIcon {
+  width: 1.3vw;
+  height: auto;
+}
+
+.umrahStaticPackagesIterneraryTickIconText {
+  font-weight: 400;
+  font-size: 1vw;
+  line-height: 1.4vw;
+  color: #000000;
+}
+@media (max-width: 600px) {
+  .umrahStaticPackagesIternerary {
+    margin: 2vh 0;
+  }
+  .umrahStaticPackagesIterneraryTitle {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #343434;
+    margin-bottom: 2vh;
+  }
+
+  .umrahStaticPackagesIterneraryDayMain {
+    margin-bottom: 1.2vh;
+  }
+
+  .umrahStaticPackagesIterneraryDayMainTitle {
+    font-weight: 500;
+    font-size: 1.2vh;
+    line-height: 100%;
+    color: #343434;
+    margin-bottom: 1vh;
+  }
+
+  .umrahStaticPackagesIterneraryStepsRow {
+    display: flex;
+    flex-wrap: wrap; /* responsive */
+    gap: 2vh; /* spacing between steps */
+    margin: 1.5vh 0vh;
+  }
+
+  .umrahStaticPackagesIterneraryStep {
+    display: flex;
+    align-items: center;
+    gap: 0.5vh;
+  }
+
+  .umrahStaticPackagesIterneraryTickIcon {
+    width: 1.3vh;
+    height: auto;
+  }
+
+  .umrahStaticPackagesIterneraryTickIconText {
+    font-weight: 400;
+    font-size: 1vh;
+    line-height: 1.4vh;
+    color: #000000;
+  }
+}

@@ -1,0 +1,39 @@
+.entertainerPage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.refundDivPoints ul {
+  margin-top: 2vw !important;
+}
+
+.refundDivPoints ul li {
+  margin-top: 0.7vw !important;
+}
+
+.entertainerBGFlight {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 15%;
+  left: 0%;
+}
+
+.entertainerBGDelay {
+  width: 11vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 83%;
+  right: 0%;
+}
+
+@media (max-width: 600px) {
+  .entertainerBGFlight {
+    display: none;
+  }
+
+  .entertainerBGDelay {
+    display: none;
+  }
+}

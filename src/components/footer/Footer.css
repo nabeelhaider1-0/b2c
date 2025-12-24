@@ -1,0 +1,198 @@
+.footerPart2BG {
+  padding: 2vw 7vw;
+  background-color: #f7f7f7;
+}
+
+.contactLinks svg {
+  width: 90%;
+  margin-top: -7vw;
+}
+
+.socialmediaicon {
+  display: flex;
+  gap: 1vw;
+  margin-top: 2vw;
+}
+
+.socialmediaicon i {
+  color: #343434;
+  font-size: 1.4vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.socialmediaicon i:hover {
+  color: var(--primary-color);
+}
+.contactLinks {
+  width: 22% !important;
+}
+.contactLinks ul {
+  padding: 0;
+}
+
+.contactLinks li {
+  list-style: none;
+}
+
+.contactInfoInner {
+  display: flex;
+  align-items: normal;
+  gap: 0.5vw;
+  margin-bottom: 0.7vw;
+}
+
+.contactInfoInnerEmail {
+  width: 1.5vw;
+  height: 1.6vw;
+}
+.contactInfoInnerloc {
+  width: 3.5vw;
+  height: 1.8vw;
+}
+
+.contactInfoInnerPhone {
+  width: 1.4vw;
+  height: 1.4vw;
+}
+@media (min-width: 1020px) {
+  .contactLinks {
+    width: 22% !important;
+  }
+  .quickerFooter {
+    width: 11% !important;
+  }
+  .quickerFooterr {
+    width: 14% !important;
+  }
+}
+
+.quicklinks h2 {
+  color: #343434;
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 2vw;
+  word-wrap: break-word;
+}
+
+.quicklinks ul {
+  padding: 0;
+}
+
+.quicklinks li {
+  list-style: none;
+  color: #737373;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  word-wrap: break-word;
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 0.3vw;
+}
+
+.quicklinks a {
+  text-decoration: none;
+}
+
+.quicklinks li:hover {
+  color: var(--primary-color);
+}
+
+.footerpart3 {
+  background-color: #f7f7f7;
+  border-top: 0.1vw solid #a6a6a6;
+  padding: 1vw 7vw;
+  padding-right: 10vw;
+  color: #343434;
+}
+
+.footerPart3Left p {
+  font-size: 1vw;
+  font-weight: 400;
+  line-height: 1vw;
+  word-wrap: break-word;
+  margin-top: 0.9vw;
+}
+
+@media (max-width: 600px) {
+  .footerPart2BG {
+    padding: 2vh 2vh;
+  }
+  .contactLinks {
+    width: 100% !important;
+  }
+  .contactLinks svg {
+    width: 60%;
+    margin-top: -4vh;
+  }
+
+  .contactLinks ul {
+    padding: 0;
+  }
+
+  .socialmediaicon {
+    gap: 2vh;
+    margin-top: 2vh;
+  }
+
+  .socialmediaicon i {
+    font-size: 3vh;
+  }
+
+  .contactInfoInner {
+    display: flex;
+    align-items: center;
+    gap: 0.8vh;
+  }
+
+  .contactInfoInner li {
+    margin-top: 1vh;
+  }
+
+  .contactInfoInnerEmail {
+    width: 3vh;
+    height: 3vh;
+  }
+  .contactInfoInnerloc {
+    width: 8vh;
+    height: 5vh;
+  }
+
+  .contactInfoInnerPhone {
+    width: 3vh;
+    height: 3vh;
+  }
+
+  .quicklinks h2 {
+    font-size: 3vh;
+    font-weight: 600;
+    line-height: 3.5vh;
+  }
+
+  .quicklinks ul {
+    padding: 0;
+  }
+
+  .quicklinks li {
+    font-size: 2vh;
+    font-weight: 400;
+    line-height: 2.5vh;
+    margin-bottom: 0.3vh;
+  }
+
+  .quickcontactlinks li {
+    margin-bottom: 1vh;
+  }
+
+  .footerpart3 {
+    padding: 1vh 0vh;
+    padding-right: 2vh;
+  }
+
+  .footerPart3Left p {
+    font-size: 1.5vh;
+    font-weight: 400;
+    line-height: 1vh;
+    margin-top: 1.2vh;
+    text-align: center;
+  }
+}

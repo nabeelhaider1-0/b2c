@@ -1,0 +1,4096 @@
+{
+"Airline List":[
+ {
+  "Airlinename": "Gotlandsflyg",
+  "Airlinecode": 43
+ },
+ {
+  "Airlinename": "Blue Air",
+  "Airlinecode": "0B"
+ },
+ {
+  "Airlinename": "Vietnam Air Service Company",
+  "Airlinecode": "0V"
+ },
+ {
+  "Airlinename": "BH Air",
+  "Airlinecode": "1B"
+ },
+ {
+  "Airlinename": "Interlink Airlines",
+  "Airlinecode": "1D"
+ },
+ {
+  "Airlinename": "WEST AIR EXPRESS",
+  "Airlinecode": "1L"
+ },
+ {
+  "Airlinename": "Branson Air",
+  "Airlinecode": "1X"
+ },
+ {
+  "Airlinename": "Hahn Air",
+  "Airlinecode": "X1"
+ },
+ {
+  "Airlinename": "Deutsche Bahn",
+  "Airlinecode": "2A"
+ },
+ {
+  "Airlinename": "Albawings",
+  "Airlinecode": "2B"
+ },
+ {
+  "Airlinename": "SNCF",
+  "Airlinecode": "2C"
+ },
+ {
+  "Airlinename": "Eastern Airlines",
+  "Airlinecode": "2D"
+ },
+ {
+  "Airlinename": "Smokey Bay Air",
+  "Airlinecode": "2E"
+ },
+ {
+  "Airlinename": "Fair Aviation",
+  "Airlinecode": "2F"
+ },
+ {
+  "Airlinename": "Thalys International",
+  "Airlinecode": "2H"
+ },
+ {
+  "Airlinename": "Star Peru",
+  "Airlinecode": "2I"
+ },
+ {
+  "Airlinename": "Air Burkina",
+  "Airlinecode": "2J"
+ },
+ {
+  "Airlinename": "Avianca Ecuador",
+  "Airlinecode": "2K"
+ },
+ {
+  "Airlinename": "Helvetic Airways",
+  "Airlinecode": "2L"
+ },
+ {
+  "Airlinename": "Maya Island Air",
+  "Airlinecode": "2M"
+ },
+ {
+  "Airlinename": "Nextjet",
+  "Airlinecode": "2N"
+ },
+ {
+  "Airlinename": "Island Air",
+  "Airlinecode": "2O"
+ },
+ {
+  "Airlinename": "PAL Express",
+  "Airlinecode": "2P"
+ },
+ {
+  "Airlinename": "Air Cargo Carriers",
+  "Airlinecode": "2Q"
+ },
+ {
+  "Airlinename": "Via Rail",
+  "Airlinecode": "2R"
+ },
+ {
+  "Airlinename": "Air Carnival",
+  "Airlinecode": "2S"
+ },
+ {
+  "Airlinename": "Turbo Megha Air",
+  "Airlinecode": "2T"
+ },
+ {
+  "Airlinename": "Sun d'Or Airline",
+  "Airlinecode": "2U"
+ },
+ {
+  "Airlinename": "Amtrak",
+  "Airlinecode": "2V"
+ },
+ {
+  "Airlinename": "Welcome Air",
+  "Airlinecode": "2W"
+ },
+ {
+  "Airlinename": "Chu Kong Trans",
+  "Airlinecode": "3A"
+ },
+ {
+  "Airlinename": "Binter Cabo Ver",
+  "Airlinecode": "3B"
+ },
+ {
+  "Airlinename": "Air Chathams",
+  "Airlinecode": "3C"
+ },
+ {
+  "Airlinename": "Denim Air",
+  "Airlinecode": "3D"
+ },
+ {
+  "Airlinename": "Air Choice",
+  "Airlinecode": "3E"
+ },
+ {
+  "Airlinename": "Pacific Airways",
+  "Airlinecode": "3F"
+ },
+ {
+  "Airlinename": "Asia Cargo Express",
+  "Airlinecode": "3G"
+ },
+ {
+  "Airlinename": "Air Inuit",
+  "Airlinecode": "3H"
+ },
+ {
+  "Airlinename": "Jubba Airways Ltd",
+  "Airlinecode": "3J"
+ },
+ {
+  "Airlinename": "Jetstar Asia Air",
+  "Airlinecode": "3K"
+ },
+ {
+  "Airlinename": "InterSky",
+  "Airlinecode": "3L"
+ },
+ {
+  "Airlinename": "Silver Airways",
+  "Airlinecode": "3M"
+ },
+ {
+  "Airlinename": "Air Urga",
+  "Airlinecode": "3N"
+ },
+ {
+  "Airlinename": "Air Arabia",
+  "Airlinecode": "3O"
+ },
+ {
+  "Airlinename": "Air Philip",
+  "Airlinecode": "3P"
+ },
+ {
+  "Airlinename": "KC Intl Airlines",
+  "Airlinecode": "3Q"
+ },
+ {
+  "Airlinename": "Avior Regional",
+  "Airlinecode": "3R"
+ },
+ {
+  "Airlinename": "Air Antilles",
+  "Airlinecode": "3S"
+ },
+ {
+  "Airlinename": "Tarco Air",
+  "Airlinecode": "3T"
+ },
+ {
+  "Airlinename": "Sichuan Airlines",
+  "Airlinecode": "3U"
+ },
+ {
+  "Airlinename": "ASL Airlines Belgium",
+  "Airlinecode": "3V"
+ },
+ {
+  "Airlinename": "Premier Trans Aire",
+  "Airlinecode": "3X"
+ },
+ {
+  "Airlinename": "Uniways",
+  "Airlinecode": "3Y"
+ },
+ {
+  "Airlinename": "Travel Service Polska",
+  "Airlinecode": "3Z"
+ },
+ {
+  "Airlinename": "Aerodynamics",
+  "Airlinecode": "4A"
+ },
+ {
+  "Airlinename": "Boutique Air",
+  "Airlinecode": "4B"
+ },
+ {
+  "Airlinename": "LAN Colombia",
+  "Airlinecode": "4C"
+ },
+ {
+  "Airlinename": "Air Sinai",
+  "Airlinecode": "4D"
+ },
+ {
+  "Airlinename": "Tanana Air",
+  "Airlinecode": "4E"
+ },
+ {
+  "Airlinename": "Air City",
+  "Airlinecode": "4F"
+ },
+ {
+  "Airlinename": "Gazpromavia",
+  "Airlinecode": "4G"
+ },
+ {
+  "Airlinename": "United Airways Bangladesh",
+  "Airlinecode": "4H"
+ },
+ {
+  "Airlinename": "IHY Izmir",
+  "Airlinecode": "4I"
+ },
+ {
+  "Airlinename": "Flydamas Airline",
+  "Airlinecode": "4J"
+ },
+ {
+  "Airlinename": "Kenn Borek Air",
+  "Airlinecode": "4K"
+ },
+ {
+  "Airlinename": "Lineas Aereas Suramericanas",
+  "Airlinecode": "4L"
+ },
+ {
+  "Airlinename": "LATAM Argentina",
+  "Airlinecode": "4M"
+ },
+ {
+  "Airlinename": "Air North",
+  "Airlinecode": "4N"
+ },
+ {
+  "Airlinename": "Interjet",
+  "Airlinecode": "4O"
+ },
+ {
+  "Airlinename": "Regional Sky",
+  "Airlinecode": "4P"
+ },
+ {
+  "Airlinename": "Safi Airways",
+  "Airlinecode": "4Q"
+ },
+ {
+  "Airlinename": "Renfe Viajeros",
+  "Airlinecode": "4R"
+ },
+ {
+  "Airlinename": "Solar Cargo",
+  "Airlinecode": "4S"
+ },
+ {
+  "Airlinename": "Transwest Air",
+  "Airlinecode": "4T"
+ },
+ {
+  "Airlinename": "Germanwings",
+  "Airlinecode": "4U"
+ },
+ {
+  "Airlinename": "BVI Airways",
+  "Airlinecode": "4V"
+ },
+ {
+  "Airlinename": "Warbelows Air",
+  "Airlinecode": "4W"
+ },
+ {
+  "Airlinename": "Airbus Transport International",
+  "Airlinecode": "4Y"
+ },
+ {
+  "Airlinename": "South African Ai",
+  "Airlinecode": "4Z"
+ },
+ {
+  "Airlinename": "Alpine Aviation Inc.",
+  "Airlinecode": "5A"
+ },
+ {
+  "Airlinename": "Bassaka Air",
+  "Airlinecode": "5B"
+ },
+ {
+  "Airlinename": "Nature Air",
+  "Airlinecode": "5C"
+ },
+ {
+  "Airlinename": "Aeromexico Cnct",
+  "Airlinecode": "5D"
+ },
+ {
+  "Airlinename": "East Coast Flight Services, Inc",
+  "Airlinecode": "5E"
+ },
+ {
+  "Airlinename": "Fly One",
+  "Airlinecode": "5F"
+ },
+ {
+  "Airlinename": "Five Forty",
+  "Airlinecode": "5H"
+ },
+ {
+  "Airlinename": "CEBU Pacific Air",
+  "Airlinecode": "5J"
+ },
+ {
+  "Airlinename": "Hi Fly",
+  "Airlinecode": "5K"
+ },
+ {
+  "Airlinename": "Fly Salone",
+  "Airlinecode": "5L"
+ },
+ {
+  "Airlinename": "FlyMontserrat",
+  "Airlinecode": "5M"
+ },
+ {
+  "Airlinename": "Nordavia Airline",
+  "Airlinecode": "5N"
+ },
+ {
+  "Airlinename": "ASL Airlines",
+  "Airlinecode": "5O"
+ },
+ {
+  "Airlinename": "Small Planet Airlines GmbH",
+  "Airlinecode": "5P"
+ },
+ {
+  "Airlinename": "BQB Air",
+  "Airlinecode": "5Q"
+ },
+ {
+  "Airlinename": "Rutaca",
+  "Airlinecode": "5R"
+ },
+ {
+  "Airlinename": "Profesionales",
+  "Airlinecode": "5S"
+ },
+ {
+  "Airlinename": "Canadian North",
+  "Airlinecode": "5T"
+ },
+ {
+  "Airlinename": "TAG Airlines",
+  "Airlinecode": "5U"
+ },
+ {
+  "Airlinename": "Lviv Airlines",
+  "Airlinecode": "5V"
+ },
+ {
+  "Airlinename": "Speed Alliance",
+  "Airlinecode": "5W"
+ },
+ {
+  "Airlinename": "United Parcel Service Co.",
+  "Airlinecode": "5X"
+ },
+ {
+  "Airlinename": "Atlas Air",
+  "Airlinecode": "5Y"
+ },
+ {
+  "Airlinename": "Cemair",
+  "Airlinecode": "5Z"
+ },
+ {
+  "Airlinename": "Armenia Airways",
+  "Airlinecode": "6A"
+ },
+ {
+  "Airlinename": "TUIfly Nordic AB",
+  "Airlinecode": "6B"
+ },
+ {
+  "Airlinename": "Air Timor S. A.",
+  "Airlinecode": "6C"
+ },
+ {
+  "Airlinename": "Travel Service",
+  "Airlinecode": "6D"
+ },
+ {
+  "Airlinename": "IndiGo",
+  "Airlinecode": "6E"
+ },
+ {
+  "Airlinename": "Primera Air Nordic",
+  "Airlinecode": "6F"
+ },
+ {
+  "Airlinename": "Executive Express Aviation LLC",
+  "Airlinecode": "6G"
+ },
+ {
+  "Airlinename": "Israir",
+  "Airlinecode": "6H"
+ },
+ {
+  "Airlinename": "Solaseed",
+  "Airlinecode": "6J"
+ },
+ {
+  "Airlinename": "Kyrgyz TransAvia",
+  "Airlinecode": "6K"
+ },
+ {
+  "Airlinename": "Aklak Inc",
+  "Airlinecode": "6L"
+ },
+ {
+  "Airlinename": "Air Minas Linhas Aereas",
+  "Airlinecode": "6M"
+ },
+ {
+  "Airlinename": "Niger Airlines",
+  "Airlinecode": "6N"
+ },
+ {
+  "Airlinename": "Orbest",
+  "Airlinecode": "6O"
+ },
+ {
+  "Airlinename": "Gryphon Airlines",
+  "Airlinecode": "6P"
+ },
+ {
+  "Airlinename": "Cham Wings",
+  "Airlinecode": "6Q"
+ },
+ {
+  "Airlinename": "ALROSA Air Co.",
+  "Airlinecode": "6R"
+ },
+ {
+  "Airlinename": "Saudi Gulf Air",
+  "Airlinecode": "6S"
+ },
+ {
+  "Airlinename": "Air Mandalay",
+  "Airlinecode": "6T"
+ },
+ {
+  "Airlinename": "Unique Air",
+  "Airlinecode": "6U"
+ },
+ {
+  "Airlinename": "AVANZA",
+  "Airlinecode": "6V"
+ },
+ {
+  "Airlinename": "Saratov Airlines",
+  "Airlinecode": "6W"
+ },
+ {
+  "Airlinename": "SmartLynx Air",
+  "Airlinecode": "6Y"
+ },
+ {
+  "Airlinename": "Air Next",
+  "Airlinecode": "7A"
+ },
+ {
+  "Airlinename": "Fly Bluecrane",
+  "Airlinecode": "7B"
+ },
+ {
+  "Airlinename": "Jeju Air",
+  "Airlinecode": "7C"
+ },
+ {
+  "Airlinename": "Madagasikara Air",
+  "Airlinecode": "7D"
+ },
+ {
+  "Airlinename": "Sylt Air",
+  "Airlinecode": "7E"
+ },
+ {
+  "Airlinename": "First Air",
+  "Airlinecode": "7F"
+ },
+ {
+  "Airlinename": "Star Flyer",
+  "Airlinecode": "7G"
+ },
+ {
+  "Airlinename": "Corvus Airlines",
+  "Airlinecode": "7H"
+ },
+ {
+  "Airlinename": "Insel Air",
+  "Airlinecode": "7I"
+ },
+ {
+  "Airlinename": "Tajik Air",
+  "Airlinecode": "7J"
+ },
+ {
+  "Airlinename": "Kogalymavia",
+  "Airlinecode": "7K"
+ },
+ {
+  "Airlinename": "Silk Way West",
+  "Airlinecode": "7L"
+ },
+ {
+  "Airlinename": "Mayair, S.A. de C.V.",
+  "Airlinecode": "7M"
+ },
+ {
+  "Airlinename": "PAWA Dominicana",
+  "Airlinecode": "7N"
+ },
+ {
+  "Airlinename": "Air Panama",
+  "Airlinecode": "7P"
+ },
+ {
+  "Airlinename": "Elite Airways",
+  "Airlinecode": "7Q"
+ },
+ {
+  "Airlinename": "RusLine",
+  "Airlinecode": "7R"
+ },
+ {
+  "Airlinename": "Artic",
+  "Airlinecode": "7S"
+ },
+ {
+  "Airlinename": "Aero Express",
+  "Airlinecode": "7T"
+ },
+ {
+  "Airlinename": "Commercial Aviation Services, LLC",
+  "Airlinecode": "7U"
+ },
+ {
+  "Airlinename": "Federal Airlines",
+  "Airlinecode": "7V"
+ },
+ {
+  "Airlinename": "Wind Rose",
+  "Airlinecode": "7W"
+ },
+ {
+  "Airlinename": "Mann Yadanarpon Airlines",
+  "Airlinecode": "7Y"
+ },
+ {
+  "Airlinename": "Ameristar Air Cargo, Inc",
+  "Airlinecode": "7Z"
+ },
+ {
+  "Airlinename": "Atlas Blue",
+  "Airlinecode": "8A"
+ },
+ {
+  "Airlinename": "Cotai Ferry Co",
+  "Airlinecode": "8C"
+ },
+ {
+  "Airlinename": "STP Airways",
+  "Airlinecode": "8F"
+ },
+ {
+  "Airlinename": "ANGEL AIRLINES",
+  "Airlinecode": "8G"
+ },
+ {
+  "Airlinename": "Balkan Holidays",
+  "Airlinecode": "8H"
+ },
+ {
+  "Airlinename": "INSEL AIR ARUBA",
+  "Airlinecode": "8I"
+ },
+ {
+  "Airlinename": "Ecojet",
+  "Airlinecode": "8J"
+ },
+ {
+  "Airlinename": "K-Mile Air",
+  "Airlinecode": "8K"
+ },
+ {
+  "Airlinename": "Lucky Air",
+  "Airlinecode": "8L"
+ },
+ {
+  "Airlinename": "Myanmar Airways",
+  "Airlinecode": "8M"
+ },
+ {
+  "Airlinename": "Pacific Coastal",
+  "Airlinecode": "8P"
+ },
+ {
+  "Airlinename": "Onur Air",
+  "Airlinecode": "8Q"
+ },
+ {
+  "Airlinename": "Turbojet",
+  "Airlinecode": "8S"
+ },
+ {
+  "Airlinename": "Air Tindi",
+  "Airlinecode": "8T"
+ },
+ {
+  "Airlinename": "Afriqiyah",
+  "Airlinecode": "8U"
+ },
+ {
+  "Airlinename": "Pan Pacific Airlines",
+  "Airlinecode": "8Y"
+ },
+ {
+  "Airlinename": "Eaglexpress Air Charter",
+  "Airlinecode": "9A"
+ },
+ {
+  "Airlinename": "AccesRail",
+  "Airlinecode": "9B"
+ },
+ {
+  "Airlinename": "Spring Airlines",
+  "Airlinecode": "9C"
+ },
+ {
+  "Airlinename": "Toumai Air Tchad",
+  "Airlinecode": "9D"
+ },
+ {
+  "Airlinename": "Endeavor Air",
+  "Airlinecode": "9E"
+ },
+ {
+  "Airlinename": "Eurostar",
+  "Airlinecode": "9F"
+ },
+ {
+  "Airlinename": "Airport Express Rail",
+  "Airlinecode": "9G"
+ },
+ {
+  "Airlinename": "Changan Airlines",
+  "Airlinecode": "9H"
+ },
+ {
+  "Airlinename": "Dana Airlines",
+  "Airlinecode": "9J"
+ },
+ {
+  "Airlinename": "Cape Air",
+  "Airlinecode": "9K"
+ },
+ {
+  "Airlinename": "AirTanker Services Limited",
+  "Airlinecode": "9L"
+ },
+ {
+  "Airlinename": "Central Mtn Air",
+  "Airlinecode": "9M"
+ },
+ {
+  "Airlinename": "Tropic Air",
+  "Airlinecode": "9N"
+ },
+ {
+  "Airlinename": "Petra Airline",
+  "Airlinecode": "9P"
+ },
+ {
+  "Airlinename": "Caicos Express",
+  "Airlinecode": "9Q"
+ },
+ {
+  "Airlinename": "Satena",
+  "Airlinecode": "9R"
+ },
+ {
+  "Airlinename": "Southern Air Inc.",
+  "Airlinecode": "9S"
+ },
+ {
+  "Airlinename": "Travelspan",
+  "Airlinecode": "9T"
+ },
+ {
+  "Airlinename": "Air Moldova",
+  "Airlinecode": "9U"
+ },
+ {
+  "Airlinename": "Avior Airlines",
+  "Airlinecode": "9V"
+ },
+ {
+  "Airlinename": "Jet Airways",
+  "Airlinecode": "9W"
+ },
+ {
+  "Airlinename": "Southern Airways",
+  "Airlinecode": "9X"
+ },
+ {
+  "Airlinename": "AviancaArgentina",
+  "Airlinecode": "A0"
+ },
+ {
+  "Airlinename": "Astra Airlines",
+  "Airlinecode": "A2"
+ },
+ {
+  "Airlinename": "Aegean Air",
+  "Airlinecode": "A3"
+ },
+ {
+  "Airlinename": "Azimuth Airlines",
+  "Airlinecode": "A4"
+ },
+ {
+  "Airlinename": "HOP",
+  "Airlinecode": "A5"
+ },
+ {
+  "Airlinename": "Yunnan Hong Tu",
+  "Airlinecode": "A6"
+ },
+ {
+  "Airlinename": "Calafia Airlines",
+  "Airlinecode": "A7"
+ },
+ {
+  "Airlinename": "Benin Golf Air",
+  "Airlinecode": "A8"
+ },
+ {
+  "Airlinename": "Georgian Airways",
+  "Airlinecode": "A9"
+ },
+ {
+  "Airlinename": "American",
+  "Airlinecode": "AA"
+ },
+ {
+  "Airlinename": "Air Berlin",
+  "Airlinecode": "AB"
+ },
+ {
+  "Airlinename": "Air Canada",
+  "Airlinecode": "AC"
+ },
+ {
+  "Airlinename": "Azul Linhas",
+  "Airlinecode": "AD"
+ },
+ {
+  "Airlinename": "Mandarin Air",
+  "Airlinecode": "AE"
+ },
+ {
+  "Airlinename": "Air France",
+  "Airlinecode": "AF"
+ },
+ {
+  "Airlinename": "Aruba Airlines",
+  "Airlinecode": "AG"
+ },
+ {
+  "Airlinename": "Air Algerie",
+  "Airlinecode": "AH"
+ },
+ {
+  "Airlinename": "Air India",
+  "Airlinecode": "AI"
+ },
+ {
+  "Airlinename": "Aerocontractors",
+  "Airlinecode": "AJ"
+ },
+ {
+  "Airlinename": "AirAsia",
+  "Airlinecode": "AK"
+ },
+ {
+  "Airlinename": "Aeromexico",
+  "Airlinecode": "AM"
+ },
+ {
+  "Airlinename": "Advanced Air",
+  "Airlinecode": "AN"
+ },
+ {
+  "Airlinename": "Air Juan",
+  "Airlinecode": "AO"
+ },
+ {
+  "Airlinename": "AirOne S.P.A",
+  "Airlinecode": "AP"
+ },
+ {
+  "Airlinename": "9 Air",
+  "Airlinecode": "AQ"
+ },
+ {
+  "Airlinename": "Aerolineas Argen",
+  "Airlinecode": "AR"
+ },
+ {
+  "Airlinename": "Alaska Airlines",
+  "Airlinecode": "AS"
+ },
+ {
+  "Airlinename": "Royal Air Maroc",
+  "Airlinecode": "AT"
+ },
+ {
+  "Airlinename": "Austral Lineas",
+  "Airlinecode": "AU"
+ },
+ {
+  "Airlinename": "AVIANCA",
+  "Airlinecode": "AV"
+ },
+ {
+  "Airlinename": "Africa World Air",
+  "Airlinecode": "AW"
+ },
+ {
+  "Airlinename": "Trans States Air",
+  "Airlinecode": "AX"
+ },
+ {
+  "Airlinename": "Finnair",
+  "Airlinecode": "AY"
+ },
+ {
+  "Airlinename": "Alitalia",
+  "Airlinecode": "AZ"
+ },
+ {
+  "Airlinename": "La Compagnie",
+  "Airlinecode": "B0"
+ },
+ {
+  "Airlinename": "Belavia",
+  "Airlinecode": "B2"
+ },
+ {
+  "Airlinename": "Bhutan Airlines",
+  "Airlinecode": "B3"
+ },
+ {
+  "Airlinename": "ZanAir",
+  "Airlinecode": "B4"
+ },
+ {
+  "Airlinename": "East African Saf",
+  "Airlinecode": "B5"
+ },
+ {
+  "Airlinename": "JetBlue Airways",
+  "Airlinecode": "B6"
+ },
+ {
+  "Airlinename": "Uni Airways",
+  "Airlinecode": "B7"
+ },
+ {
+  "Airlinename": "Eritrean Air",
+  "Airlinecode": "B8"
+ },
+ {
+  "Airlinename": "Iran Airtour Air",
+  "Airlinecode": "B9"
+ },
+ {
+  "Airlinename": "British Airways",
+  "Airlinecode": "BA"
+ },
+ {
+  "Airlinename": "Seaborne",
+  "Airlinecode": "BB"
+ },
+ {
+  "Airlinename": "Skymark Airlines",
+  "Airlinecode": "BC"
+ },
+ {
+  "Airlinename": "Bayon Airlines",
+  "Airlinecode": "BD"
+ },
+ {
+  "Airlinename": "FlyBE",
+  "Airlinecode": "BE"
+ },
+ {
+  "Airlinename": "French Bee",
+  "Airlinecode": "BF"
+ },
+ {
+  "Airlinename": "Biman Bangladesh",
+  "Airlinecode": "BG"
+ },
+ {
+  "Airlinename": "Bismillah Airlines",
+  "Airlinecode": "BH"
+ },
+ {
+  "Airlinename": "Royal Brunei",
+  "Airlinecode": "BI"
+ },
+ {
+  "Airlinename": "Nouvelair Tunisi",
+  "Airlinecode": "BJ"
+ },
+ {
+  "Airlinename": "Okay Airways",
+  "Airlinecode": "BK"
+ },
+ {
+  "Airlinename": "Jetstar Pacific",
+  "Airlinecode": "BL"
+ },
+ {
+  "Airlinename": "British Midland",
+  "Airlinecode": "BM"
+ },
+ {
+  "Airlinename": "Air Inter Transport Co. Ltd",
+  "Airlinecode": "BN"
+ },
+ {
+  "Airlinename": "BB Airways PVT Ltd",
+  "Airlinecode": "BO"
+ },
+ {
+  "Airlinename": "Air Botswana",
+  "Airlinecode": "BP"
+ },
+ {
+  "Airlinename": "Aeromar Air",
+  "Airlinecode": "BQ"
+ },
+ {
+  "Airlinename": "EVA Airways",
+  "Airlinecode": "BR"
+ },
+ {
+  "Airlinename": "US Bangla",
+  "Airlinecode": "BS"
+ },
+ {
+  "Airlinename": "Air Baltic",
+  "Airlinecode": "BT"
+ },
+ {
+  "Airlinename": "CAA",
+  "Airlinecode": "BU"
+ },
+ {
+  "Airlinename": "Blue Panorama",
+  "Airlinecode": "BV"
+ },
+ {
+  "Airlinename": "Caribbean Air",
+  "Airlinecode": "BW"
+ },
+ {
+  "Airlinename": "Air Busan",
+  "Airlinecode": "BX"
+ },
+ {
+  "Airlinename": "Thomson Airways",
+  "Airlinecode": "BY"
+ },
+ {
+  "Airlinename": "Blue Bird Airway",
+  "Airlinecode": "BZ"
+ },
+ {
+  "Airlinename": "One Caribbean",
+  "Airlinecode": "C0"
+ },
+ {
+  "Airlinename": "CEIBA Intercon",
+  "Airlinecode": "C2"
+ },
+ {
+  "Airlinename": "Trade Air Ltd",
+  "Airlinecode": "C3"
+ },
+ {
+  "Airlinename": "Conquest Air Inc.",
+  "Airlinecode": "C4"
+ },
+ {
+  "Airlinename": "CommutAir",
+  "Airlinecode": "C5"
+ },
+ {
+  "Airlinename": "Canjet",
+  "Airlinecode": "C6"
+ },
+ {
+  "Airlinename": "Cinnamon Air",
+  "Airlinecode": "C7"
+ },
+ {
+  "Airlinename": "Cronus Airlines",
+  "Airlinecode": "C8"
+ },
+ {
+  "Airlinename": "Alphaland Inc",
+  "Airlinecode": "C9"
+ },
+ {
+  "Airlinename": "Air China",
+  "Airlinecode": "CA"
+ },
+ {
+  "Airlinename": "ScotAirways",
+  "Airlinecode": "CB"
+ },
+ {
+  "Airlinename": "CM Airlines",
+  "Airlinecode": "CC"
+ },
+ {
+  "Airlinename": "Alliance Air",
+  "Airlinecode": "CD"
+ },
+ {
+  "Airlinename": "Chalair",
+  "Airlinecode": "CE"
+ },
+ {
+  "Airlinename": "China Postal Airlines",
+  "Airlinecode": "CF"
+ },
+ {
+  "Airlinename": "PNG Air",
+  "Airlinecode": "CG"
+ },
+ {
+  "Airlinename": "Bemidji",
+  "Airlinecode": "CH"
+ },
+ {
+  "Airlinename": "China Airlines",
+  "Airlinecode": "CI"
+ },
+ {
+  "Airlinename": "BA City Flyer",
+  "Airlinecode": "CJ"
+ },
+ {
+  "Airlinename": "China Cargo Airlines",
+  "Airlinecode": "CK"
+ },
+ {
+  "Airlinename": "Lufthansa City",
+  "Airlinecode": "CL"
+ },
+ {
+  "Airlinename": "Copa Airlines",
+  "Airlinecode": "CM"
+ },
+ {
+  "Airlinename": "Grand China Air",
+  "Airlinecode": "CN"
+ },
+ {
+  "Airlinename": "Cobalt Aero",
+  "Airlinecode": "CO"
+ },
+ {
+  "Airlinename": "Compass Airlines",
+  "Airlinecode": "CP"
+ },
+ {
+  "Airlinename": "Coastal Aviation",
+  "Airlinecode": "CQ"
+ },
+ {
+  "Airlinename": "Comlux Aruba NV",
+  "Airlinecode": "CS"
+ },
+ {
+  "Airlinename": "Alitalia City",
+  "Airlinecode": "CT"
+ },
+ {
+  "Airlinename": "Cubana Airlines",
+  "Airlinecode": "CU"
+ },
+ {
+  "Airlinename": "Cargolux",
+  "Airlinecode": "CV"
+ },
+ {
+  "Airlinename": "Air Cargo Global",
+  "Airlinecode": "CW"
+ },
+ {
+  "Airlinename": "Cathay Pacific",
+  "Airlinecode": "CX"
+ },
+ {
+  "Airlinename": "Charlie Airlines",
+  "Airlinecode": "CY"
+ },
+ {
+  "Airlinename": "China Southern",
+  "Airlinecode": "CZ"
+ },
+ {
+  "Airlinename": "Direct Air & Tours",
+  "Airlinecode": "D1"
+ },
+ {
+  "Airlinename": "Severstal",
+  "Airlinecode": "D2"
+ },
+ {
+  "Airlinename": "Daallo Airlines",
+  "Airlinecode": "D3"
+ },
+ {
+  "Airlinename": "Dart Ltd",
+  "Airlinecode": "D4"
+ },
+ {
+  "Airlinename": "Dauair",
+  "Airlinecode": "D5"
+ },
+ {
+  "Airlinename": "Inter Air",
+  "Airlinecode": "D6"
+ },
+ {
+  "Airlinename": "AirAsia X",
+  "Airlinecode": "D7"
+ },
+ {
+  "Airlinename": "Norwegian",
+  "Airlinecode": "D8"
+ },
+ {
+  "Airlinename": "Dena Airways",
+  "Airlinecode": "D9"
+ },
+ {
+  "Airlinename": "Air Georgia",
+  "Airlinecode": "DA"
+ },
+ {
+  "Airlinename": "Maleth-Aero",
+  "Airlinecode": "DB"
+ },
+ {
+  "Airlinename": "Braathens Regional Airways",
+  "Airlinecode": "DC"
+ },
+ {
+  "Airlinename": "Nok Air",
+  "Airlinecode": "DD"
+ },
+ {
+  "Airlinename": "Condor",
+  "Airlinecode": "DE"
+ },
+ {
+  "Airlinename": "Condor Berlin",
+  "Airlinecode": "DF"
+ },
+ {
+  "Airlinename": "Cebgo",
+  "Airlinecode": "DG"
+ },
+ {
+  "Airlinename": "Independence Air",
+  "Airlinecode": "DH"
+ },
+ {
+  "Airlinename": "Norwegian Air UK",
+  "Airlinecode": "DI"
+ },
+ {
+  "Airlinename": "Air Asia Japan",
+  "Airlinecode": "DJ"
+ },
+ {
+  "Airlinename": "Thomas Cook Scandinavia",
+  "Airlinecode": "DK"
+ },
+ {
+  "Airlinename": "Delta",
+  "Airlinecode": "DL"
+ },
+ {
+  "Airlinename": "ANDA AIR LIMITED",
+  "Airlinecode": "DM"
+ },
+ {
+  "Airlinename": "Norwegian Air",
+  "Airlinecode": "DN"
+ },
+ {
+  "Airlinename": "Sky High",
+  "Airlinecode": "DO"
+ },
+ {
+  "Airlinename": "Pobeda",
+  "Airlinecode": "DP"
+ },
+ {
+  "Airlinename": "Alexandria Air",
+  "Airlinecode": "DQ"
+ },
+ {
+  "Airlinename": "Ruili Airlines",
+  "Airlinecode": "DR"
+ },
+ {
+  "Airlinename": "easyJet Switzerland SA",
+  "Airlinecode": "DS"
+ },
+ {
+  "Airlinename": "Angola Airlines",
+  "Airlinecode": "DT"
+ },
+ {
+  "Airlinename": "Air Liaison",
+  "Airlinecode": "DU"
+ },
+ {
+  "Airlinename": "Air Company SCAT",
+  "Airlinecode": "DV"
+ },
+ {
+  "Airlinename": "Aero Charter",
+  "Airlinecode": "DW"
+ },
+ {
+  "Airlinename": "Danish Air",
+  "Airlinecode": "DX"
+ },
+ {
+  "Airlinename": "Norwegian Air",
+  "Airlinecode": "DY"
+ },
+ {
+  "Airlinename": "NewGen Airways",
+  "Airlinecode": "E3"
+ },
+ {
+  "Airlinename": "Enter Air Spolka z.o.o.",
+  "Airlinecode": "E4"
+ },
+ {
+  "Airlinename": "Air Arabia Egypt",
+  "Airlinecode": "E5"
+ },
+ {
+  "Airlinename": "Bringer Air Cargo Taxi Aereo",
+  "Airlinecode": "E6"
+ },
+ {
+  "Airlinename": "City Airways",
+  "Airlinecode": "E8"
+ },
+ {
+  "Airlinename": "Evelop Airlines",
+  "Airlinecode": "E9"
+ },
+ {
+  "Airlinename": "European Express",
+  "Airlinecode": "EA"
+ },
+ {
+  "Airlinename": "WAMOS AIR",
+  "Airlinecode": "EB"
+ },
+ {
+  "Airlinename": "OpenSkies",
+  "Airlinecode": "EC"
+ },
+ {
+  "Airlinename": "AirExplore",
+  "Airlinecode": "ED"
+ },
+ {
+  "Airlinename": "Regional Jet",
+  "Airlinecode": "EE"
+ },
+ {
+  "Airlinename": "Ernest Airline",
+  "Airlinecode": "EG"
+ },
+ {
+  "Airlinename": "ANA Wings",
+  "Airlinecode": "EH"
+ },
+ {
+  "Airlinename": "Aer Lingus",
+  "Airlinecode": "EI"
+ },
+ {
+  "Airlinename": "New England",
+  "Airlinecode": "EJ"
+ },
+ {
+  "Airlinename": "Emirates",
+  "Airlinecode": "EK"
+ },
+ {
+  "Airlinename": "Ellinair S A",
+  "Airlinecode": "EL"
+ },
+ {
+  "Airlinename": "Aero Benin",
+  "Airlinecode": "EM"
+ },
+ {
+  "Airlinename": "Air Dolomiti",
+  "Airlinecode": "EN"
+ },
+ {
+  "Airlinename": "Pegas Fly",
+  "Airlinecode": "EO"
+ },
+ {
+  "Airlinename": "Iran Asseman",
+  "Airlinecode": "EP"
+ },
+ {
+  "Airlinename": "TAME Airlines",
+  "Airlinecode": "EQ"
+ },
+ {
+  "Airlinename": "Serene Air",
+  "Airlinecode": "ER"
+ },
+ {
+  "Airlinename": "Ethiopian Air",
+  "Airlinecode": "ET"
+ },
+ {
+  "Airlinename": "CHENGDU AIRLINES",
+  "Airlinecode": "EU"
+ },
+ {
+  "Airlinename": "ExpressJet",
+  "Airlinecode": "EV"
+ },
+ {
+  "Airlinename": "Eurowings",
+  "Airlinecode": "EW"
+ },
+ {
+  "Airlinename": "Santo Domingo",
+  "Airlinecode": "EX"
+ },
+ {
+  "Airlinename": "Etihad Airways",
+  "Airlinecode": "EY"
+ },
+ {
+  "Airlinename": "Sun Air Scandina",
+  "Airlinecode": "EZ"
+ },
+ {
+  "Airlinename": "Air Flamenco",
+  "Airlinecode": "F4"
+ },
+ {
+  "Airlinename": "Aerotranscargo",
+  "Airlinecode": "F5"
+ },
+ {
+  "Airlinename": "Fly Compass",
+  "Airlinecode": "F6"
+ },
+ {
+  "Airlinename": "Etihad Regional",
+  "Airlinecode": "F7"
+ },
+ {
+  "Airlinename": "Flair Airlines",
+  "Airlinecode": "F8"
+ },
+ {
+  "Airlinename": "Frontier",
+  "Airlinecode": "F9"
+ },
+ {
+  "Airlinename": "Safair",
+  "Airlinecode": "FA"
+ },
+ {
+  "Airlinename": "Bulgaria Air",
+  "Airlinecode": "FB"
+ },
+ {
+  "Airlinename": "Fly Corporate",
+  "Airlinecode": "FC"
+ },
+ {
+  "Airlinename": "Thai AirAsia",
+  "Airlinecode": "FD"
+ },
+ {
+  "Airlinename": "Far Eastern Air",
+  "Airlinecode": "FE"
+ },
+ {
+  "Airlinename": "Tower Air",
+  "Airlinecode": "FF"
+ },
+ {
+  "Airlinename": "Ariana Afghan Airlines",
+  "Airlinecode": "FG"
+ },
+ {
+  "Airlinename": "Freebird Airline",
+  "Airlinecode": "FH"
+ },
+ {
+  "Airlinename": "Icelandair",
+  "Airlinecode": "FI"
+ },
+ {
+  "Airlinename": "Fiji Airways",
+  "Airlinecode": "FJ"
+ },
+ {
+  "Airlinename": "Keewatin Air",
+  "Airlinecode": "FK"
+ },
+ {
+  "Airlinename": "Airtran Airways",
+  "Airlinecode": "FL"
+ },
+ {
+  "Airlinename": "Shanghai",
+  "Airlinecode": "FM"
+ },
+ {
+  "Airlinename": "Fastjet Airlines",
+  "Airlinecode": "FN"
+ },
+ {
+  "Airlinename": "Flybondi",
+  "Airlinecode": "FO"
+ },
+ {
+  "Airlinename": "Pelican Airlines",
+  "Airlinecode": "FP"
+ },
+ {
+  "Airlinename": "SOL Lineas",
+  "Airlinecode": "FQ"
+ },
+ {
+  "Airlinename": "Ryanair",
+  "Airlinecode": "FR"
+ },
+ {
+  "Airlinename": "flyglobal charter Sdn. Bhd.",
+  "Airlinecode": "FS"
+ },
+ {
+  "Airlinename": "FlyEgypt",
+  "Airlinecode": "FT"
+ },
+ {
+  "Airlinename": "Fuzhou Airlines",
+  "Airlinecode": "FU"
+ },
+ {
+  "Airlinename": "Rossiya Airlines",
+  "Airlinecode": "FV"
+ },
+ {
+  "Airlinename": "IBEX Airlines",
+  "Airlinecode": "FW"
+ },
+ {
+  "Airlinename": "FedEx",
+  "Airlinecode": "FX"
+ },
+ {
+  "Airlinename": "Firefly",
+  "Airlinecode": "FY"
+ },
+ {
+  "Airlinename": "Flydubai",
+  "Airlinecode": "FZ"
+ },
+ {
+  "Airlinename": "TRANS-AIR-LINK",
+  "Airlinecode": "G1"
+ },
+ {
+  "Airlinename": "GOL",
+  "Airlinecode": "G3"
+ },
+ {
+  "Airlinename": "Allegiant Air",
+  "Airlinecode": "G4"
+ },
+ {
+  "Airlinename": "China Express",
+  "Airlinecode": "G5"
+ },
+ {
+  "Airlinename": "Aura Airlines",
+  "Airlinecode": "G6"
+ },
+ {
+  "Airlinename": "GoJet Airlines",
+  "Airlinecode": "G7"
+ },
+ {
+  "Airlinename": "Go Air",
+  "Airlinecode": "G8"
+ },
+ {
+  "Airlinename": "Air Arabia",
+  "Airlinecode": "G9"
+ },
+ {
+  "Airlinename": "Garuda",
+  "Airlinecode": "GA"
+ },
+ {
+  "Airlinename": "ABX Air, Inc.",
+  "Airlinecode": "GB"
+ },
+ {
+  "Airlinename": "Global Feeder Services",
+  "Airlinecode": "GC"
+ },
+ {
+  "Airlinename": "Grandstar Cargo International Airlines",
+  "Airlinecode": "GD"
+ },
+ {
+  "Airlinename": "Transasia Airway",
+  "Airlinecode": "GE"
+ },
+ {
+  "Airlinename": "Gulf Air",
+  "Airlinecode": "GF"
+ },
+ {
+  "Airlinename": "Globus LLC",
+  "Airlinecode": "GH"
+ },
+ {
+  "Airlinename": "Itek Air",
+  "Airlinecode": "GI"
+ },
+ {
+  "Airlinename": "Zhejiang Loong",
+  "Airlinecode": "GJ"
+ },
+ {
+  "Airlinename": "Jetstar Japan",
+  "Airlinecode": "GK"
+ },
+ {
+  "Airlinename": "Air Greenland",
+  "Airlinecode": "GL"
+ },
+ {
+  "Airlinename": "Germania",
+  "Airlinecode": "GM"
+ },
+ {
+  "Airlinename": "Air Gabon",
+  "Airlinecode": "GN"
+ },
+ {
+  "Airlinename": "APG Airlines",
+  "Airlinecode": "GP"
+ },
+ {
+  "Airlinename": "Sky Express",
+  "Airlinecode": "GQ"
+ },
+ {
+  "Airlinename": "Aurigny Air Svc",
+  "Airlinecode": "GR"
+ },
+ {
+  "Airlinename": "Tianjin Airlines",
+  "Airlinecode": "GS"
+ },
+ {
+  "Airlinename": "Air Guilin",
+  "Airlinecode": "GT"
+ },
+ {
+  "Airlinename": "AVIATECA",
+  "Airlinecode": "GU"
+ },
+ {
+  "Airlinename": "Grant Aviation",
+  "Airlinecode": "GV"
+ },
+ {
+  "Airlinename": "Go Fly, LLC.",
+  "Airlinecode": "GW"
+ },
+ {
+  "Airlinename": "Guangxi Beibu",
+  "Airlinecode": "GX"
+ },
+ {
+  "Airlinename": "Colorful Guizhou",
+  "Airlinecode": "GY"
+ },
+ {
+  "Airlinename": "Air Rarotonga",
+  "Airlinecode": "GZ"
+ },
+ {
+  "Airlinename": "Hahn Air Systems",
+  "Airlinecode": "H1"
+ },
+ {
+  "Airlinename": "Sky Airline",
+  "Airlinecode": "H2"
+ },
+ {
+  "Airlinename": "Air Berlin Aviation GmbH",
+  "Airlinecode": "H3"
+ },
+ {
+  "Airlinename": "Aero4M d.o.o",
+  "Airlinecode": "H4"
+ },
+ {
+  "Airlinename": "Thomas Cook Airlines Balearics",
+  "Airlinecode": "H5"
+ },
+ {
+  "Airlinename": "Hageland",
+  "Airlinecode": "H6"
+ },
+ {
+  "Airlinename": "Taron-Avia",
+  "Airlinecode": "H7"
+ },
+ {
+  "Airlinename": "Auric Air Services",
+  "Airlinecode": "H8"
+ },
+ {
+  "Airlinename": "Hawaiian",
+  "Airlinecode": "HA"
+ },
+ {
+  "Airlinename": "Air Senegal",
+  "Airlinecode": "HC"
+ },
+ {
+  "Airlinename": "AirDo",
+  "Airlinecode": "HD"
+ },
+ {
+  "Airlinename": "LGW",
+  "Airlinecode": "HE"
+ },
+ {
+  "Airlinename": "Air Ivory Coast",
+  "Airlinecode": "HF"
+ },
+ {
+  "Airlinename": "Niki",
+  "Airlinecode": "HG"
+ },
+ {
+  "Airlinename": "Taban Airlines",
+  "Airlinecode": "HH"
+ },
+ {
+  "Airlinename": "Papillon",
+  "Airlinecode": "HI"
+ },
+ {
+  "Airlinename": "Skippers Aviatio",
+  "Airlinecode": "HK"
+ },
+ {
+  "Airlinename": "Air Seychelles",
+  "Airlinecode": "HM"
+ },
+ {
+  "Airlinename": "Saffat Airlines",
+  "Airlinecode": "HN"
+ },
+ {
+  "Airlinename": "Juneyao Airlines",
+  "Airlinecode": "HO"
+ },
+ {
+  "Airlinename": "Amapola Flyg AB",
+  "Airlinecode": "HP"
+ },
+ {
+  "Airlinename": "Thomas Cook Airlines Belgium N.V",
+  "Airlinecode": "HQ"
+ },
+ {
+  "Airlinename": "Hahn Air Lines",
+  "Airlinecode": "HR"
+ },
+ {
+  "Airlinename": "Heli Securite",
+  "Airlinecode": "HS"
+ },
+ {
+  "Airlinename": "Tianjin Air Cargo Co., Ltd",
+  "Airlinecode": "HT"
+ },
+ {
+  "Airlinename": "Hainan Airlines",
+  "Airlinecode": "HU"
+ },
+ {
+  "Airlinename": "Transavia",
+  "Airlinecode": "HV"
+ },
+ {
+  "Airlinename": "North-Wright",
+  "Airlinecode": "HW"
+ },
+ {
+  "Airlinename": "Hong Kong Air",
+  "Airlinecode": "HX"
+ },
+ {
+  "Airlinename": "Uzbekistan",
+  "Airlinecode": "HY"
+ },
+ {
+  "Airlinename": "JSC Aurora",
+  "Airlinecode": "HZ"
+ },
+ {
+  "Airlinename": "Iberia Express",
+  "Airlinecode": "I2"
+ },
+ {
+  "Airlinename": "Scott Air LLC",
+  "Airlinecode": "I4"
+ },
+ {
+  "Airlinename": "AirAsia",
+  "Airlinecode": "I5"
+ },
+ {
+  "Airlinename": "Inter Iles Air",
+  "Airlinecode": "I7"
+ },
+ {
+  "Airlinename": "Aboriginal Air",
+  "Airlinecode": "I8"
+ },
+ {
+  "Airlinename": "Air Italy",
+  "Airlinecode": "I9"
+ },
+ {
+  "Airlinename": "Iraqi Airways",
+  "Airlinecode": "IA"
+ },
+ {
+  "Airlinename": "IBERIA",
+  "Airlinecode": "IB"
+ },
+ {
+  "Airlinename": "Indian Airlines",
+  "Airlinecode": "IC"
+ },
+ {
+  "Airlinename": "Batik Air",
+  "Airlinecode": "ID"
+ },
+ {
+  "Airlinename": "Solomon Airlines",
+  "Airlinecode": "IE"
+ },
+ {
+  "Airlinename": "Fly Baghdad Airl",
+  "Airlinecode": "IF"
+ },
+ {
+  "Airlinename": "Air Italy",
+  "Airlinecode": "IG"
+ },
+ {
+  "Airlinename": "Southern Sky JSC",
+  "Airlinecode": "IH"
+ },
+ {
+  "Airlinename": "IBC Airways",
+  "Airlinecode": "II"
+ },
+ {
+  "Airlinename": "Spring Airlines",
+  "Airlinecode": "IJ"
+ },
+ {
+  "Airlinename": "Air Kiribati",
+  "Airlinecode": "IK"
+ },
+ {
+  "Airlinename": "PT Trigana Air",
+  "Airlinecode": "IL"
+ },
+ {
+  "Airlinename": "JSC Aircompany",
+  "Airlinecode": "IM"
+ },
+ {
+  "Airlinename": "NAM Air",
+  "Airlinecode": "IN"
+ },
+ {
+  "Airlinename": "Qazaq Air",
+  "Airlinecode": "IQ"
+ },
+ {
+  "Airlinename": "Iran Air",
+  "Airlinecode": "IR"
+ },
+ {
+  "Airlinename": "Sepehran Air",
+  "Airlinecode": "IS"
+ },
+ {
+  "Airlinename": "Tigerair Taiwan",
+  "Airlinecode": "IT"
+ },
+ {
+  "Airlinename": "Cardiff Aviation Malta",
+  "Airlinecode": "IV"
+ },
+ {
+  "Airlinename": "Wings Air",
+  "Airlinecode": "IW"
+ },
+ {
+  "Airlinename": "Air India Exp",
+  "Airlinecode": "IX"
+ },
+ {
+  "Airlinename": "Yemenia Yemen",
+  "Airlinecode": "IY"
+ },
+ {
+  "Airlinename": "Arkia Israeli",
+  "Airlinecode": "IZ"
+ },
+ {
+  "Airlinename": "JetLink Express",
+  "Airlinecode": "J0"
+ },
+ {
+  "Airlinename": "Azerbaijan Airl",
+  "Airlinecode": "J2"
+ },
+ {
+  "Airlinename": "Northwestern Air",
+  "Airlinecode": "J3"
+ },
+ {
+  "Airlinename": "Badr Airlines",
+  "Airlinecode": "J4"
+ },
+ {
+  "Airlinename": "Alaska Seaplane",
+  "Airlinecode": "J5"
+ },
+ {
+  "Airlinename": "Jamaica Air",
+  "Airlinecode": "J6"
+ },
+ {
+  "Airlinename": "Afrijet",
+  "Airlinecode": "J7"
+ },
+ {
+  "Airlinename": "Berjaya Air",
+  "Airlinecode": "J8"
+ },
+ {
+  "Airlinename": "Jazeera Airways",
+  "Airlinecode": "J9"
+ },
+ {
+  "Airlinename": "JETSMART SPA",
+  "Airlinecode": "JA"
+ },
+ {
+  "Airlinename": "Helijet Intl Inc",
+  "Airlinecode": "JB"
+ },
+ {
+  "Airlinename": "Japan Air Commut",
+  "Airlinecode": "JC"
+ },
+ {
+  "Airlinename": "Capital Airlines",
+  "Airlinecode": "JD"
+ },
+ {
+  "Airlinename": "Mango",
+  "Airlinecode": "JE"
+ },
+ {
+  "Airlinename": "Jet Asia Airways",
+  "Airlinecode": "JF"
+ },
+ {
+  "Airlinename": "Fuji Dream",
+  "Airlinecode": "JH"
+ },
+ {
+  "Airlinename": "San Juan Aviatio",
+  "Airlinecode": "JI"
+ },
+ {
+  "Airlinename": "LATAM Brazil",
+  "Airlinecode": "JJ"
+ },
+ {
+  "Airlinename": "Spanair",
+  "Airlinecode": "JK"
+ },
+ {
+  "Airlinename": "Japan Airlines",
+  "Airlinecode": "JL"
+ },
+ {
+  "Airlinename": "Jambojet",
+  "Airlinecode": "JM"
+ },
+ {
+  "Airlinename": "Joon",
+  "Airlinecode": "JN"
+ },
+ {
+  "Airlinename": "Royal Wings",
+  "Airlinecode": "JO"
+ },
+ {
+  "Airlinename": "Adria Airways",
+  "Airlinecode": "JP"
+ },
+ {
+  "Airlinename": "Jetstar Airways",
+  "Airlinecode": "JQ"
+ },
+ {
+  "Airlinename": "Joy Air",
+  "Airlinecode": "JR"
+ },
+ {
+  "Airlinename": "Air Koryo",
+  "Airlinecode": "JS"
+ },
+ {
+  "Airlinename": "Lion Air",
+  "Airlinecode": "JT"
+ },
+ {
+  "Airlinename": "Air Serbia",
+  "Airlinecode": "JU"
+ },
+ {
+  "Airlinename": "Bearskin Airline",
+  "Airlinecode": "JV"
+ },
+ {
+  "Airlinename": "Vanilla Air",
+  "Airlinecode": "JW"
+ },
+ {
+  "Airlinename": "DAC Aviation",
+  "Airlinecode": "JX"
+ },
+ {
+  "Airlinename": "interCaribbean",
+  "Airlinecode": "JY"
+ },
+ {
+  "Airlinename": "Jubba Airways",
+  "Airlinecode": "JZ"
+ },
+ {
+  "Airlinename": "Yute Commuter",
+  "Airlinecode": "K2"
+ },
+ {
+  "Airlinename": "Taquan Air Svc",
+  "Airlinecode": "K3"
+ },
+ {
+  "Airlinename": "Kalitta Air",
+  "Airlinecode": "K4"
+ },
+ {
+  "Airlinename": "Silverstone Air",
+  "Airlinecode": "K5"
+ },
+ {
+  "Airlinename": "Cambodia Angkor",
+  "Airlinecode": "K6"
+ },
+ {
+  "Airlinename": "Air KBZ Ltd",
+  "Airlinecode": "K7"
+ },
+ {
+  "Airlinename": "Kan Air",
+  "Airlinecode": "K8"
+ },
+ {
+  "Airlinename": "Esen Air",
+  "Airlinecode": "K9"
+ },
+ {
+  "Airlinename": "Cathay Dragon",
+  "Airlinecode": "KA"
+ },
+ {
+  "Airlinename": "Druk Air",
+  "Airlinecode": "KB"
+ },
+ {
+  "Airlinename": "Air Astana",
+  "Airlinecode": "KC"
+ },
+ {
+  "Airlinename": "Kalstar Aviation",
+  "Airlinecode": "KD"
+ },
+ {
+  "Airlinename": "Korean Air lines",
+  "Airlinecode": "KE"
+ },
+ {
+  "Airlinename": "Air Belgium",
+  "Airlinecode": "KF"
+ },
+ {
+  "Airlinename": "Aerogaviota",
+  "Airlinecode": "KG"
+ },
+ {
+  "Airlinename": "Krasavia",
+  "Airlinecode": "KI"
+ },
+ {
+  "Airlinename": "Air Incheon",
+  "Airlinecode": "KJ"
+ },
+ {
+  "Airlinename": "AtlasGlobal",
+  "Airlinecode": "KK"
+ },
+ {
+  "Airlinename": "KLM",
+  "Airlinecode": "KL"
+ },
+ {
+  "Airlinename": "Air Malta",
+  "Airlinecode": "KM"
+ },
+ {
+  "Airlinename": "China United",
+  "Airlinecode": "KN"
+ },
+ {
+  "Airlinename": "Alaska Express",
+  "Airlinecode": "KO"
+ },
+ {
+  "Airlinename": "ASKY",
+  "Airlinecode": "KP"
+ },
+ {
+  "Airlinename": "Kenya Airways",
+  "Airlinecode": "KQ"
+ },
+ {
+  "Airlinename": "Cambodia Airways",
+  "Airlinecode": "KR"
+ },
+ {
+  "Airlinename": "Penair",
+  "Airlinecode": "KS"
+ },
+ {
+  "Airlinename": "Kuwait Airways",
+  "Airlinecode": "KU"
+ },
+ {
+  "Airlinename": "Sky Regional",
+  "Airlinecode": "KV"
+ },
+ {
+  "Airlinename": "Korea Express Airlines",
+  "Airlinecode": "KW"
+ },
+ {
+  "Airlinename": "Cayman Airways",
+  "Airlinecode": "KX"
+ },
+ {
+  "Airlinename": "Kunming Airlines",
+  "Airlinecode": "KY"
+ },
+ {
+  "Airlinename": "Nippon Cargo Airlines",
+  "Airlinecode": "KZ"
+ },
+ {
+  "Airlinename": "DHL de Guatemala, S.A.",
+  "Airlinecode": "L3"
+ },
+ {
+  "Airlinename": "Atlas Atlantique Airlines",
+  "Airlinecode": "L5"
+ },
+ {
+  "Airlinename": "Mauritania",
+  "Airlinecode": "L6"
+ },
+ {
+  "Airlinename": "LATAM Cargo Colombia",
+  "Airlinecode": "L7"
+ },
+ {
+  "Airlinename": "Afric Aviation",
+  "Airlinecode": "L8"
+ },
+ {
+  "Airlinename": "LATAM Group",
+  "Airlinecode": "LA"
+ },
+ {
+  "Airlinename": "Bul Air Ltd.",
+  "Airlinecode": "LB"
+ },
+ {
+  "Airlinename": "Encompass Aviation, LLC",
+  "Airlinecode": "LC"
+ },
+ {
+  "Airlinename": "AHK Air Hong Kong",
+  "Airlinecode": "LD"
+ },
+ {
+  "Airlinename": "Lugansk Airlines",
+  "Airlinecode": "LE"
+ },
+ {
+  "Airlinename": "Corporate Flight",
+  "Airlinecode": "LF"
+ },
+ {
+  "Airlinename": "Luxair",
+  "Airlinecode": "LG"
+ },
+ {
+  "Airlinename": "Lufthansa",
+  "Airlinecode": "LH"
+ },
+ {
+  "Airlinename": "Liat Ltd",
+  "Airlinecode": "LI"
+ },
+ {
+  "Airlinename": "Jin Air",
+  "Airlinecode": "LJ"
+ },
+ {
+  "Airlinename": "Lao Skyway",
+  "Airlinecode": "LK"
+ },
+ {
+  "Airlinename": "Miami Air",
+  "Airlinecode": "LL"
+ },
+ {
+  "Airlinename": "Loganair",
+  "Airlinecode": "LM"
+ },
+ {
+  "Airlinename": "Libyan Airlines",
+  "Airlinecode": "LN"
+ },
+ {
+  "Airlinename": "LOT Polish",
+  "Airlinecode": "LO"
+ },
+ {
+  "Airlinename": "LATAM Peru",
+  "Airlinecode": "lp"
+ },
+ {
+  "Airlinename": "LANMEI AIRLINES",
+  "Airlinecode": "LQ"
+ },
+ {
+  "Airlinename": "Avianca CR",
+  "Airlinecode": "LR"
+ },
+ {
+  "Airlinename": "Jet2.com",
+  "Airlinecode": "LS"
+ },
+ {
+  "Airlinename": "LongJiang",
+  "Airlinecode": "LT"
+ },
+ {
+  "Airlinename": "Transporte Aereo",
+  "Airlinecode": "LU"
+ },
+ {
+  "Airlinename": "Openskies",
+  "Airlinecode": "LV"
+ },
+ {
+  "Airlinename": "LAW - Latin American Wings",
+  "Airlinecode": "LW"
+ },
+ {
+  "Airlinename": "Swiss",
+  "Airlinecode": "LX"
+ },
+ {
+  "Airlinename": "El Al Israel",
+  "Airlinecode": "LY"
+ },
+ {
+  "Airlinename": "Swiss Global Air Lines AG",
+  "Airlinecode": "LZ"
+ },
+ {
+  "Airlinename": "Aero Mongolia",
+  "Airlinecode": "M0"
+ },
+ {
+  "Airlinename": "LATAM Cargo Brasil",
+  "Airlinecode": "M3"
+ },
+ {
+  "Airlinename": "Mistral Air",
+  "Airlinecode": "M4"
+ },
+ {
+  "Airlinename": "Kenmore Air",
+  "Airlinecode": "M5"
+ },
+ {
+  "Airlinename": "Amerijet International, Inc.",
+  "Airlinecode": "M6"
+ },
+ {
+  "Airlinename": "LATAM Cargo Mexico",
+  "Airlinecode": "M7"
+ },
+ {
+  "Airlinename": "Skyjet",
+  "Airlinecode": "M8"
+ },
+ {
+  "Airlinename": "Motor Sich",
+  "Airlinecode": "M9"
+ },
+ {
+  "Airlinename": "Malev Hungarian Airlines",
+  "Airlinecode": "MA"
+ },
+ {
+  "Airlinename": "Air Mobility Command",
+  "Airlinecode": "MC"
+ },
+ {
+  "Airlinename": "Air Madagascar",
+  "Airlinecode": "MD"
+ },
+ {
+  "Airlinename": "Middle East",
+  "Airlinecode": "ME"
+ },
+ {
+  "Airlinename": "Xiamen Airlines",
+  "Airlinecode": "MF"
+ },
+ {
+  "Airlinename": "Malaysia Airline",
+  "Airlinecode": "MH"
+ },
+ {
+  "Airlinename": "SilkAir",
+  "Airlinecode": "MI"
+ },
+ {
+  "Airlinename": "Myway Airlines",
+  "Airlinecode": "MJ"
+ },
+ {
+  "Airlinename": "Air Mauritius",
+  "Airlinecode": "MK"
+ },
+ {
+  "Airlinename": "AIR MEDITERRANEE",
+  "Airlinecode": "ML"
+ },
+ {
+  "Airlinename": "Peach Aviation",
+  "Airlinecode": "MM"
+ },
+ {
+  "Airlinename": "Comair",
+  "Airlinecode": "MN"
+ },
+ {
+  "Airlinename": "Calm Air Intl",
+  "Airlinecode": "MO"
+ },
+ {
+  "Airlinename": "Martinair",
+  "Airlinecode": "MP"
+ },
+ {
+  "Airlinename": "Envoy Air Inc",
+  "Airlinecode": "MQ"
+ },
+ {
+  "Airlinename": "Hunnu Air",
+  "Airlinecode": "MR"
+ },
+ {
+  "Airlinename": "Egyptair",
+  "Airlinecode": "MS"
+ },
+ {
+  "Airlinename": "Thomas Cook Air",
+  "Airlinecode": "MT"
+ },
+ {
+  "Airlinename": "China Eastern",
+  "Airlinecode": "MU"
+ },
+ {
+  "Airlinename": "Air Mediterranea",
+  "Airlinecode": "MV"
+ },
+ {
+  "Airlinename": "Mokulele Airline",
+  "Airlinecode": "MW"
+ },
+ {
+  "Airlinename": "Mexicana de Aviacion",
+  "Airlinecode": "MX"
+ },
+ {
+  "Airlinename": "Maya Island Air",
+  "Airlinecode": "MY"
+ },
+ {
+  "Airlinename": "Amakusa Airlines",
+  "Airlinecode": "MZ"
+ },
+ {
+  "Airlinename": "Dagestan Air",
+  "Airlinecode": "N2"
+ },
+ {
+  "Airlinename": "Aerolineas MAS",
+  "Airlinecode": "N3"
+ },
+ {
+  "Airlinename": "Nord Wind",
+  "Airlinecode": "N4"
+ },
+ {
+  "Airlinename": "Nolinor Aviation",
+  "Airlinecode": "N5"
+ },
+ {
+  "Airlinename": "Nordic Regional",
+  "Airlinecode": "N7"
+ },
+ {
+  "Airlinename": "National Air",
+  "Airlinecode": "N8"
+ },
+ {
+  "Airlinename": "Shree Airlines",
+  "Airlinecode": "N9"
+ },
+ {
+  "Airlinename": "Nesma Airlines",
+  "Airlinecode": "NA"
+ },
+ {
+  "Airlinename": "Skypower Express",
+  "Airlinecode": "NB"
+ },
+ {
+  "Airlinename": "Northern Air Cargo, Inc.",
+  "Airlinecode": "NC"
+ },
+ {
+  "Airlinename": "FMI Air",
+  "Airlinecode": "ND"
+ },
+ {
+  "Airlinename": "Nesma Airlines",
+  "Airlinecode": "NE"
+ },
+ {
+  "Airlinename": "Air Vanuatu",
+  "Airlinecode": "NF"
+ },
+ {
+  "Airlinename": "Al Naser",
+  "Airlinecode": "NG"
+ },
+ {
+  "Airlinename": "All Nippon",
+  "Airlinecode": "NH"
+ },
+ {
+  "Airlinename": "Portugalia Air",
+  "Airlinecode": "NI"
+ },
+ {
+  "Airlinename": "Niger Airways",
+  "Airlinecode": "NJ"
+ },
+ {
+  "Airlinename": "Spirit Airlines",
+  "Airlinecode": "NK"
+ },
+ {
+  "Airlinename": "Shaheen Air International",
+  "Airlinecode": "NL"
+ },
+ {
+  "Airlinename": "Manx2",
+  "Airlinecode": "NM"
+ },
+ {
+  "Airlinename": "VIM Airlines",
+  "Airlinecode": "NN"
+ },
+ {
+  "Airlinename": "Neos",
+  "Airlinecode": "NO"
+ },
+ {
+  "Airlinename": "Nile Air",
+  "Airlinecode": "NP"
+ },
+ {
+  "Airlinename": "Air Japan",
+  "Airlinecode": "NQ"
+ },
+ {
+  "Airlinename": "Al-Naser Airlines",
+  "Airlinecode": "NR"
+ },
+ {
+  "Airlinename": "Hebei Airlines",
+  "Airlinecode": "NS"
+ },
+ {
+  "Airlinename": "Binter Canarias",
+  "Airlinecode": "NT"
+ },
+ {
+  "Airlinename": "Japan Trans Air",
+  "Airlinecode": "NU"
+ },
+ {
+  "Airlinename": "Air Central",
+  "Airlinecode": "NV"
+ },
+ {
+  "Airlinename": "Northwest Airlines",
+  "Airlinecode": "NW"
+ },
+ {
+  "Airlinename": "Air Macau",
+  "Airlinecode": "NX"
+ },
+ {
+  "Airlinename": "Air Iceland Cnct",
+  "Airlinecode": "NY"
+ },
+ {
+  "Airlinename": "Air New Zealand",
+  "Airlinecode": "NZ"
+ },
+ {
+  "Airlinename": "Linear Air",
+  "Airlinecode": "O2"
+ },
+ {
+  "Airlinename": "Antrak Air",
+  "Airlinecode": "O4"
+ },
+ {
+  "Airlinename": "Comores Aviation",
+  "Airlinecode": "O5"
+ },
+ {
+  "Airlinename": "Avianca Brazil",
+  "Airlinecode": "O6"
+ },
+ {
+  "Airlinename": "Siam Air Transport Company Limited",
+  "Airlinecode": "O8"
+ },
+ {
+  "Airlinename": "Nova Airways",
+  "Airlinecode": "O9"
+ },
+ {
+  "Airlinename": "Olympic Air",
+  "Airlinecode": "OA"
+ },
+ {
+  "Airlinename": "Boliviana",
+  "Airlinecode": "OB"
+ },
+ {
+  "Airlinename": "Oriental Air",
+  "Airlinecode": "OC"
+ },
+ {
+  "Airlinename": "Malindo Airways",
+  "Airlinecode": "OD"
+ },
+ {
+  "Airlinename": "LAUDAMOTION GMBH",
+  "Airlinecode": "OE"
+ },
+ {
+  "Airlinename": "Overland Airways",
+  "Airlinecode": "OF"
+ },
+ {
+  "Airlinename": "Ghodawat Enterprises",
+  "Airlinecode": "OG"
+ },
+ {
+  "Airlinename": "PSA Airlines",
+  "Airlinecode": "OH"
+ },
+ {
+  "Airlinename": "Hinterland Aviation",
+  "Airlinecode": "OI"
+ },
+ {
+  "Airlinename": "Fly Jamaica Air",
+  "Airlinecode": "OJ"
+ },
+ {
+  "Airlinename": "Czech Airlines",
+  "Airlinecode": "OK"
+ },
+ {
+  "Airlinename": "Samoa Airways",
+  "Airlinecode": "OL"
+ },
+ {
+  "Airlinename": "Mongolian",
+  "Airlinecode": "OM"
+ },
+ {
+  "Airlinename": "Nauru Airlines",
+  "Airlinecode": "ON"
+ },
+ {
+  "Airlinename": "Skywest",
+  "Airlinecode": "OO"
+ },
+ {
+  "Airlinename": "Dac Int Airlines",
+  "Airlinecode": "OP"
+ },
+ {
+  "Airlinename": "Chongqing Air",
+  "Airlinecode": "OQ"
+ },
+ {
+  "Airlinename": "TUI fly",
+  "Airlinecode": "OR"
+ },
+ {
+  "Airlinename": "Austrian Airline",
+  "Airlinecode": "OS"
+ },
+ {
+  "Airlinename": "Aeropelican Air Services",
+  "Airlinecode": "OT"
+ },
+ {
+  "Airlinename": "Croatia Airlines",
+  "Airlinecode": "OU"
+ },
+ {
+  "Airlinename": "SalamAir",
+  "Airlinecode": "OV"
+ },
+ {
+  "Airlinename": "Skyward express",
+  "Airlinecode": "OW"
+ },
+ {
+  "Airlinename": "Orient Thai",
+  "Airlinecode": "OX"
+ },
+ {
+  "Airlinename": "Andes Lineas",
+  "Airlinecode": "OY"
+ },
+ {
+  "Airlinename": "Asiana Airlines",
+  "Airlinecode": "OZ"
+ },
+ {
+  "Airlinename": "Proflight",
+  "Airlinecode": "P0"
+ },
+ {
+  "Airlinename": "AirKenya Express",
+  "Airlinecode": "P2"
+ },
+ {
+  "Airlinename": "Air Peace",
+  "Airlinecode": "P4"
+ },
+ {
+  "Airlinename": "Aero Republica",
+  "Airlinecode": "P5"
+ },
+ {
+  "Airlinename": "Pascan Aviation",
+  "Airlinecode": "P6"
+ },
+ {
+  "Airlinename": "Small Planet Airlines",
+  "Airlinecode": "P7"
+ },
+ {
+  "Airlinename": "Sprintair",
+  "Airlinecode": "P8"
+ },
+ {
+  "Airlinename": "Peruvian Airline",
+  "Airlinecode": "P9"
+ },
+ {
+  "Airlinename": "Airblue",
+  "Airlinecode": "PA"
+ },
+ {
+  "Airlinename": "PAL Airlines",
+  "Airlinecode": "PB"
+ },
+ {
+  "Airlinename": "Pegasus Airlines",
+  "Airlinecode": "PC"
+ },
+ {
+  "Airlinename": "Porter Airlines",
+  "Airlinecode": "PD"
+ },
+ {
+  "Airlinename": "Altenrhein",
+  "Airlinecode": "PE"
+ },
+ {
+  "Airlinename": "Primera Air",
+  "Airlinecode": "PF"
+ },
+ {
+  "Airlinename": "Bangkok Airways",
+  "Airlinecode": "PG"
+ },
+ {
+  "Airlinename": "Phoenix Air Group, Inc",
+  "Airlinecode": "PH"
+ },
+ {
+  "Airlinename": "Polar Airlines Ltd",
+  "Airlinecode": "PI"
+ },
+ {
+  "Airlinename": "Air Saint-Pierre",
+  "Airlinecode": "PJ"
+ },
+ {
+  "Airlinename": "Pakistan Air",
+  "Airlinecode": "PK"
+ },
+ {
+  "Airlinename": "Southern Air Cht",
+  "Airlinecode": "PL"
+ },
+ {
+  "Airlinename": "Canary Fly",
+  "Airlinecode": "PM"
+ },
+ {
+  "Airlinename": "China West Air",
+  "Airlinecode": "PN"
+ },
+ {
+  "Airlinename": "Polar Air Cargo",
+  "Airlinecode": "PO"
+ },
+ {
+  "Airlinename": "AirAsia Philippines",
+  "Airlinecode": "PQ"
+ },
+ {
+  "Airlinename": "Philippine",
+  "Airlinecode": "PR"
+ },
+ {
+  "Airlinename": "Ukraine Intl",
+  "Airlinecode": "PS"
+ },
+ {
+  "Airlinename": "Plus Ultra Linea",
+  "Airlinecode": "PU"
+ },
+ {
+  "Airlinename": "Saint Barth",
+  "Airlinecode": "PV"
+ },
+ {
+  "Airlinename": "Precision Air",
+  "Airlinecode": "PW"
+ },
+ {
+  "Airlinename": "Air Niugini",
+  "Airlinecode": "PX"
+ },
+ {
+  "Airlinename": "Surinam Airways",
+  "Airlinecode": "PY"
+ },
+ {
+  "Airlinename": "LATAM Paraguay",
+  "Airlinecode": "PZ"
+ },
+ {
+  "Airlinename": "Maldivian",
+  "Airlinecode": "Q2"
+ },
+ {
+  "Airlinename": "Anguilla Air Services",
+  "Airlinecode": "Q3"
+ },
+ {
+  "Airlinename": "Starlink",
+  "Airlinecode": "Q4"
+ },
+ {
+  "Airlinename": "Forty Mile Air",
+  "Airlinecode": "Q5"
+ },
+ {
+  "Airlinename": "Volaris Costa Rica",
+  "Airlinecode": "Q6"
+ },
+ {
+  "Airlinename": "Skybahamas",
+  "Airlinecode": "Q7"
+ },
+ {
+  "Airlinename": "Trans Air Congo",
+  "Airlinecode": "Q8"
+ },
+ {
+  "Airlinename": "Wataniya Airways",
+  "Airlinecode": "Q9"
+ },
+ {
+  "Airlinename": "Cimber A\/S",
+  "Airlinecode": "QA"
+ },
+ {
+  "Airlinename": "Faraz Qeshm Airline",
+  "Airlinecode": "QB"
+ },
+ {
+  "Airlinename": "Camair Co",
+  "Airlinecode": "QC"
+ },
+ {
+  "Airlinename": "JC (Cambodia) International Airlines",
+  "Airlinecode": "QD"
+ },
+ {
+  "Airlinename": "Express Freighte",
+  "Airlinecode": "QE"
+ },
+ {
+  "Airlinename": "Qantas Airways",
+  "Airlinecode": "QF"
+ },
+ {
+  "Airlinename": "Citilink",
+  "Airlinecode": "QG"
+ },
+ {
+  "Airlinename": "Bamboo Airways",
+  "Airlinecode": "QH"
+ },
+ {
+  "Airlinename": "Cimber Sterling",
+  "Airlinecode": "QI"
+ },
+ {
+  "Airlinename": "Latpass Airlines",
+  "Airlinecode": "QJ"
+ },
+ {
+  "Airlinename": "Air Canada Jazz",
+  "Airlinecode": "QK"
+ },
+ {
+  "Airlinename": "Laser Airlines",
+  "Airlinecode": "QL"
+ },
+ {
+  "Airlinename": "Monacair",
+  "Airlinecode": "QM"
+ },
+ {
+  "Airlinename": "Skytrans Airline",
+  "Airlinecode": "QN"
+ },
+ {
+  "Airlinename": "Alliance Air PTY",
+  "Airlinecode": "QQ"
+ },
+ {
+  "Airlinename": "Qatar Airways",
+  "Airlinecode": "QR"
+ },
+ {
+  "Airlinename": "Smartwings",
+  "Airlinecode": "QS"
+ },
+ {
+  "Airlinename": "Tampa Cargo S.A.S",
+  "Airlinecode": "QT"
+ },
+ {
+  "Airlinename": "Utair Ukraine",
+  "Airlinecode": "QU"
+ },
+ {
+  "Airlinename": "Lao Airlines",
+  "Airlinecode": "QV"
+ },
+ {
+  "Airlinename": "Qingdao Airline",
+  "Airlinecode": "QW"
+ },
+ {
+  "Airlinename": "Horizon Air",
+  "Airlinecode": "QX"
+ },
+ {
+  "Airlinename": "European Air",
+  "Airlinecode": "QY"
+ },
+ {
+  "Airlinename": "Indonesia Air",
+  "Airlinecode": "QZ"
+ },
+ {
+  "Airlinename": "Transair Senegal",
+  "Airlinecode": "R2"
+ },
+ {
+  "Airlinename": "Yakutia",
+  "Airlinecode": "R3"
+ },
+ {
+  "Airlinename": "Rus Aviation",
+  "Airlinecode": "R4"
+ },
+ {
+  "Airlinename": "Jordan Aviation",
+  "Airlinecode": "R5"
+ },
+ {
+  "Airlinename": "DOT LT",
+  "Airlinecode": "R6"
+ },
+ {
+  "Airlinename": "Aserca Air",
+  "Airlinecode": "R7"
+ },
+ {
+  "Airlinename": "Trans Executive Airlines of Hawaii",
+  "Airlinecode": "R9"
+ },
+ {
+  "Airlinename": "Nepal Airlines",
+  "Airlinecode": "RA"
+ },
+ {
+  "Airlinename": "Syrian Arab Air",
+  "Airlinecode": "RB"
+ },
+ {
+  "Airlinename": "Atlantic Airways",
+  "Airlinecode": "RC"
+ },
+ {
+  "Airlinename": "Small Planet Airlines",
+  "Airlinecode": "RD"
+ },
+ {
+  "Airlinename": "Stobart Air",
+  "Airlinecode": "RE"
+ },
+ {
+  "Airlinename": "Erofey",
+  "Airlinecode": "RF"
+ },
+ {
+  "Airlinename": "Rotanajet Aviation",
+  "Airlinecode": "RG"
+ },
+ {
+  "Airlinename": "Hong Kong Air Cargo Carrier Limited",
+  "Airlinecode": "RH"
+ },
+ {
+  "Airlinename": "Air Costa Rica",
+  "Airlinecode": "RI"
+ },
+ {
+  "Airlinename": "Royal Jordanian",
+  "Airlinecode": "RJ"
+ },
+ {
+  "Airlinename": "Skyview Airways Co dba Skyview",
+  "Airlinecode": "RK"
+ },
+ {
+  "Airlinename": "Royal Falcon",
+  "Airlinecode": "RL"
+ },
+ {
+  "Airlinename": "Airco Armenia",
+  "Airlinecode": "RM"
+ },
+ {
+  "Airlinename": "Air Pohang",
+  "Airlinecode": "RN"
+ },
+ {
+  "Airlinename": "Tarom-Romanian",
+  "Airlinecode": "RO"
+ },
+ {
+  "Airlinename": "BASe Airlines",
+  "Airlinecode": "RP"
+ },
+ {
+  "Airlinename": "Kam Air",
+  "Airlinecode": "RQ"
+ },
+ {
+  "Airlinename": "Air Seoul",
+  "Airlinecode": "RS"
+ },
+ {
+  "Airlinename": "UVT Aero",
+  "Airlinecode": "RT"
+ },
+ {
+  "Airlinename": "AirBridgeCargo",
+  "Airlinecode": "RU"
+ },
+ {
+  "Airlinename": "Air Canada Rouge",
+  "Airlinecode": "RV"
+ },
+ {
+  "Airlinename": "Royal Air",
+  "Airlinecode": "RW"
+ },
+ {
+  "Airlinename": "Regent Airways",
+  "Airlinecode": "RX"
+ },
+ {
+  "Airlinename": "Royal Wings",
+  "Airlinecode": "RY"
+ },
+ {
+  "Airlinename": "Sansa Airlines",
+  "Airlinecode": "RZ"
+ },
+ {
+  "Airlinename": "Aero Lineas Sosa",
+  "Airlinecode": "S0"
+ },
+ {
+  "Airlinename": "JetKonnect",
+  "Airlinecode": "S2"
+ },
+ {
+  "Airlinename": "Santa Barbara Airlines C.A.",
+  "Airlinecode": "S3"
+ },
+ {
+  "Airlinename": "SATA Intl",
+  "Airlinecode": "S4"
+ },
+ {
+  "Airlinename": "Shuttle America",
+  "Airlinecode": "S5"
+ },
+ {
+  "Airlinename": "Sunrise Airways",
+  "Airlinecode": "S6"
+ },
+ {
+  "Airlinename": "Siberia Air",
+  "Airlinecode": "S7"
+ },
+ {
+  "Airlinename": "Sounds Air",
+  "Airlinecode": "S8"
+ },
+ {
+  "Airlinename": "Starbow Airlines",
+  "Airlinecode": "S9"
+ },
+ {
+  "Airlinename": "South African",
+  "Airlinecode": "SA"
+ },
+ {
+  "Airlinename": "Air Calin",
+  "Airlinecode": "SB"
+ },
+ {
+  "Airlinename": "Shandong",
+  "Airlinecode": "SC"
+ },
+ {
+  "Airlinename": "Sudan Airways",
+  "Airlinecode": "SD"
+ },
+ {
+  "Airlinename": "XL Airways",
+  "Airlinecode": "SE"
+ },
+ {
+  "Airlinename": "Tassili Air",
+  "Airlinecode": "SF"
+ },
+ {
+  "Airlinename": "Spice Jet",
+  "Airlinecode": "SG"
+ },
+ {
+  "Airlinename": "Sharp Airlines",
+  "Airlinecode": "SH"
+ },
+ {
+  "Airlinename": "Blue Island",
+  "Airlinecode": "SI"
+ },
+ {
+  "Airlinename": "Sriwijaya Air",
+  "Airlinecode": "SJ"
+ },
+ {
+  "Airlinename": "SAS",
+  "Airlinecode": "SK"
+ },
+ {
+  "Airlinename": "Thai Lion",
+  "Airlinecode": "SL"
+ },
+ {
+  "Airlinename": "Air Cairo",
+  "Airlinecode": "SM"
+ },
+ {
+  "Airlinename": "Brussels Airline",
+  "Airlinecode": "SN"
+ },
+ {
+  "Airlinename": "APEX Airlines",
+  "Airlinecode": "SO"
+ },
+ {
+  "Airlinename": "SATA Air Acores",
+  "Airlinecode": "SP"
+ },
+ {
+  "Airlinename": "Singapore Airl",
+  "Airlinecode": "SQ"
+ },
+ {
+  "Airlinename": "SundAir",
+  "Airlinecode": "SR"
+ },
+ {
+  "Airlinename": "Corsair",
+  "Airlinecode": "SS"
+ },
+ {
+  "Airlinename": "Germania",
+  "Airlinecode": "ST"
+ },
+ {
+  "Airlinename": "Aeroflot",
+  "Airlinecode": "SU"
+ },
+ {
+  "Airlinename": "Saudi Arabian",
+  "Airlinecode": "SV"
+ },
+ {
+  "Airlinename": "Air Namibia",
+  "Airlinecode": "SW"
+ },
+ {
+  "Airlinename": "Sky Work Airlines",
+  "Airlinecode": "SX"
+ },
+ {
+  "Airlinename": "Sun Country",
+  "Airlinecode": "SY"
+ },
+ {
+  "Airlinename": "Somon Air",
+  "Airlinecode": "SZ"
+ },
+ {
+  "Airlinename": "TACA Peru",
+  "Airlinecode": "T0"
+ },
+ {
+  "Airlinename": "TRANS AIR CONGO",
+  "Airlinecode": "T1"
+ },
+ {
+  "Airlinename": "Fly Art",
+  "Airlinecode": "T2"
+ },
+ {
+  "Airlinename": "Eastern Airways",
+  "Airlinecode": "T3"
+ },
+ {
+  "Airlinename": "Rhoades Aviation Inc.",
+  "Airlinecode": "T4"
+ },
+ {
+  "Airlinename": "Turkmenistan",
+  "Airlinecode": "T5"
+ },
+ {
+  "Airlinename": "AirSWIFT",
+  "Airlinecode": "T6"
+ },
+ {
+  "Airlinename": "Twin Jet",
+  "Airlinecode": "T7"
+ },
+ {
+  "Airlinename": "Tran African Air",
+  "Airlinecode": "T8"
+ },
+ {
+  "Airlinename": "Taca Intl",
+  "Airlinecode": "TA"
+ },
+ {
+  "Airlinename": "TUI Fly Belgium",
+  "Airlinecode": "TB"
+ },
+ {
+  "Airlinename": "Air Tanzania",
+  "Airlinecode": "TC"
+ },
+ {
+  "Airlinename": "Atlantis Armenia",
+  "Airlinecode": "TD"
+ },
+ {
+  "Airlinename": "SkyTaxi",
+  "Airlinecode": "TE"
+ },
+ {
+  "Airlinename": "BRA Sverige AB",
+  "Airlinecode": "TF"
+ },
+ {
+  "Airlinename": "Thai Intl",
+  "Airlinecode": "TG"
+ },
+ {
+  "Airlinename": "British Citiexpr",
+  "Airlinecode": "TH"
+ },
+ {
+  "Airlinename": "Tropic Ocean",
+  "Airlinecode": "TI"
+ },
+ {
+  "Airlinename": "Tradewind",
+  "Airlinecode": "TJ"
+ },
+ {
+  "Airlinename": "Turkish Airlines",
+  "Airlinecode": "TK"
+ },
+ {
+  "Airlinename": "AirNorth",
+  "Airlinecode": "TL"
+ },
+ {
+  "Airlinename": "LAM",
+  "Airlinecode": "TM"
+ },
+ {
+  "Airlinename": "Air Tahiti Nui",
+  "Airlinecode": "TN"
+ },
+ {
+  "Airlinename": "Transavia FR",
+  "Airlinecode": "TO"
+ },
+ {
+  "Airlinename": "Air Portugal",
+  "Airlinecode": "TP"
+ },
+ {
+  "Airlinename": "Tandem Aero",
+  "Airlinecode": "TQ"
+ },
+ {
+  "Airlinename": "Scoot",
+  "Airlinecode": "TR"
+ },
+ {
+  "Airlinename": "Air Transat",
+  "Airlinecode": "TS"
+ },
+ {
+  "Airlinename": "Tigerair AU",
+  "Airlinecode": "TT"
+ },
+ {
+  "Airlinename": "Tunis Air",
+  "Airlinecode": "TU"
+ },
+ {
+  "Airlinename": "Tibet Airlines",
+  "Airlinecode": "TV"
+ },
+ {
+  "Airlinename": "T Way Air Co",
+  "Airlinecode": "TW"
+ },
+ {
+  "Airlinename": "Air Caraibes",
+  "Airlinecode": "TX"
+ },
+ {
+  "Airlinename": "Air Caledonie",
+  "Airlinecode": "TY"
+ },
+ {
+  "Airlinename": "Tsaradia",
+  "Airlinecode": "TZ"
+ },
+ {
+  "Airlinename": "easyJet",
+  "Airlinecode": "U2"
+ },
+ {
+  "Airlinename": "Sky Gates Airlin",
+  "Airlinecode": "U3"
+ },
+ {
+  "Airlinename": "Buddha Air",
+  "Airlinecode": "U4"
+ },
+ {
+  "Airlinename": "Karinou Airlines",
+  "Airlinecode": "U5"
+ },
+ {
+  "Airlinename": "Ural Airlines",
+  "Airlinecode": "U6"
+ },
+ {
+  "Airlinename": "Air Uganda",
+  "Airlinecode": "U7"
+ },
+ {
+  "Airlinename": "TUS Airways",
+  "Airlinecode": "U8"
+ },
+ {
+  "Airlinename": "Tatarstan",
+  "Airlinecode": "U9"
+ },
+ {
+  "Airlinename": "United",
+  "Airlinecode": "UA"
+ },
+ {
+  "Airlinename": "Myanmar Airways",
+  "Airlinecode": "UB"
+ },
+ {
+  "Airlinename": "LATAM Chile",
+  "Airlinecode": "UC"
+ },
+ {
+  "Airlinename": "Owen Air",
+  "Airlinecode": "UD"
+ },
+ {
+  "Airlinename": "BizAir",
+  "Airlinecode": "UE"
+ },
+ {
+  "Airlinename": "Petroleum Air",
+  "Airlinecode": "UF"
+ },
+ {
+  "Airlinename": "Tunisair Express",
+  "Airlinecode": "UG"
+ },
+ {
+  "Airlinename": "Atlasjet",
+  "Airlinecode": "UH"
+ },
+ {
+  "Airlinename": "Eurocypria Air",
+  "Airlinecode": "UI"
+ },
+ {
+  "Airlinename": "Almasria Airline",
+  "Airlinecode": "UJ"
+ },
+ {
+  "Airlinename": "Vistara",
+  "Airlinecode": "UK"
+ },
+ {
+  "Airlinename": "SriLankan",
+  "Airlinecode": "UL"
+ },
+ {
+  "Airlinename": "Air Zimbabwe",
+  "Airlinecode": "UM"
+ },
+ {
+  "Airlinename": "Business Aviation Asia",
+  "Airlinecode": "UN"
+ },
+ {
+  "Airlinename": "Hong Kong Expres",
+  "Airlinecode": "UO"
+ },
+ {
+  "Airlinename": "Bahamasair",
+  "Airlinecode": "UP"
+ },
+ {
+  "Airlinename": "Urumqi Airlines",
+  "Airlinecode": "UQ"
+ },
+ {
+  "Airlinename": "US Airways",
+  "Airlinecode": "US"
+ },
+ {
+  "Airlinename": "UTair",
+  "Airlinecode": "UT"
+ },
+ {
+  "Airlinename": "Air Austral",
+  "Airlinecode": "UU"
+ },
+ {
+  "Airlinename": "Universal Airways, Inc.",
+  "Airlinecode": "UV"
+ },
+ {
+  "Airlinename": "Universal",
+  "Airlinecode": "UW"
+ },
+ {
+  "Airlinename": "Air Europa",
+  "Airlinecode": "UX"
+ },
+ {
+  "Airlinename": "Sky Pearl",
+  "Airlinecode": "UY"
+ },
+ {
+  "Airlinename": "Buraq Air",
+  "Airlinecode": "UZ"
+ },
+ {
+  "Airlinename": "Conviasa",
+  "Airlinecode": "V0"
+ },
+ {
+  "Airlinename": "Avialeasing Aviation Co",
+  "Airlinecode": "V2"
+ },
+ {
+  "Airlinename": "Carpatair",
+  "Airlinecode": "V3"
+ },
+ {
+  "Airlinename": "Vieques Air Link",
+  "Airlinecode": "V4"
+ },
+ {
+  "Airlinename": "Aerovias",
+  "Airlinecode": "V5"
+ },
+ {
+  "Airlinename": "VI Airlink",
+  "Airlinecode": "V6"
+ },
+ {
+  "Airlinename": "Volotea",
+  "Airlinecode": "V7"
+ },
+ {
+  "Airlinename": "Iliamna Air Taxi",
+  "Airlinecode": "V8"
+ },
+ {
+  "Airlinename": "Virgin AU",
+  "Airlinecode": "VA"
+ },
+ {
+  "Airlinename": "VivaAerobus",
+  "Airlinecode": "VB"
+ },
+ {
+  "Airlinename": "ViaAir",
+  "Airlinecode": "VC"
+ },
+ {
+  "Airlinename": "Kun Peng Airlines",
+  "Airlinecode": "VD"
+ },
+ {
+  "Airlinename": "Easyfly S. A.",
+  "Airlinecode": "VE"
+ },
+ {
+  "Airlinename": "FlyViking",
+  "Airlinecode": "VF"
+ },
+ {
+  "Airlinename": "VLM Airlines",
+  "Airlinecode": "VG"
+ },
+ {
+  "Airlinename": "Viva Air Colombia",
+  "Airlinecode": "VH"
+ },
+ {
+  "Airlinename": "Volga Airlines",
+  "Airlinecode": "VI"
+ },
+ {
+  "Airlinename": "Vietjet Aviation",
+  "Airlinecode": "VJ"
+ },
+ {
+  "Airlinename": "LEVEL Anisec",
+  "Airlinecode": "VK"
+ },
+ {
+  "Airlinename": "Med-View Airline",
+  "Airlinecode": "VL"
+ },
+ {
+  "Airlinename": "Max Air",
+  "Airlinecode": "VM"
+ },
+ {
+  "Airlinename": "Vietnam Air",
+  "Airlinecode": "VN"
+ },
+ {
+  "Airlinename": "VLM Airlines",
+  "Airlinecode": "VO"
+ },
+ {
+  "Airlinename": "FlyMe",
+  "Airlinecode": "VP"
+ },
+ {
+  "Airlinename": "Novo Air",
+  "Airlinecode": "VQ"
+ },
+ {
+  "Airlinename": "TACV Cabo Verde",
+  "Airlinecode": "VR"
+ },
+ {
+  "Airlinename": "Virgin Atlantic",
+  "Airlinecode": "VS"
+ },
+ {
+  "Airlinename": "Air Tahiti",
+  "Airlinecode": "VT"
+ },
+ {
+  "Airlinename": "VECA Airline",
+  "Airlinecode": "VU"
+ },
+ {
+  "Airlinename": "Viva Air Peru",
+  "Airlinecode": "VV"
+ },
+ {
+  "Airlinename": "Aeromar",
+  "Airlinecode": "VW"
+ },
+ {
+  "Airlinename": "Virgin America",
+  "Airlinecode": "VX"
+ },
+ {
+  "Airlinename": "Vueling Airlines",
+  "Airlinecode": "VY"
+ },
+ {
+  "Airlinename": "Vietjet Air",
+  "Airlinecode": "VZ"
+ },
+ {
+  "Airlinename": "FlexFlight ApS",
+  "Airlinecode": "W2"
+ },
+ {
+  "Airlinename": "Arik Air",
+  "Airlinecode": "W3"
+ },
+ {
+  "Airlinename": "LC Busre SAC",
+  "Airlinecode": "W4"
+ },
+ {
+  "Airlinename": "Mahan Air",
+  "Airlinecode": "W5"
+ },
+ {
+  "Airlinename": "Wizz Air HU",
+  "Airlinecode": "W6"
+ },
+ {
+  "Airlinename": "Wings of Lebanon",
+  "Airlinecode": "W7"
+ },
+ {
+  "Airlinename": "Wizz Air UK",
+  "Airlinecode": "W9"
+ },
+ {
+  "Airlinename": "KLM Cityhopper",
+  "Airlinecode": "WA"
+ },
+ {
+  "Airlinename": "Rwandair Express",
+  "Airlinecode": "WB"
+ },
+ {
+  "Airlinename": "Islena Airlines",
+  "Airlinecode": "WC"
+ },
+ {
+  "Airlinename": "Modern Transtport Aereo de Caarga SA",
+  "Airlinecode": "WD"
+ },
+ {
+  "Airlinename": "Thai Smile",
+  "Airlinecode": "WE"
+ },
+ {
+  "Airlinename": "Wideroes Flyvese",
+  "Airlinecode": "WF"
+ },
+ {
+  "Airlinename": "Sunwing",
+  "Airlinecode": "WG"
+ },
+ {
+  "Airlinename": "Westair Benin",
+  "Airlinecode": "WH"
+ },
+ {
+  "Airlinename": "Air Labrador",
+  "Airlinecode": "WJ"
+ },
+ {
+  "Airlinename": "Edelweiss Air",
+  "Airlinecode": "WK"
+ },
+ {
+  "Airlinename": "World Atlantic Airlines",
+  "Airlinecode": "WL"
+ },
+ {
+  "Airlinename": "Windward Island",
+  "Airlinecode": "WM"
+ },
+ {
+  "Airlinename": "Southwest",
+  "Airlinecode": "WN"
+ },
+ {
+  "Airlinename": "Swoop",
+  "Airlinecode": "WO"
+ },
+ {
+  "Airlinename": "Island Air",
+  "Airlinecode": "WP"
+ },
+ {
+  "Airlinename": "Swift Air L.L.C.",
+  "Airlinecode": "WQ"
+ },
+ {
+  "Airlinename": "Westjet Encore",
+  "Airlinecode": "WR"
+ },
+ {
+  "Airlinename": "Westjet",
+  "Airlinecode": "WS"
+ },
+ {
+  "Airlinename": "Wasaya Airways",
+  "Airlinecode": "WT"
+ },
+ {
+  "Airlinename": "Jetways Airlines",
+  "Airlinecode": "WU"
+ },
+ {
+  "Airlinename": "Westair Aviation",
+  "Airlinecode": "WV"
+ },
+ {
+  "Airlinename": "Wow Air",
+  "Airlinecode": "WW"
+ },
+ {
+  "Airlinename": "City Jet",
+  "Airlinecode": "WX"
+ },
+ {
+  "Airlinename": "Oman Air",
+  "Airlinecode": "WY"
+ },
+ {
+  "Airlinename": "Red Wings",
+  "Airlinecode": "WZ"
+ },
+ {
+  "Airlinename": "TUIfly",
+  "Airlinecode": "X3"
+ },
+ {
+  "Airlinename": "Icaro",
+  "Airlinecode": "X8"
+ },
+ {
+  "Airlinename": "Avion Express",
+  "Airlinecode": "X9"
+ },
+ {
+  "Airlinename": "CORENDON AIRLINES",
+  "Airlinecode": "XC"
+ },
+ {
+  "Airlinename": "Bus",
+  "Airlinecode": "XD"
+ },
+ {
+  "Airlinename": "Express Jet",
+  "Airlinecode": "XE"
+ },
+ {
+  "Airlinename": "Mongolian Airways Cargo",
+  "Airlinecode": "XF"
+ },
+ {
+  "Airlinename": "SunExpress DE",
+  "Airlinecode": "XG"
+ },
+ {
+  "Airlinename": "Other Travel",
+  "Airlinecode": "XH"
+ },
+ {
+  "Airlinename": "Thai Air Asia X",
+  "Airlinecode": "XJ"
+ },
+ {
+  "Airlinename": "Air Corsica",
+  "Airlinecode": "XK"
+ },
+ {
+  "Airlinename": "LATAM Ecuador",
+  "Airlinecode": "XL"
+ },
+ {
+  "Airlinename": "Zimex Aviation",
+  "Airlinecode": "XM"
+ },
+ {
+  "Airlinename": "Travel Express",
+  "Airlinecode": "XN"
+ },
+ {
+  "Airlinename": "SEAIR Int.",
+  "Airlinecode": "XO"
+ },
+ {
+  "Airlinename": "TEM Enterprises",
+  "Airlinecode": "XP"
+ },
+ {
+  "Airlinename": "SunExpress",
+  "Airlinecode": "XQ"
+ },
+ {
+  "Airlinename": "Corendon Airline",
+  "Airlinecode": "XR"
+ },
+ {
+  "Airlinename": "Indonesia AirAsi",
+  "Airlinecode": "XT"
+ },
+ {
+  "Airlinename": "African Express",
+  "Airlinecode": "XU"
+ },
+ {
+  "Airlinename": "BVI Airways",
+  "Airlinecode": "XV"
+ },
+ {
+  "Airlinename": "NokScoot Airline",
+  "Airlinecode": "XW"
+ },
+ {
+  "Airlinename": "Flynas",
+  "Airlinecode": "XY"
+ },
+ {
+  "Airlinename": "South African Ex",
+  "Airlinecode": "XZ"
+ },
+ {
+  "Airlinename": "Yellow Air Taxi",
+  "Airlinecode": "Y0"
+ },
+ {
+  "Airlinename": "Air Century",
+  "Airlinecode": "Y2"
+ },
+ {
+  "Airlinename": "Volaris",
+  "Airlinecode": "Y4"
+ },
+ {
+  "Airlinename": "Golden Myanmar Airlines",
+  "Airlinecode": "Y5"
+ },
+ {
+  "Airlinename": "AB Aviation",
+  "Airlinecode": "Y6"
+ },
+ {
+  "Airlinename": "JSC Airline Taim",
+  "Airlinecode": "Y7"
+ },
+ {
+  "Airlinename": "Yangtze River Ex",
+  "Airlinecode": "Y8"
+ },
+ {
+  "Airlinename": "Kish Air",
+  "Airlinecode": "Y9"
+ },
+ {
+  "Airlinename": "Borajet",
+  "Airlinecode": "YB"
+ },
+ {
+  "Airlinename": "Yamal Airlines",
+  "Airlinecode": "YC"
+ },
+ {
+  "Airlinename": "Mauritania Air",
+  "Airlinecode": "YD"
+ },
+ {
+  "Airlinename": "YanAir",
+  "Airlinecode": "YE"
+ },
+ {
+  "Airlinename": "YTO Cargo Airlines Co. Ltd",
+  "Airlinecode": "YG"
+ },
+ {
+  "Airlinename": "Yangon Airways",
+  "Airlinecode": "YH"
+ },
+ {
+  "Airlinename": "Air Sunshine",
+  "Airlinecode": "YI"
+ },
+ {
+  "Airlinename": "Avia Traffic Company",
+  "Airlinecode": "YK"
+ },
+ {
+  "Airlinename": "Libyan Wings",
+  "Airlinecode": "YL"
+ },
+ {
+  "Airlinename": "Montenegro",
+  "Airlinecode": "YM"
+ },
+ {
+  "Airlinename": "Air Creebec",
+  "Airlinecode": "YN"
+ },
+ {
+  "Airlinename": "Heli Air Monaco",
+  "Airlinecode": "YO"
+ },
+ {
+  "Airlinename": "Perimeter Aviation Ltd",
+  "Airlinecode": "YP"
+ },
+ {
+  "Airlinename": "TAR Aerolineas",
+  "Airlinecode": "YQ"
+ },
+ {
+  "Airlinename": "Scenic Airlines",
+  "Airlinecode": "YR"
+ },
+ {
+  "Airlinename": "HOP Regional",
+  "Airlinecode": "YS"
+ },
+ {
+  "Airlinename": "Yeti Airlines",
+  "Airlinecode": "YT"
+ },
+ {
+  "Airlinename": "Euroatlantic Air",
+  "Airlinecode": "YU"
+ },
+ {
+  "Airlinename": "Mesa Airlines",
+  "Airlinecode": "YV"
+ },
+ {
+  "Airlinename": "Air Nostrum",
+  "Airlinecode": "YW"
+ },
+ {
+  "Airlinename": "Republic Airline Inc",
+  "Airlinecode": "YX"
+ },
+ {
+  "Airlinename": "Yourways",
+  "Airlinecode": "YZ"
+ },
+ {
+  "Airlinename": "Phl. AirAsia Inc",
+  "Airlinecode": "Z2"
+ },
+ {
+  "Airlinename": "Tanana Air",
+  "Airlinecode": "Z3"
+ },
+ {
+  "Airlinename": "ZagrosJet",
+  "Airlinecode": "Z4"
+ },
+ {
+  "Airlinename": "Global Africa Aviation",
+  "Airlinecode": "Z5"
+ },
+ {
+  "Airlinename": "Dnieproavia Joint Stock Aviation Co",
+  "Airlinecode": "Z6"
+ },
+ {
+  "Airlinename": "Amaszonas",
+  "Airlinecode": "Z7"
+ },
+ {
+  "Airlinename": "Amaszonas",
+  "Airlinecode": "Z8"
+ },
+ {
+  "Airlinename": "JSC Bek Air",
+  "Airlinecode": "Z9"
+ },
+ {
+  "Airlinename": "Skywings Asia",
+  "Airlinecode": "ZA"
+ },
+ {
+  "Airlinename": "Monarch Airlines",
+  "Airlinecode": "ZB"
+ },
+ {
+  "Airlinename": "FlyAfrica Zimbab",
+  "Airlinecode": "ZC"
+ },
+ {
+  "Airlinename": "EWA Air",
+  "Airlinecode": "ZD"
+ },
+ {
+  "Airlinename": "Eastar Jet",
+  "Airlinecode": "ZE"
+ },
+ {
+  "Airlinename": "AZUR air",
+  "Airlinecode": "ZF"
+ },
+ {
+  "Airlinename": "Shenzhen Airline",
+  "Airlinecode": "ZH"
+ },
+ {
+  "Airlinename": "Aigle Azur",
+  "Airlinecode": "ZI"
+ },
+ {
+  "Airlinename": "Zambezi Airlines",
+  "Airlinecode": "ZJ"
+ },
+ {
+  "Airlinename": "Great Lakes",
+  "Airlinecode": "ZK"
+ },
+ {
+  "Airlinename": "Regional Express",
+  "Airlinecode": "ZL"
+ },
+ {
+  "Airlinename": "Air Manas",
+  "Airlinecode": "ZM"
+ },
+ {
+  "Airlinename": "Naysa",
+  "Airlinecode": "ZN"
+ },
+ {
+  "Airlinename": "Paranair",
+  "Airlinecode": "ZP"
+ },
+ {
+  "Airlinename": "Azman Air",
+  "Airlinecode": "ZQ"
+ },
+ {
+  "Airlinename": "Alexandria Air",
+  "Airlinecode": "ZR"
+ },
+ {
+  "Airlinename": "Sol Air",
+  "Airlinecode": "ZS"
+ },
+ {
+  "Airlinename": "Titan Airways",
+  "Airlinecode": "ZT"
+ },
+ {
+  "Airlinename": "Sunair Aviation",
+  "Airlinecode": "ZU"
+ },
+ {
+  "Airlinename": "V Air Corporation",
+  "Airlinecode": "ZV"
+ },
+ {
+  "Airlinename": "Air Wisconsin",
+  "Airlinecode": "ZW"
+ },
+ {
+  "Airlinename": "Air Alliance",
+  "Airlinecode": "ZX"
+ },
+ {
+  "Airlinename": "China Air Cargo",
+  "Airlinecode": "ZY"
+ }
+]
+}

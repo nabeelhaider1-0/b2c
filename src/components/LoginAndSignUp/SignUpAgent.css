@@ -1,0 +1,246 @@
+.signUpAgentpage {
+  background-color: var(--grey-color);
+  width: 100%;
+  height: auto;
+}
+
+.signUpAgentPartRow {
+  margin: 4vw 4vw !important;
+  padding-bottom: 3vw !important;
+  align-items: center;
+}
+
+.signUpAgentPartColLeft img {
+  width: 90%;
+  height: 100%;
+}
+
+.signUpAgentPartColRight {
+  background-color: var(--secondary-color);
+  padding: 2vw 1vw !important;
+  border-radius: 1vw;
+  width: 45% !important;
+  box-shadow: 0 0.2vw 0.4vw rgba(0, 0, 0, 0.1);
+  padding-bottom: 0vw !important;
+  margin-bottom: 0vw !important;
+}
+
+.signUpAgentFormcontainer {
+  background-color: var(--secondary-color);
+  padding: 2vw;
+  border-radius: 1vw;
+  box-sizing: border-box;
+}
+
+.signUpAgentForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.signUpAgentForm h2 {
+  color: #101828;
+  font-size: 2.4vw;
+  font-weight: 600;
+  line-height: 2vw;
+  word-wrap: break-word;
+}
+
+.signUpAgentForm p {
+  color: #475467;
+  font-size: 1.1vw;
+  font-weight: 400;
+  line-height: 2.5vw;
+  word-wrap: break-word;
+}
+
+.signUpAgentForm label {
+  font-size: 1vw;
+  font-weight: 500;
+  line-height: 2vw;
+  word-wrap: break-word;
+}
+
+.signUpAgentForm input {
+  width: 100%;
+  padding: 0.5vw;
+  margin-bottom: 1vw;
+  border: 1px solid #ccc;
+  border-radius: 0.5vw;
+  font-size: 1vw;
+}
+
+.signUpAgentplaceholder::placeholder {
+  font-size: 1vw;
+}
+
+.signUpAgentForm button {
+  font-size: 1vw;
+  padding: 1vw;
+  margin-bottom: 1vw;
+  border: none;
+  border-radius: 0.5vw;
+  cursor: pointer;
+  background-color: var(--primary-color-dark);
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+.signUpAgentForm button:hover {
+  background-color: #112439;
+}
+
+.signUpAgentForm .google-signin {
+  background-color: var(--secondary-color);
+  border: 1px solid #ccc;
+  color: #101828;
+  display: flex;
+  font-weight: 600;
+  align-items: center;
+  gap: 0.7vw;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.signUpAgentForm .google-signin:hover {
+  background-color: rgb(233, 233, 233);
+  color: #101828;
+}
+
+.google-signin img {
+  width: 5%;
+  height: auto;
+}
+
+.alreadyAccount {
+  text-align: center;
+}
+
+.signUpAgentForm a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .signUpAgentpage {
+    background-color: var(--grey-color);
+    width: 100%;
+    height: auto;
+  }
+
+  .signUpAgentPartRow {
+    margin: 4vh 2vh !important;
+    padding-bottom: 3vh !important;
+  }
+
+  .signUpAgentPartColLeft img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .signUpAgentPartColRight {
+    background-color: var(--secondary-color);
+    padding: 2vh 1vh !important;
+    border-radius: 1vh;
+    width: 100% !important;
+    box-shadow: 0 0.2vh 0.4vh rgba(0, 0, 0, 0.1);
+    padding-bottom: 0vh !important;
+    margin-top: 5vh !important;
+  }
+
+  .signUpAgentFormcontainer {
+    background-color: var(--secondary-color);
+    padding: 2vh;
+    border-radius: 1vh;
+    box-sizing: border-box;
+  }
+
+  .signUpAgentForm {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .signUpAgentForm h2 {
+    color: #101828;
+    font-size: 2.4vh;
+    font-weight: 600;
+    line-height: 2vh;
+    word-wrap: break-word;
+  }
+
+  .signUpAgentForm p {
+    color: #475467;
+    font-size: 1.5vh;
+    font-weight: 400;
+    line-height: 2.5vh;
+    word-wrap: break-word;
+  }
+
+  .signUpAgentForm label {
+    font-size: 1.5vh;
+    font-weight: 500;
+    line-height: 2vh;
+    word-wrap: break-word;
+  }
+
+  .signUpAgentForm input {
+    width: 100%;
+    padding: 0.5vh;
+    margin-bottom: 1vh;
+    border: 1px solid #ccc;
+    border-radius: 0.5vh;
+    font-size: 1.5vh;
+  }
+
+  .signUpAgentplaceholder::placeholder {
+    font-size: 1.5vh;
+  }
+
+  .signUpAgentForm button {
+    font-size: 1.5vh;
+    padding: 1vh;
+    margin-bottom: 1vh;
+    border: none;
+    border-radius: 0.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color-dark);
+    color: var(--secondary-color);
+    transition: all 0.3s ease-in-out;
+  }
+
+  .signUpAgentForm button:hover {
+    background-color: #112439;
+  }
+
+  .signUpAgentForm .google-signin {
+    background-color: var(--secondary-color);
+    border: 1px solid #ccc;
+    color: #101828;
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    gap: 0.7vh;
+    justify-content: center;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .signUpAgentForm .google-signin:hover {
+    background-color: rgb(233, 233, 233);
+    color: #101828;
+  }
+
+  .google-signin img {
+    width: 5%;
+    height: auto;
+  }
+
+  .alreadyAccount {
+    text-align: center;
+  }
+
+  .signUpAgentForm a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+  }
+}

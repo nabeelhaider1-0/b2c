@@ -1,0 +1,141 @@
+.umrahStaticBookingDetailsHeading h5 {
+  margin-bottom: 0;
+}
+.umrahStaticBookingDetailsHeading h4 {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.6vw;
+  margin-bottom: 0;
+  text-align: left;
+  color: var(--primary-color);
+  border-bottom: 0.2vw solid var(--primary-color);
+  cursor: pointer;
+}
+
+.umrahStaticPackageHotelNameSummary {
+  font-size: 0.95vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  margin-bottom: 0;
+  color: #343434;
+  margin-top: 1vw;
+}
+.umrahStaticCheckInOutDetails h6 {
+  font-size: 0.95vw;
+  line-height: 1.2vw;
+}
+.umrahStaticCheckInOutDetails h3 {
+  font-size: 1.04vw;
+  line-height: 1.3vw;
+  margin-top: 0.4vw;
+  color: #343434;
+}
+.umrahStaticCheckInOutDetails h4 {
+  font-size: 0.95vw;
+  line-height: 1.2vw;
+  margin-bottom: 0;
+  margin-top: 0.4vw;
+}
+.umrahStaticCheckInOutDetails:first-child {
+  border-right: 0.15vw solid var(--lightgrey-color);
+  width: 50%;
+}
+.umrahStaticCheckInOutDetails:nth-child(2) {
+  padding-left: 2vw;
+}
+.umrahStaticTotalStayLength h6 {
+  font-size: 0.95vw;
+  line-height: 1.2vw;
+  margin-bottom: 0;
+}
+.hotelTotalStayLength h4 {
+  font-size: 0.95vw;
+  line-height: 1.2vw;
+  font-weight: 500;
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+.umrahStaticYourSelectionsBreakdown p {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+
+.umrahStaticTransfersSummaryMain h5 {
+  font-size: 0.95vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  margin-bottom: 0;
+  color: #343434;
+  margin-top: 0.7vw;
+}
+.umrahStaticTransfersSummaryMain p {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.2vw;
+  margin-bottom: 0;
+  color: #343434;
+  margin-top: 0.3vw;
+}
+.umarhStaticPriceBreakdownLeftSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.umarhStaticPriceBreakdownLeftSummaryMain {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vw;
+  margin-top: 1vw;
+}
+.umarhStaticPriceBreakdownLeftSummary h5 {
+  font-weight: 500;
+  font-size: 0.95vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  color: #343434;
+  margin-bottom: 0;
+}
+.umarhStaticPriceBreakdownLeftSummary h6 {
+  font-weight: 400;
+  font-size: 0.95vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  color: #4d4d4d;
+  margin-bottom: 0;
+}
+.umarhStaticPriceBreakdownLeftSummary h6 span {
+  font-weight: 600;
+}
+.umarhStaticPriceBreakdownLeftSummaryTotal {
+  color: #343434;
+}
+.umarhStaticPriceBreakdownLeftSummaryFullTotal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.7vw;
+  margin-bottom: 0.7vw;
+}
+.umarhStaticPriceBreakdownLeftSummaryFullTotal h5 {
+  font-weight: 600;
+  font-size: 1vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  color: #343434;
+  margin-bottom: 0;
+}
+.umarhStaticPriceBreakdownLeftSummaryFullTotal h6 {
+  font-weight: 600;
+  font-size: 1vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  color: #343434;
+  margin-bottom: 0;
+}

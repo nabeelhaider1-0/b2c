@@ -1,0 +1,291 @@
+/* .ums {
+  width: 100%;
+}
+
+.ums__head {
+  text-align: left;
+  width: 100%;
+  margin-bottom: 2vw;
+}
+
+.ums__title {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.ums__subtitle {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+}
+
+.ums__line {
+  width: 84%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+}
+
+.ums__node {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ums__badge {
+  width: 4.2vw;
+  height: 4.2vw;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: var(--secondary-color);
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: 1.2vw;
+}
+
+.ums__connector {
+  flex: 1;
+  border-top: 0.2vw dashed #000000;
+  margin: 0 2.5vw;
+}
+
+
+.ums__row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 2vw;
+}
+
+.ums__row--titles {
+  margin-top: 1vw;
+}
+
+.ums__stepTitle {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.2vw;
+  text-align: center;
+  color: var(--primary-color-dark);
+}
+
+.ums__note {
+  margin: 0;
+  text-align: center;
+  font-size: 0.95vw;
+  color: #6b7380;
+  font-weight: 400;
+}
+.umrahPagePoints {
+  margin-top: 2vw !important;
+}
+.umrahPagePoints .homePagePointsCol:first-child {
+  padding-left: 0;
+}
+
+@media (max-width: 900px) {
+  .ums__title {
+    font-size: 4.6vw;
+  }
+  .ums__subtitle {
+    font-size: 2.6vw;
+  }
+
+  .ums__badge {
+    width: 7vw;
+    height: 7vw;
+    font-size: 2.8vw;
+  }
+  .umsStep1 {
+    display: flex;
+  }
+  .umsStep2 {
+    display: flex;
+    flex-direction: column;
+  }
+  .ums__connector {
+    display: none;
+  }
+
+  .ums__line {
+    width: auto;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 4vh;
+  }
+
+  .ums__row {
+    grid-template-columns: 4fr;
+    row-gap: 2.4vw;
+    display: flex;
+  }
+
+  .ums__stepTitle {
+    font-size: 4vw;
+  }
+  .ums__note {
+    font-size: 3.2vw;
+  }
+  .umrahPagePoints {
+    margin-top: 3vh !important;
+  }
+  .umrahPagePoints .homePagePointsCol:first-child {
+    padding-left: 1vh !important;
+  }
+} */
+.ums {
+  width: 100%;
+}
+
+.ums__head {
+  text-align: left;
+  width: 100%;
+  margin-bottom: 2vw;
+}
+
+.ums__title {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.ums__subtitle {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+}
+
+/* Steps line */
+.ums__line {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  margin-bottom: 2vw;
+}
+
+.ums__node {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ums__badge {
+  width: 4.2vw;
+  height: 4.2vw;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: var(--secondary-color);
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: 1.2vw;
+}
+
+.ums__connector {
+  flex: 1;
+  border-top: 0.2vw dashed #000000;
+  margin: 0 2.5vw;
+}
+
+/* Titles row for desktop */
+.umsStep2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 1vw;
+}
+
+.ums__step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ums__stepTitle {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.2vw;
+  text-align: center;
+  color: var(--primary-color-dark);
+}
+
+.ums__note {
+  margin: 0;
+  text-align: center;
+  font-size: 0.95vw;
+  color: #6b7380;
+  font-weight: 400;
+}
+.umrahPagePoints {
+  margin-top: 2vw !important;
+}
+.umrahPagePoints .homePagePointsCol:first-child {
+  padding-left: 0 !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ums__title {
+    font-size: 1.63vh;
+    line-height: 1.2vh;
+  }
+  .ums__subtitle {
+    font-size: 1.2vh;
+    line-height: 1.4vh;
+  }
+
+  .ums__badge {
+    width: 4.2vh;
+    height: 4.2vh;
+    font-size: 2vh;
+  }
+
+  .ums__line {
+    flex-direction: column;
+    align-items: flex-start;
+    width: auto;
+    margin: 0;
+    margin-bottom: 4.5vh;
+  }
+
+  .ums__connector {
+    display: none;
+  }
+  .umsStep1 {
+    display: flex;
+  }
+  .umsStep2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+  }
+  .ums__stepTitle {
+    font-size: 4vw;
+  }
+
+  .ums__note {
+    font-size: 3.2vw;
+  }
+  .umrahPagePoints {
+    margin-top: 3vh !important;
+  }
+  .umrahPagePoints .homePagePointsCol:first-child {
+    padding-left: 1vh !important;
+  }
+}

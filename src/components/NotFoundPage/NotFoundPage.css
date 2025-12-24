@@ -1,0 +1,114 @@
+.notFoundPage {
+  position: relative;
+}
+
+.notFoundTopLeft {
+  position: absolute;
+  width: 8vw;
+  top: 10%;
+  left: 0%;
+}
+
+.notFoundBottomRight {
+  position: absolute;
+  width: 8vw;
+  top: 72%;
+  right: 0%;
+}
+
+.notFoundPageMain {
+  height: 100vh;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.boxdewr svg {
+  width: 28vw;
+  height: auto;
+}
+
+.websiteConstructionWarning {
+  position: absolute;
+  width: 65%;
+  top: 26%;
+  left: 50%;
+  transform: translate(-50%, -46%);
+}
+
+.blueTraingle {
+  position: absolute;
+  width: 54%;
+  top: 27%;
+  left: 50%;
+  transform: translate(-50%, -46%);
+}
+
+.websiteConstructionWarningFlighter {
+  position: absolute;
+  width: 15%;
+  top: 4%;
+  left: 42.6%;
+}
+
+.conesConstruction {
+  position: absolute;
+  width: 42%;
+  top: 43%;
+  left: 29%;
+}
+
+.notFoundPageMain h1 {
+  font-size: 2.3vw;
+  font-weight: 700;
+  line-height: 4vw;
+  text-align: left;
+  margin-bottom: 0;
+  color: #374150;
+  margin-top: 0.5vw;
+}
+
+.ConstructionHead {
+  margin-top: 0vw !important;
+}
+
+.notFoundPageMain p {
+  font-size: 1.2vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  text-align: left;
+  margin-bottom: 0;
+  color: #374150;
+  margin-top: 0vw;
+}
+
+.notFoundPageMain button {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  padding: 0.5vw 1.5vw;
+  cursor: pointer;
+  border-radius: 1.5vw;
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-align: left;
+  transition: all 0.3s ease-in-out;
+  margin-top: 1vw;
+}
+
+.notFoundPageMain button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.noInternet {
+  width: 25vw;
+  height: auto;
+}
+@media (max-width: 600px) {
+  .boxdewr svg {
+    width: 28vh;
+    height: auto;
+  }
+}

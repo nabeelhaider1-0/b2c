@@ -1,0 +1,290 @@
+.aboutUsPage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.aboutUsPageMain {
+  border-top: 0.2vw solid #e4e4e4;
+  position: relative;
+}
+
+.aboutBGFlight {
+  width: 5vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 28%;
+  left: 0%;
+}
+
+.aboutFlightBottomRight {
+  width: 13vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 72%;
+  right: 0%;
+}
+
+.aboutPageHead {
+  padding: 3vw 0vw;
+  padding-left: 7.3vw;
+  padding-right: 10vw;
+}
+
+.getToKnow h1 {
+  color: #374150;
+  font-size: 2.65vw;
+  font-weight: 700;
+  line-height: 3vw;
+  word-wrap: break-word;
+  margin-bottom: 0;
+}
+
+.borderAboutHead {
+  border-top: 0.1vw solid #999999;
+  margin-top: 1vw;
+}
+
+.getToKnow p {
+  color: #475467;
+  font-size: 1.124vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  word-wrap: break-word;
+  margin-bottom: 0;
+  margin-top: 1vw;
+}
+
+.aboutOverview {
+  margin-top: 2vw;
+}
+
+.aboutOverviewLeftCol h4 {
+  color: #343434;
+  font-size: 1.6vw;
+  font-weight: 600;
+  margin-bottom: 1.5vw;
+}
+
+.aboutOverviewLeftCol {
+  padding-right: 0 !important;
+}
+
+.aboutOverviewLeftCol p {
+  color: #475467;
+  font-size: 1.124vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  word-wrap: break-word;
+  padding-right: 3.5vw;
+  margin-top: 1vw;
+  margin-bottom: 0;
+}
+
+.aboutOverviewRightImg {
+  padding-left: 1vw;
+}
+
+.aboutOverviewRightImg img {
+  width: 32.2vw;
+  height: auto;
+  object-fit: contain;
+}
+
+.aboutVision {
+  background-color: var(--primary-color-dark-hover);
+  padding: 2vw 2vw;
+  border-radius: 1vw;
+  margin-top: 3vw;
+  margin-bottom: 3vw;
+}
+
+.aboutVision h2 {
+  color: var(--primary-color-dark);
+  font-size: 1.124vw;
+  font-weight: 500;
+  line-height: 1.8vw;
+  text-align: center;
+}
+
+.aboutVisionCore h2 {
+  color: #343434;
+  font-size: 1.5vw;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.aboutCore1 {
+  padding: 0 !important;
+  padding-left: 1.4vw !important;
+  margin-top: 1.5vw !important;
+  margin-bottom: 0 !important;
+}
+
+.aboutCore1 li {
+  color: #475467;
+  font-size: 1.124vw;
+  font-weight: 400;
+  margin-bottom: 0.4vw;
+  word-wrap: break-word;
+}
+
+.aboutCore2 {
+  display: flex;
+  gap: 3.5vw;
+  padding: 0 !important;
+  padding-left: 1.4vw !important;
+  margin-top: 1.5vw !important;
+  margin-bottom: 0 !important;
+}
+
+.aboutCore2 li {
+  color: #475467;
+  font-size: 1.124vw;
+  font-weight: 400;
+  margin-bottom: 0.4vw;
+  word-wrap: break-word;
+}
+
+.aboutTdoTeam {
+  margin-top: 2vw;
+}
+
+.aboutTdoTeam h2 {
+  color: #343434;
+  font-size: 1.5vw;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.aboutTdoTeam p {
+  color: #475467;
+  font-size: 1.124vw;
+  font-weight: 400;
+  line-height: 2vw;
+  margin-top: 1vw;
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .aboutUsPageMain {
+    border-top: 0.2vh solid #e4e4e4;
+  }
+
+  .aboutBGFlight {
+    display: none;
+  }
+
+  .aboutFlightBottomRight {
+    display: none;
+  }
+
+  .aboutPageHead {
+    padding: 3vh 0vh;
+    padding-left: 1.6vh;
+    padding-right: 1.6vh;
+  }
+
+  .getToKnow h1 {
+    font-size: 2.65vh;
+    line-height: 3vh;
+  }
+
+  .borderAboutHead {
+    border-top: 0.15vh solid #999999;
+    margin-top: 1vh;
+  }
+
+  .getToKnow p {
+    font-size: 1.3vh;
+    line-height: 1.8vh;
+    margin-top: 1vh;
+  }
+
+  .aboutOverview {
+    margin-top: 2vh;
+  }
+
+  .aboutOverviewLeftCol h4 {
+    font-size: 2vh;
+    margin-bottom: 1.5vh;
+  }
+
+  .aboutOverviewLeftCol {
+    padding-right: 0 !important;
+  }
+
+  .aboutOverviewLeftCol p {
+    font-size: 1.3vh;
+    line-height: 1.8vh;
+    padding-right: 0;
+    margin-top: 1vh;
+  }
+
+  .aboutOverviewRightImg {
+    padding-left: 0;
+    margin-top: 2vh;
+  }
+
+  .aboutOverviewRightImg img {
+    width: 100%;
+  }
+
+  .aboutVision {
+    padding: 2vh 1vh;
+    border-radius: 1vh;
+    margin-top: 3vh;
+    margin-bottom: 3vh;
+  }
+
+  .aboutVision h2 {
+    font-size: 1.3vh;
+    line-height: 1.8vh;
+  }
+
+  .aboutVisionCore h2 {
+    font-size: 1.5vh;
+  }
+
+  .aboutCore1 {
+    padding-left: 1.4vh !important;
+    margin-top: 1.5vh !important;
+    flex-direction: column;
+  }
+
+  .aboutCore1 li {
+    font-size: 1.2vh;
+    width: 100% !important;
+  }
+
+  .aboutTdoTeam {
+    margin-top: 2vw;
+  }
+
+  .aboutTdoTeam h2 {
+    font-size: 1.5vh;
+  }
+
+  .aboutTdoTeam p {
+    font-size: 1.3vh;
+    line-height: 2vh;
+    margin-top: 1vh;
+  }
+  .aboutCore2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2vh;
+    padding: 0 !important;
+    padding-left: 1.4vh !important;
+    margin-top: 1.5vh !important;
+    margin-bottom: 0 !important;
+  }
+
+  .aboutCore2 li {
+    color: #475467;
+    font-size: 1.3vh !important;
+    font-weight: 400;
+    margin-bottom: -0.8vh;
+    word-wrap: break-word;
+  }
+}

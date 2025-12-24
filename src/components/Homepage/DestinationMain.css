@@ -1,0 +1,88 @@
+.mainDestinationHomeBG {
+  background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/discountOfferHomepage.png");
+  width: 100%;
+  height: 53vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 1vw;
+}
+.mainDestinationHomeParent {
+  padding: 7vw 3vw;
+}
+.mainDestinationHomeParent h1 {
+  font-weight: 600;
+  font-size: 3.2vw;
+  line-height: 4vw;
+  color: var(--secondary-color);
+}
+.mainDestinationHomeParent h1 span {
+  font-weight: 900;
+  color: var(--primary-color);
+}
+.mainDestinationHomeParent p {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.2vw;
+  color: var(--secondary-color);
+}
+.mainDestinationHomeParent button {
+  font-size: 1.1vw;
+  padding: 0.6vw 2vw;
+  margin-bottom: 1.5vw;
+  margin-top: 0.7vw;
+  border-radius: 1.5vw;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+.mainDestinationHomeParent button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+@media (max-width: 600px) {
+  .mainDestinationHomeBG {
+    width: 100%;
+    height: 20vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: -15vw;
+    border-radius: 1vh;
+  }
+  .mainDestinationHomeParent {
+    padding: 7vh 2vh;
+  }
+  .mainDestinationHomeParent h1 {
+    font-weight: 600;
+    font-size: 2.2vh;
+    line-height: 2.2vh;
+    color: var(--secondary-color);
+  }
+  .mainDestinationHomeParent h1 span {
+    font-weight: 900;
+    color: var(--primary-color);
+  }
+  .mainDestinationHomeParent p {
+    font-weight: 400;
+    font-size: 1.04vh;
+    line-height: 1.2vh;
+    margin-bottom: 0;
+    color: var(--secondary-color);
+  }
+  .mainDestinationHomeParent button {
+    font-size: 1.1vh;
+    padding: 0.6vh 2vh;
+    margin-bottom: 0vh;
+    margin-top: 1.5vh;
+    border-radius: 1.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    transition: all 0.3s ease-in-out;
+  }
+  .mainDestinationHomeParent button:hover {
+    background-color: var(--primary-color-hover);
+  }
+}

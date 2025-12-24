@@ -1,0 +1,382 @@
+.hotelBookingdetailsHead h3 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-top: 1vw;
+  margin-bottom: 0;
+}
+
+.hotelBookingdetailsHead h2 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  background-color: var(--primary-color-dark);
+  color: var(--secondary-color);
+  padding: 0.6vw;
+  margin-top: 1vw;
+  margin-bottom: 0;
+}
+
+.guestTravelersHotel {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  width: 100%;
+}
+
+.guestTravelersHotel h3 {
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-bottom: 0;
+}
+
+.guestTravelersHotel h3:nth-child(1) {
+  width: 10%;
+}
+
+.hotelPaymentDetailFullDetail {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 1vw;
+  gap: 1vw;
+}
+
+.hotelPaymentDetailFullDetail img {
+  width: 8vw;
+  height: 10vw;
+  border-radius: 0.4vw;
+}
+
+.hotelNameAddressAmenity {
+  width: 57%;
+}
+
+.hotelNameAddressAmenity h5 {
+  font-size: 1.25vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-bottom: 0;
+}
+
+.hotelNameAddressAmenity p {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+
+.hotelNameAddressAmenity h6 {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  color: #202020;
+  margin-bottom: 0;
+  margin-top: 0.6vw;
+}
+
+.hotelNameAddressAmenity ul {
+  padding-left: 1.5vw;
+}
+
+.hotelNameAddressAmenity ul li {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  color: #202020;
+}
+
+.hotelPaymentCheckInOut {
+  margin-left: 4vw;
+}
+
+.hotelPaymentCheckInOut h4 {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.hotelPaymentCheckInOut h3 {
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+
+.hotelPaymentStatus {
+  margin-left: 9vw;
+}
+
+.hotelPaymentStatus h5 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.hotePaymentNameAddressMain {
+  display: flex;
+  margin-top: 1vw;
+}
+
+.hotePaymentNameAddress {
+  width: 42%;
+}
+
+.hotePaymentNameAddress p {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #374150;
+  margin-bottom: 0;
+}
+
+.hotePaymentNameAddressStatus h4 {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.hotePaymentNameAddressStatus h3 {
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+
+.fareRowBorderNer {
+  border-bottom: 0.15vw solid var(--lightgrey-color);
+  margin-top: 1vw;
+  margin-bottom: 1vw;
+}
+
+.flightBookingPassengersDetailsCardNewer {
+  padding-bottom: 0vw;
+}
+
+.paylaterTill p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+}
+
+.raterPlaner {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+.raterPlaner h5 {
+  font-size: 1vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color);
+  cursor: pointer;
+  margin-bottom: 0.4vw;
+  border-bottom: 0.2vw solid var(--primary-color);
+}
+.raterPlaner a {
+  text-decoration: none;
+}
+
+.FlightDetailsEndingDiv1 {
+  justify-content: space-between;
+  display: flex;
+  width: 100%;
+}
+
+.hotelSocialContacts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.2vw;
+  padding-top: 0.5vw;
+}
+
+.hotelSocialContactsElements {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.hotelSocialContactsElements i {
+  color: var(--primary-color);
+  font-size: 1.3vw;
+}
+
+.hotelSocialContactsElements a {
+  font-size: 1.15vw;
+  font-weight: 600;
+  line-height: 1.6vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+  text-decoration: none;
+}
+
+.FlightDetailsEndingDiverHotel {
+  margin-bottom: 3vw;
+}
+
+.flightBookingDetailsHeadingNew {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flightBookingDetailsHeadingNew span {
+  font-weight: 400;
+  font-size: 0.95vw;
+  line-height: 1.2vw;
+  letter-spacing: 0%;
+}
+
+.printing .hotelBookingDetailsMainer {
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.printing .flightBookingDetailsMain {
+  width: 100% !important;
+  padding: 0vw !important;
+  margin: 0 !important;
+}
+
+.printing .flightBookingDetailsHeadingNew h5 {
+  font-size: 1.4vw !important;
+  line-height: 1.7vw !important;
+}
+
+.printing .flightBookingDetailsHeadingNew span {
+  font-size: 0.9vw !important;
+}
+
+.printing .hotelNameAddressAmenity ul {
+  list-style-type: disc !important;
+}
+
+.printing .hotelNameAddressAmenity li {
+  display: list-item !important;
+}
+
+.printing .hotelNameAddressAmenity li::marker {
+  color: black !important;
+}
+
+.successCancelBookingMessage {
+  color: green;
+  font-size: 1.04vw;
+  margin-top: 1vw;
+  text-align: center;
+}
+
+.errorCancelBookingMessage {
+  color: red;
+  font-size: 1.04vw;
+  margin-top: 1vw;
+  text-align: center;
+}
+
+.overviewRefundTager {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+
+.overviewRefundTager .hotelDetailAvailableLabel1 {
+  margin-top: 1vw;
+}
+
+/* Add print-specific styles */
+@media print {
+  .hotelBookingDetailsMainer {
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .flightBookingDetailsMain {
+    padding: 0 15mm !important;
+    /* Add some padding for print margins */
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Hide unnecessary elements during print */
+  .printing button,
+  .printing .modal-trigger,
+  .printing .headernav,
+  .printing .footerPart,
+  .printing .hotelListingNavBorder {
+    display: none !important;
+  }
+}
+
+/* If inner wrappers add side padding/margins, zero them too */
+.pdf-canvas .flightBookingDetailsMain {
+  padding-left: 4.5rem !important;
+  padding-right: 4.5rem !important;
+}
+/* Only while generating the PDF */
+.pdf-canvas.flightBookingDetailsMainloger {
+  padding-left: 4.5rem !important;
+  padding-right: 4.5rem !important;
+}

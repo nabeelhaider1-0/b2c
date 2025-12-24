@@ -1,0 +1,204 @@
+.insurancePage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.insurancePageMain {
+  border-top: 0.2vw solid #e4e4e4;
+  position: relative;
+}
+
+.isuranceBGTopLeft {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 13%;
+  left: 0%;
+}
+
+.isuranceBGBottomRight {
+  width: 9vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 65%;
+  right: 0%;
+}
+
+.insurancePageHead {
+  display: flex;
+  justify-content: center;
+  height: 90vh;
+  align-items: center;
+  flex-direction: column;
+}
+
+.insurancePageHead svg {
+  width: 18vw;
+  height: auto;
+}
+
+.insurancePageHead h4 {
+  color: var(--primary-color-dark);
+  font-size: 2.7vw;
+  margin-top: 1vw;
+  font-weight: 700;
+  line-height: 3vw;
+  word-wrap: break-word;
+}
+
+.insurancePageHead p {
+  color: #000000de;
+  font-size: 1.3vw;
+  font-weight: 400;
+  word-wrap: break-word;
+  width: 50%;
+  text-align: center;
+}
+
+.insurancePageHead button {
+  padding: 0.5vw 0.8vw;
+  font-size: 1vw;
+  background-color: var(--primary-color);
+  border: none;
+  color: var(--secondary-color);
+  margin-top: 0.31vw;
+  border: none;
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.insurancePageHead button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.inquiryModalContent {
+  border-radius: 1vw !important;
+}
+
+.inquiryModalHeader {
+  padding: 0vw 1vw !important;
+  padding-top: 1vw !important;
+  border-bottom: none !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+}
+
+.inquiryModalHeader i {
+  font-size: 1.2vw;
+  color: #979797;
+}
+
+.inquiryModalBody {
+  padding: 0vw 3vw !important;
+  padding-bottom: 1.5vw !important;
+}
+
+.inquiryModaltitle {
+  color: var(--primary-color-dark);
+  font-size: 1.3vw;
+  font-weight: 600;
+}
+
+.inquiryFormModal {
+  margin-top: 1vw;
+}
+
+.inquiryNameFieldsModal input,
+textarea {
+  margin-bottom: 0.2vw;
+}
+
+@media (max-width: 600px) {
+  .insurancePageMain {
+    border-top: 0.2vh solid #e4e4e4;
+  }
+
+  .isuranceBGTopLeft {
+    width: 6vh !important;
+    height: auto !important;
+    position: absolute;
+    top: 13%;
+    left: 0%;
+  }
+
+  .isuranceBGBottomRight {
+    width: 9vh !important;
+    height: auto !important;
+    position: absolute;
+    top: 65%;
+    right: 0%;
+  }
+
+  .insurancePageHead {
+    height: 60vh;
+  }
+
+  .insurancePageHead svg {
+    width: 18vh;
+  }
+
+  .insurancePageHead h4 {
+    font-size: 3vh;
+    margin-top: 1vh;
+    line-height: 3vh;
+    margin-bottom: 0;
+  }
+
+  .insurancePageHead p {
+    font-size: 1.4vh;
+    margin-top: 1vh;
+    margin-bottom: 0;
+  }
+
+  .insurancePageHead button {
+    padding: 0.8vh 1.5vh;
+    font-size: 1.4vh;
+    margin-top: 1vh;
+    border-radius: 1.5vh;
+  }
+
+  .inquiryModalDialog {
+    top: 5%;
+    width: 90% !important;
+    display: flex !important;
+    margin: auto !important;
+  }
+
+  .inquiryModalContent {
+    border-radius: 1vh !important;
+  }
+
+  .inquiryModalHeader {
+    padding: 0vw 1vh !important;
+    padding-top: 1vh !important;
+    border-bottom: none !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+  }
+
+  .inquiryModalHeader i {
+    font-size: 2.5vh;
+    color: #979797;
+  }
+
+  .inquiryModalBody {
+    padding: 0vh 3vh !important;
+    padding-bottom: 2vh !important;
+  }
+
+  .inquiryModaltitle {
+    color: var(--primary-color-dark);
+    font-size: 2vh;
+    font-weight: 600;
+  }
+
+  .inquiryFormModal {
+    margin-top: 2vh;
+  }
+
+  .inquiryNameFieldsModal input,
+  textarea {
+    margin-bottom: 0.2vw;
+  }
+}

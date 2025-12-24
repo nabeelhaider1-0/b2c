@@ -1,0 +1,248 @@
+.umrahStaticOutboundInboundWrapper {
+  width: 100%;
+  margin-top: 2vw;
+}
+
+.umrahStaticOutboundInboundHeading {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+  margin-top: 1vw;
+}
+
+/* Route CSS*/
+.umrahStaticOutboundInboundRouteMain {
+  display: flex;
+  padding: 1vw;
+  gap: 2.5vw;
+}
+.umrahStaticOutboundInboundFlightLogo {
+  text-align: center;
+}
+.umrahStaticOutboundInboundFlightLogo img {
+  width: 8vw;
+  height: auto;
+}
+.umrahStaticOutboundInboundFlightLogo p {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+}
+.umrahStaticOutboundInboundFlightLogo h6 {
+  font-weight: 600;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+}
+.umrahStaticOutboundInboundTimeDateD h1 {
+  font-weight: 600;
+  font-size: 1.6vw;
+  line-height: 124%;
+  letter-spacing: 0%;
+  color: #737373;
+}
+.umrahStaticOutboundInboundTimeDateD span {
+  color: var(--primary-color-dark);
+}
+.umrahStaticOutboundInboundTimeDateD p {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+  width: 9.3vw;
+}
+.umrahStaticOutboundInboundTimeLine {
+  text-align: center;
+}
+.umrahStaticOutboundInboundDurationTimeLine {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+}
+.umrahStaticOutboundInboundDurationTimeLine img {
+  width: 1vw;
+  height: auto;
+}
+.umrahStaticOutboundInboundDurationLine {
+  border-top: 0.2vw solid var(--lightgrey-color);
+  width: 30vw;
+  margin: 0.4vw 0vw;
+}
+
+.umrahStaticOutboundInboundDuration {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+}
+.umrahStaticOutboundInboundFlightType {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.umrahStaticOutboundInboundTimeDateA {
+  text-align: right;
+}
+.umrahStaticOutboundInboundTimeDateA h1 {
+  font-weight: 600;
+  font-size: 1.6vw;
+  line-height: 124%;
+  letter-spacing: 0%;
+  color: #737373;
+}
+.umrahStaticOutboundInboundTimeDateA span {
+  color: var(--primary-color-dark);
+}
+.umrahStaticOutboundInboundTimeDateA p {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+  width: 9.3vw;
+}
+
+.umrahStaticOutboundInboundTravelClass p {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0;
+}
+.umrahStaticOutboundInboundTravelClass h6 {
+  font-weight: 600;
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  color: #737373;
+  margin-bottom: 0.5vw;
+  margin-top: 0.5vw;
+}
+
+@media (max-width: 768px) {
+  .umrahStaticOutboundInboundFlightLogo {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .umrahStaticOutboundInboundHeading {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #343434;
+    margin-top: 2vh;
+  }
+  .umrahStaticOutboundInboundTimeDateD h1 {
+    margin-bottom: 0;
+    font-size: 1.2vh;
+  }
+  .umrahStaticOutboundInboundTimeDateA h1 {
+    margin-bottom: 0;
+    font-size: 1.2vh;
+  }
+  .umrahStaticOutboundInboundTimeDateD p {
+    font-weight: 400;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+    margin-top: 0.5vw;
+    width: 16vw;
+  }
+  .umrahStaticOutboundInboundTimeDateA p {
+    font-weight: 400;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+    width: 16vw;
+  }
+  .umrahStaticOutboundInboundDurationLine {
+    border-top: 0.2vh solid var(--lightgrey-color);
+    width: 19vw;
+    margin: 0.4vh 0vh;
+  }
+  .umrahStaticOutboundInboundDurationTimeLine img {
+    width: 1vh;
+    height: auto;
+  }
+  .umrahStaticOutboundInboundDuration {
+    font-weight: 400;
+    font-size: 1vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+  }
+  .umrahStaticOutboundInboundFlightType {
+    font-weight: 400;
+    font-size: 1vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+  }
+  .umrahStaticOutboundInboundFlightLogo img {
+    width: 12vw;
+    height: auto;
+  }
+  .umrahStaticOutboundInboundFlightLogo p {
+    font-weight: 400;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+    margin-top: 0.5vh;
+  }
+  .umrahStaticOutboundInboundFlightLogo h6 {
+    font-weight: 600;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+    margin-top: 0.5vh;
+  }
+  .umrahStaticOutboundInboundTravelClass p {
+    font-weight: 400;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0;
+  }
+  .umrahStaticOutboundInboundTravelClass h6 {
+    font-weight: 600;
+    font-size: 0.8vh;
+    line-height: 1vh;
+    letter-spacing: 0%;
+    color: #737373;
+    margin-bottom: 0.5vw;
+    margin-top: 0.5vw;
+  }
+}

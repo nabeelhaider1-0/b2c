@@ -1,0 +1,270 @@
+.umrahStaticPacakageDetailsNamePrice {
+  align-items: flex-start;
+}
+.umrahStaticPacakageDetailsPrice {
+  flex-direction: column;
+  align-items: flex-end;
+}
+.umrahStaticPacakageDetailsPrice button {
+  padding-left: 2.3vw;
+  padding-right: 2.3vw;
+}
+.umrahStaticLocationAndDistanceMain {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.umrahStaticLocationAndDistance {
+  display: flex;
+  align-items: center;
+  gap: 0.3vw;
+}
+.umrahStaticLocationAndDistance span {
+  margin-top: 0.4vw;
+}
+.umrahstaticReviewMain {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  margin-top: 0.8vw;
+}
+.umrahstaticReviewCount {
+  display: flex;
+  align-items: center;
+  gap: 0.4vw;
+}
+.umrahstaticReviewCount p {
+  padding: 0.5vw 0.6vw;
+  font-weight: 600;
+  font-size: 0.95vw;
+  line-height: 100%;
+  background-color: var(--primary-color-dark) !important;
+  color: var(--secondary-color) !important;
+  border-radius: 0.5vw;
+  margin-bottom: 0;
+  margin-top: 0;
+}
+.umrahstaticReviewCount span {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.2vw;
+  letter-spacing: -0.02em;
+  text-align: left;
+  color: #737373;
+  margin-bottom: 0;
+}
+.umrahstaticViewAllReviews {
+  color: var(--primary-color);
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 0.15vw solid var(--primary-color);
+  margin-bottom: 0;
+  cursor: pointer;
+}
+/* Container */
+.umrahStaticPackagesInclusion {
+  margin-top: 2vw;
+}
+
+.umrahStaticPackagesInclusion > h1 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+/* Grid of items */
+.umrahStaticPackagesInclusions {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns like screenshot */
+  gap: 1.6vw; /* row/column gaps */
+}
+
+/* Single item */
+.umrahInclusionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.umrahInclusionItem svg {
+  width: 2.2vw;
+  height: auto;
+}
+
+/* Text stack */
+.umrahInclusionText {
+  font-size: 1.04vw;
+  line-height: 1.4vw;
+  color: #000000;
+}
+
+.umrahInclusionText strong {
+  font-weight: 600;
+}
+.umrahStaticPackagesInclusion p {
+  margin-top: 2vw;
+  margin-bottom: 0;
+  font-size: 1.01vw;
+  font-weight: 300;
+  line-height: 1.65vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #0c0c0c;
+}
+
+.umrahModelTravelers svg {
+  width: 6vw;
+  height: auto;
+}
+.umrahModelTravelers h2 {
+  margin-top: 2vw;
+  margin-bottom: 1vw;
+}
+.umrahModelTravelersContinueButton {
+  padding: 0.7vw 2vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  font-size: 1.04vw;
+  font-weight: 500;
+  word-wrap: break-word;
+  border-radius: 1.7vw;
+  transition: all 0.3s ease-in-out;
+  margin-top: 2vw;
+}
+.umrahModelTravelersContinueButton:hover {
+  background-color: var(--primary-color-hover);
+}
+.umrahstaticformTravelersDrop {
+  justify-content: center;
+}
+
+.umrahFrontier {
+  left: 20% !important;
+  top: 0.4vw !important;
+}
+.umrahStaticdropMenu {
+  position: relative !important ;
+}
+/* Responsive: stack to single column on small screens */
+@media (max-width: 768px) {
+  .umrahStaticPackagesInclusions {
+    grid-template-columns: 1fr;
+  }
+  .hotelDetailHotelNamePrice1 p {
+    font-size: 0.95vh;
+    margin-bottom: 1vh;
+    font-weight: 400;
+    color: #737373;
+    margin-bottom: 0;
+    margin-top: 0.5vh;
+  }
+  .umrahstaticReviewMain {
+    display: flex;
+    align-items: center;
+    gap: 1vh;
+    margin-top: 0.8vh;
+  }
+  .umrahstaticReviewCount {
+    display: flex;
+    align-items: center;
+    gap: 0.4vh;
+  }
+  .umrahstaticReviewCount p {
+    padding: 0.5vh 0.6vh;
+    font-weight: 600;
+    font-size: 0.95vh;
+    line-height: 100%;
+    background-color: var(--primary-color-dark) !important;
+    color: var(--secondary-color) !important;
+    border-radius: 0.5vh;
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+  .umrahstaticReviewCount span {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.2vh;
+    letter-spacing: -0.02em;
+    text-align: left;
+    color: #737373;
+    margin-bottom: 0;
+  }
+  .umrahstaticViewAllReviews {
+    color: var(--primary-color);
+    font-size: 1.04vh;
+    line-height: 1.4vh;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 0.15vh solid var(--primary-color);
+    margin-bottom: 0;
+    cursor: pointer;
+  }
+  .umrahStaticPacakageDetailsPrice {
+    margin-top: -7vh;
+  }
+  /* Container */
+  .umrahStaticPackagesInclusion {
+    margin-top: 2vh;
+  }
+
+  .umrahStaticPackagesInclusion > h1 {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #343434;
+    margin-bottom: 1vh;
+  }
+  .umrahInclusionItem {
+    display: flex;
+    align-items: center;
+    gap: 0.5vh;
+  }
+
+  .umrahInclusionItem svg {
+    width: 2.2vh;
+    height: auto;
+  }
+
+  /* Text stack */
+  .umrahInclusionText {
+    font-size: 1.04vh;
+    line-height: 1.4vh;
+    color: #000000;
+  }
+
+  .umrahStaticPackagesInclusion p {
+    margin-top: 2vh;
+    margin-bottom: 0;
+    font-size: 1.01vh;
+    font-weight: 300;
+    line-height: 1.65vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #0c0c0c;
+  }
+  .umrahFrontier {
+    left: 0.5vh !important;
+    top: 1.15vh !important;
+  }
+  .umrahModelTravelersContinueButton {
+    padding: 0.7vh 2vh;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    font-size: 1.04vh;
+    font-weight: 500;
+    word-wrap: break-word;
+    border-radius: 1.7vh;
+    transition: all 0.3s ease-in-out;
+    margin-top: 2vh;
+  }
+}

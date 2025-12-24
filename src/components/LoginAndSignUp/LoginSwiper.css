@@ -1,0 +1,117 @@
+.tdoSwiper {
+    width: 100%;
+    height: 100%;
+    position: relative !important;
+}
+
+.loginLeftContent {
+    width: 100%;
+    height: 100vh;
+}
+
+.signUpLeftContent {
+    width: 100%;
+    height: 100vh;
+}
+
+.signUpLeftContent img {
+    width: 90%;
+    height: 100%;
+    border-radius: 1vw;
+    filter: grayscale(10%) brightness(50%);
+}
+
+
+.loginLeftContent img {
+    width: 90%;
+    height: 100%;
+    border-radius: 1vw;
+    filter: grayscale(10%) brightness(50%);
+}
+
+
+.loginSwipertext {
+    position: absolute;
+    bottom: 7vw;
+    left: 2vw;
+    color: var(--secondary-color);
+    padding: 0.6vw;
+}
+
+.loginSwipertext h5 {
+    color: var(--secondary-color);
+    font-size: 2vw;
+    font-weight: 600;
+    line-height: 3vw;
+    padding-right: 9vw;
+    word-wrap: break-word
+}
+
+.loginSwipertext p {
+    color: var(--secondary-color);
+    font-size: 1.5vw;
+    margin-top: 1vw;
+    font-weight: 500;
+    line-height: 3vw;
+    word-wrap: break-word
+}
+
+@media (max-width: 600px) {
+    .tdoSwiper {
+        width: 100%;
+        height: 100%;
+        position: relative !important;
+    }
+
+    .loginLeftContent {
+        width: 100%;
+        height: 50vh;
+    }
+
+    .signUpLeftContent {
+        width: 100%;
+        height: 50vh;
+    }
+
+    .signUpLeftContent img {
+        width: 100%;
+        height: 100%;
+        border-radius: 1.5vh;
+        filter: grayscale(10%) brightness(50%);
+    }
+
+
+    .loginLeftContent img {
+        width: 100%;
+        height: 100%;
+        border-radius: 1.5vh;
+        filter: grayscale(10%) brightness(50%);
+    }
+
+
+    .loginSwipertext {
+        position: absolute;
+        bottom: 7vh;
+        left: 2vh;
+        color: var(--secondary-color);
+        padding: 0.6vh;
+    }
+
+    .loginSwipertext h5 {
+        color: var(--secondary-color);
+        font-size: 2vh;
+        font-weight: 600;
+        line-height: 3vh;
+        padding-right: 9vh;
+        word-wrap: break-word
+    }
+
+    .loginSwipertext p {
+        color: var(--secondary-color);
+        font-size: 1.5vh;
+        margin-top: 1vh;
+        font-weight: 500;
+        line-height: 3vh;
+        word-wrap: break-word
+    }
+}

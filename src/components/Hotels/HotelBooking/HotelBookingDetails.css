@@ -1,0 +1,968 @@
+.hotelBookingDetailsMain {
+  padding-right: 10vw;
+  padding-left: 7.5vw;
+  padding-top: 0vw;
+  padding-bottom: 1vw;
+  display: flex;
+  gap: 2vw;
+}
+
+.hotelBookingDetailsSectionLeft {
+  width: 32%;
+}
+
+.hotelBookingDetailsSectionRight {
+  width: 67%;
+}
+
+/* Hotel Booking Details Left Part  */
+
+.hotelBookingDetailsSectionContainer {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  padding: 0vw 1vw;
+  padding-top: 1.2vw;
+  padding-bottom: 1.2vw;
+}
+
+.hotelBookingDetailsHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hotelBookingDetailsHeadinger {
+  justify-content: flex-start !important;
+  gap: 1vw;
+}
+
+.roomBoardingCheckOutDetails h4 {
+  margin-bottom: 0.2vw;
+  margin-top: 0.4vw;
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+}
+
+.roomBoardingCheckOutDetails ul {
+  padding-left: 1.3vw;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+}
+
+.hotelBookingDetailsHeading h5 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-align: left;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.hotelBookingDetailsBorder {
+  border: 0.1vw solid var(--lightgrey-color);
+  margin-top: 0.7vw;
+}
+
+.hotelBookingDetailsRatingMain {
+  display: flex;
+  align-items: center;
+  gap: 0.4vw;
+  margin-top: 1vw;
+}
+
+.hotelBookingDetailsRatingMain h4 {
+  font-size: 0.95vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+}
+
+.hotelBookingDetailsRatingMain img {
+  width: 5vw;
+  height: auto;
+}
+
+.hotelBookingName {
+  font-size: 1.25vw;
+  font-weight: 600;
+  line-height: 1.6vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #202020;
+  margin-top: 0.8vw;
+}
+
+.hotelBookingAddress {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  margin-top: 0.6vw;
+}
+
+.hotelBookingAddress img {
+  width: 1.8vw;
+  height: 1.8vw;
+}
+
+.hotelBookingAddress p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  letter-spacing: -0.03vw;
+  text-align: left;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.viewHotelDetailsButton {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-align: left;
+  color: var(--primary-color);
+  border-bottom: 0.2vw solid var(--primary-color);
+  cursor: pointer;
+  display: inline-block;
+  margin-top: 1vw;
+}
+
+.hotelRoomRefundCard {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  padding: 1vw 1vw;
+  background-color: #f2f7ff;
+  margin-top: 1vw;
+}
+
+.hotelRoomRefundCard span {
+  color: #b50808;
+  font-size: 0.9vw;
+  font-weight: 500;
+  border-radius: 1vw;
+  padding: 0.3vw 0.8vw;
+  background-color: #f2eae7;
+  margin-bottom: 0.8vw;
+  display: inline-block;
+}
+
+.hotelRoomRefundCard h4 {
+  font-size: 0.95vw;
+  font-weight: 500;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #101828;
+  margin-bottom: 0;
+}
+
+.hotelBookingDetailsPriceSummaryCard {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  padding: 0vw 1vw;
+  padding-top: 1.2vw;
+  padding-bottom: 1.2vw;
+}
+
+.hotelPriceBookingSummaryDetail h6 {
+  margin-top: 1vw;
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color);
+  margin-bottom: 0;
+}
+
+.hotelPriceBookingSummaryDetail h1 {
+  margin-top: 0.5vw;
+  font-size: 1.3vw;
+  font-weight: 700;
+  line-height: 1.8vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.hotelPriceBookingSummaryDetail h5 {
+  margin-top: 0.5vw;
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 0;
+}
+
+.hotelPriceBookingSummaryDetail h3 {
+  margin-top: 0.5vw;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  padding-right: 11vw;
+  margin-bottom: 0;
+}
+
+.hotelPriceBookingSummaryDetailBorder {
+  border: 0.1vw solid var(--lightgrey-color);
+  margin-top: 0.7vw;
+}
+
+/* Fair BreakDown */
+
+.hotelPriceInfoAndSelection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1vw;
+}
+
+.hotelPriceInfoAndSelection p {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 0;
+}
+
+.changeHotelSelectionButton {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  text-align: left;
+  color: var(--primary-color);
+  border-bottom: 0.2vw solid var(--primary-color);
+  cursor: pointer;
+  display: inline-block;
+}
+
+.hotelExcludesFeeSection {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  margin-top: 1vw;
+  margin-bottom: 1vw;
+}
+
+.hotelExcludesFeeSection svg {
+  width: 1.5vw;
+  height: auto;
+}
+
+.hotelExcludesFeeSection h4 {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: #343434;
+}
+
+.hotelSummaryTax {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  margin-top: 0.5vw;
+}
+
+.roomRateComments {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: #343434;
+  margin-top: 1vw;
+}
+
+.hotelSummaryTax p {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 0;
+}
+
+.hotelSummaryTax p:first-child {
+  width: 65%;
+}
+
+.hotelBookingCancellationdetails {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hotelBookingCancellationdetails h4 {
+  font-size: 1vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color);
+  cursor: pointer;
+  margin-bottom: 0vw;
+  border-bottom: 0.2vw solid var(--primary-color);
+}
+
+.hotelBookingCancelationTitle {
+  justify-content: center !important;
+}
+
+.cancelHotelBookingConcent p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: center;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+.yesNoCancel {
+  justify-content: center;
+  gap: 2vw;
+}
+
+.yesNoCancel button {
+  padding: 0.5vw 2vw;
+}
+
+.yesNoCancel .noButton:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border: 0.15vw solid var(--primary-color);
+}
+
+.yesNoCancel .yesButton:hover {
+  background-color: white;
+  color: var(--primary-color);
+  border: 0.15vw solid var(--primary-color);
+}
+
+.canclellationBookingRulesShow h5 {
+  margin-top: 0.4vw;
+  margin-bottom: 0.4vw;
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.8vw;
+  text-align: left;
+  color: var(--primary-color-dark);
+}
+
+.canclellationBookingRulesShow p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+/* Hotel Booking Details Right Part */
+.hotelBookingDetailsSectionContainerRight {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  padding: 0vw 1vw;
+  padding-top: 1.2vw;
+  padding-bottom: 1.2vw;
+}
+
+.hotelCheckInOutMain {
+  margin-top: 1vw;
+  display: flex;
+  gap: 1vw;
+  align-items: center;
+}
+
+.hotelCheckInOutDetails:first-child {
+  border-right: 0.1vw solid var(--lightgrey-color);
+  width: 45%;
+}
+
+.hotelCheckInOutDetails:nth-child(2) {
+  padding-left: 3vw;
+}
+
+.hotelCheckInOutDetails h6 {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: var(--primary-color-dark);
+}
+
+.hotelCheckInOutDetails h3 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: var(--primary-color-dark);
+  margin-top: 0.4vw;
+}
+
+.hotelCheckInOutDetails h4 {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: #343434;
+  margin-top: 0.4vw;
+}
+
+.hotelTotalStayLength {
+  margin-top: 0.6vw;
+}
+
+.hotelTotalStayLength h6 {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+  margin-bottom: 0;
+}
+
+.hotelTotalStayLength h4 {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+  margin-top: 0.3vw;
+}
+
+.hotelYourSelections {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1vw;
+}
+
+.hotelYourSelections p {
+  margin-bottom: 0;
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+}
+
+.hotelYourSelectionsBreakdown {
+  margin-top: 1vw;
+}
+
+.hotelYourSelectionsBreakdown p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #000000;
+  margin-bottom: 0;
+  margin-top: 0.5vw;
+}
+
+/* RIght Section Second Card */
+.hotelBookingDetailsSectionContainerRight2 {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  padding: 0vw 1vw;
+  padding-top: 1.2vw;
+  padding-bottom: 1.2vw;
+  margin-top: 1vw;
+}
+
+.hotelBookingFor {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1vw;
+}
+
+.hotelBookingFor p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+.hotelBookingFor p span {
+  color: #8b8b8b;
+}
+
+.hotelBookingFor label {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.5vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 0.5vw;
+  cursor: pointer;
+}
+
+.hotelBookingFor input[type="radio"] {
+  margin-right: 0.65vw;
+  vertical-align: middle;
+  width: 1.1vw;
+  height: 1.1vw;
+  accent-color: var(--primary-color-light);
+}
+
+.flightBookingPassengersInputsRow2 {
+  display: flex;
+  margin-top: 0vw;
+  gap: 1vw;
+}
+
+.flightBookingPassengersInputsRow2 input {
+  width: 35%;
+  padding: 0.35vw 0.5vw;
+  border: 0.15vw solid var(--lightgrey-color);
+  border-radius: 0.5vw;
+  font-size: 1.04vw;
+  color: #343434;
+  font-weight: 400;
+  line-height: 1.7vw;
+  margin-bottom: 1vw;
+}
+
+.passengersFieldsLabelMailer {
+  width: 18vw;
+}
+
+.passengersDatepickerContainerHoteler {
+  width: 33%;
+}
+
+.flightBookingPassengersInputsRow2 input::placeholder {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.7vw;
+  text-align: left;
+  color: #737373;
+}
+
+.flightBookingPassengersLabel p {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #737373;
+  margin-bottom: 0;
+  margin-top: 0.2vw;
+}
+
+.hotelGuestBookingForm h3 {
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  color: #343434;
+  margin-top: 1vw;
+  margin-bottom: 0.8vw;
+}
+
+/* Additional Booking Cards */
+.additionalBookingFlightCard {
+  border: 0.15vw solid var(--lightgrey-color);
+  height: auto;
+  border-radius: 0.8vw;
+  background-color: #f2f7ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1vw;
+  padding: 1vw;
+}
+
+.additionalBookingFlighText h3 {
+  font-size: 1.25vw;
+  font-weight: 600;
+  line-height: 1.8vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-bottom: 0;
+}
+
+.additionalBookingFlighText p {
+  font-size: 0.9vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #101828;
+  margin-bottom: 0;
+  margin-top: 1vw;
+}
+
+.additionalBookingFlightCard button {
+  padding: 0.4vw 1vw;
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 0.12vw solid var(--primary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  word-wrap: break-word;
+  border-radius: 1.3vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.additionalBookingFlightCard button:hover {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+.hotelBookingID {
+  color: var(--primary-color);
+}
+
+/* Hotel Conatacts validations */
+.hotelContactErrorText {
+  margin-top: 0.4vw;
+  color: red;
+  font-size: 1.04vw;
+}
+
+.hotelPassengerErrorText {
+  margin-top: -0.9vw;
+  color: red;
+  font-size: 1.04vw;
+}
+
+.hotelPassengerErrorTexte {
+  position: absolute;
+  top: 5vw;
+  color: red;
+  font-size: 1.04vw;
+}
+
+.pricerHotelrSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  #hotelSummaryLeftMobile {
+    display: none;
+  }
+
+  .hotelBookingDetailsSectionRight {
+    width: 100%;
+  }
+
+  .hotelCheckInOutMain {
+    margin-top: 1vh;
+    gap: 1vh;
+  }
+
+  .hotelCheckInOutDetails h6 {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+  }
+
+  .hotelCheckInOutDetails h3 {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.7vh;
+    margin-top: 0.4vh;
+  }
+
+  .hotelCheckInOutDetails h4 {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+    margin-top: 0.4vh;
+  }
+
+  .hotelTotalStayLength {
+    margin-top: 0.6vh;
+  }
+
+  .hotelTotalStayLength h6 {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+    margin-bottom: 0;
+  }
+
+  .hotelTotalStayLength h4 {
+    font-size: 1.04vh;
+    font-weight: 500;
+    line-height: 1.5vh;
+    margin-bottom: 0;
+    margin-top: 0.3vh;
+  }
+
+  .hotelYourSelections {
+    margin-top: 1vh;
+  }
+
+  .hotelYourSelections p {
+    margin-bottom: 0;
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.7vh;
+    color: #343434;
+  }
+
+  .changeHotelSelectionButton {
+    font-size: 1.04vh;
+    font-weight: 600;
+    line-height: 1.5vh;
+    border-bottom: 0.2vh solid var(--primary-color);
+  }
+
+  .hotelYourSelectionsBreakdown {
+    margin-top: 1vh;
+  }
+
+  .hotelYourSelectionsBreakdown p {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+    margin-bottom: 0;
+    margin-top: 0.5vh;
+  }
+
+  .hotelGuestBookingForm h3 {
+    font-size: 1.1vh;
+    font-weight: 600;
+    line-height: 1.7vh;
+    margin-top: 1vh;
+    margin-bottom: 0.8vh;
+  }
+
+  .hotelBookingDetailsSectionContainerRight2 {
+    border: 0.15vh solid var(--lightgrey-color);
+    height: auto;
+    border-radius: 0.8vh;
+    padding: 0vh 1vh;
+    padding-top: 1.2vh;
+    padding-bottom: 1.2vh;
+    margin-top: 1vh;
+  }
+
+  .hotelBookingDetailsHeading h5 {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.5vh;
+    text-align: left;
+    color: var(--primary-color-dark);
+    margin-bottom: 0;
+  }
+
+  .hotelBookingDetailsBorder {
+    border: 0.1vh solid var(--lightgrey-color);
+    margin-top: 0.7vh;
+  }
+
+  .additionalBookingFlightCard {
+    border: 0.15vh solid var(--lightgrey-color);
+    height: auto;
+    border-radius: 0.8vh;
+    background-color: #f2f7ff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1vh;
+    padding: 1vh;
+  }
+
+  .additionalBookingFlighText h3 {
+    font-size: 1.25vh;
+    font-weight: 600;
+    line-height: 1.8vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #343434;
+    margin-bottom: 0;
+  }
+
+  .additionalBookingFlighText p {
+    font-size: 0.9vh;
+    font-weight: 400;
+    line-height: 1.3vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #101828;
+    margin-bottom: 0;
+    margin-top: 1vh;
+  }
+}
+
+/* Hotel ALflah Integration CSS */
+
+/* .modaloverlayALflah {
+  position: absolute;
+} */
+
+.modalcontentAlflah {
+  padding: 1vw 2vw;
+  z-index: 1001;
+  position: relative;
+  box-shadow: 0 0.8vw 1.2vw rgba(0, 0, 0, 0.1);
+  width: 35vw;
+}
+
+.modalcloseAlflah {
+  top: -1vw;
+}
+.AlflahErrorMessage {
+  margin-bottom: 0 !important;
+  color: red;
+  font-size: 1.04vw !important;
+  text-align: left !important;
+}
+
+.payment-modal-title {
+  font-weight: 600 !important;
+  font-size: 1.6vw !important;
+  line-height: 2vw !important;
+  letter-spacing: -2% !important;
+  text-align: left;
+  margin-bottom: 0.8vw !important;
+}
+
+.payment-required {
+  color: red;
+  margin-left: 0.2em;
+}
+
+.payment-fields-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5vw;
+  width: 100%;
+  margin-top: 0.5vw;
+}
+
+.payment-fields-column label {
+  font-weight: 400;
+  font-size: 1.04vw;
+  line-height: 1.2vw;
+  letter-spacing: 0px;
+  text-align: left;
+  color: #343434;
+}
+
+.payment-fields-column input[type="text"],
+.payment-fields-column input[type="email"],
+.payment-phone-input {
+  padding: 0.5vw 1vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  border-radius: 0.5vw;
+  font-size: 1.04vw;
+  margin-bottom: 0.2rem;
+  outline: none;
+}
+
+.payment-phone-container {
+  width: 100% !important;
+}
+
+.payment-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+
+.payment-checkbox-row input[type="checkbox"] {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--primary-color);
+}
+
+.payment-link {
+  color: var(--primary-color);
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.payment-modal-btn {
+  width: 100%;
+  border-radius: 2vw;
+  background: var(--primary-color);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1vw;
+  padding: 0.9vw 0;
+  margin-top: 0.3vw;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.payment-modal-btn:hover {
+  background: var(--primary-color-hover);
+}

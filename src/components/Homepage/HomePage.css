@@ -1,0 +1,3942 @@
+/* HomePage.css */
+.homePage-page {
+  position: relative;
+}
+
+.homePageBGTopLeft {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 29%;
+  left: 0%;
+  z-index: 1;
+  /* Lower z-index than dropdown */
+}
+
+.homePageBGMidRight {
+  width: 7vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 46.5%;
+  right: 0%;
+  z-index: 1;
+  /* Lower z-index than dropdown */
+}
+
+.homePageBGBottomLeft {
+  width: 5vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 69.5%;
+  left: 0%;
+  z-index: 1;
+  /* Lower z-index than dropdown */
+}
+
+.homePage {
+  width: 100%;
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: linear-gradient(
+      179.78deg,
+      #011101 6.02%,
+      rgba(1, 17, 1, 0) 56.38%,
+      rgba(1, 17, 1, 0) 83.32%,
+      #ffffff 86.13%
+    ),
+    url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/escapraHomeBG.png");
+}
+
+.homePageF {
+  width: 100%;
+  background-image: linear-gradient(
+      179.78deg,
+      #011101 6.02%,
+      rgba(1, 17, 1, 0) 56.38%,
+      rgba(1, 17, 1, 0) 83.32%,
+      #ffffff 86.13%
+    ),
+    url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/FLanding.png");
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.homePageH {
+  width: 100%;
+  background-image: linear-gradient(
+      179.78deg,
+      #011101 6.02%,
+      rgba(1, 17, 1, 0) 56.38%,
+      rgba(1, 17, 1, 0) 83.32%,
+      #ffffff 86.13%
+    ),
+    url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/hLanding.png");
+  height: auto;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.homePageU {
+  width: 100%;
+  height: auto;
+  background-image: linear-gradient(
+      179.78deg,
+      #011101 6.02%,
+      rgba(1, 17, 1, 0) 56.38%,
+      rgba(1, 17, 1, 0) 83.32%,
+      #ffffff 86.13%
+    ),
+    url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/umrahLanding.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 0% 68%;
+}
+
+.homePageHead {
+  padding: 0vw 7vw;
+  padding-top: 5.5vw;
+}
+
+.homePageHead h4 {
+  font-size: 3vw;
+  font-weight: 700;
+  line-height: 3.7vw;
+  text-align: left;
+  color: var(--secondary-color);
+  padding-right: 15vw;
+}
+
+.scrolling-textr {
+  color: var(--primary-color);
+}
+
+.scrolling-text {
+  display: inline-block;
+  height: 3.7vw;
+  overflow: hidden;
+  vertical-align: bottom;
+  margin-left: 1vw;
+}
+
+.scrolling-item {
+  display: block;
+  animation: scrollText 5s ease-in-out infinite;
+  color: var(--primary-color);
+}
+
+@keyframes scrollText {
+  0%,
+  20% {
+    transform: translateY(0);
+  }
+
+  33.33%,
+  53.33% {
+    transform: translateY(-3.7vw);
+  }
+
+  66.66%,
+  86.66% {
+    transform: translateY(-7.4vw);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* SearchBar.css */
+
+.homePageTabs {
+  display: flex;
+  justify-content: space-around;
+  width: 44vw;
+  margin-top: 6vw;
+}
+
+.hotelPageTabs {
+  display: flex;
+  justify-content: space-around;
+  width: 18vw;
+  margin-top: 6vw;
+}
+
+.homePageTab {
+  font-size: 1.1vw;
+  padding: 0.4vw 2vw;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 1.3vw 1.3vw 0 0;
+  background-color: var(--grey-color);
+  text-align: center;
+  flex: 1;
+  color: #505050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9vw;
+  padding-top: 1vw;
+}
+
+.homePageTabImg img {
+  width: 2.5vw;
+  height: 2.5vw;
+}
+.homePageTabImg svg {
+  width: 2.5vw;
+  height: 2.5vw;
+}
+
+.homePageTab.active {
+  background-color: var(--secondary-color);
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.search-bar-container {
+  width: 83vw;
+  padding: 2vw 3vw;
+  background-color: var(--secondary-color);
+  box-shadow: 0 0.5vw 1vw rgba(0, 0, 0, 0.1);
+  border-radius: 0vw 1vw 1vw 1vw;
+  margin-bottom: 1vw;
+  position: relative;
+  z-index: 99;
+}
+
+/* Smooth transition effect for content */
+.search-bar-container.transition .content-transition {
+  opacity: 0;
+  transform: translateY(50%);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.search-bar-container:not(.transition) .content-transition {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.homePageSearchForm {
+  display: flex;
+  gap: 1vw;
+  align-items: center;
+  position: relative;
+}
+.homePageSearchFormMulticitier {
+  position: relative;
+}
+.homePageSearchFormArrow {
+  font-size: 1.5vw;
+  margin-right: 2vw;
+}
+
+.homePageSearchForm1 {
+  display: flex;
+  gap: 1vw;
+  align-items: center;
+  margin-bottom: 1.5vw;
+}
+
+.homePageSearchFormGroup {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.homePageSearchFormGroupContainer {
+  border-radius: 0.3vw;
+  /* border: 0.1vw solid var(--lightgrey-color); */
+  display: flex;
+  gap: 1vw;
+}
+
+.invlaidHotelSearchColor {
+  border: 0.1vw solid red;
+}
+
+.invlaidHotelSearchColor1 {
+  border: 0.15vw solid red !important;
+  /* border-radius: 0.3vw; */
+}
+
+.invlaidFlightSearchColor1 {
+  border: 0.1vw solid red;
+  border-radius: 0.3vw;
+}
+
+.homeSearchErrorMessage {
+  font-size: 0.9vw;
+  color: red;
+  position: absolute;
+  bottom: -60%;
+}
+
+.homeSearchErrorMessage1 {
+  font-size: 0.9vw;
+  color: red;
+  position: absolute;
+  bottom: -45%;
+}
+
+.homeSearchErrorMessageM {
+  font-size: 0.9vw;
+  color: red;
+  position: absolute;
+  bottom: -16%;
+}
+
+.homePageSearchFormGroup input {
+  text-align: left;
+  width: 100%;
+  padding: 0.3vw 0vw;
+  padding-left: 2.5vw;
+  border-radius: 0.3vw;
+  font-size: 0.95vw;
+  cursor: pointer;
+}
+
+.react-datepicker__input-container input {
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 0.3vw 0vw;
+  padding-left: 3vw;
+  font-size: 1vw;
+  text-align: left;
+}
+
+#ReturnDates {
+  padding: 0.061vw 0vw;
+}
+
+.homePageSearchFormGroup input::placeholder {
+  color: var(--black-color);
+}
+
+.homePageSearchFormGroup select {
+  text-align: left;
+  width: 10vw;
+  padding: 0.3vw 0vw;
+  padding-left: 2.2vw;
+  border-radius: 0.3vw;
+  font-size: 1.04vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  color: var(--black-color);
+  font-weight: 400;
+}
+
+.oneWayTrip select {
+  width: 12.7vw;
+}
+.oneWayTrip {
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.3vw;
+  width: 22vw !important;
+  background-color: var(--secondary-color);
+}
+.MultiCityTrip {
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.3vw;
+  width: 22vw !important;
+  background-color: var(--secondary-color);
+}
+.MultiCityTriper {
+  border: none !important;
+}
+.oneWayTrip input {
+  padding-top: 0.44vw;
+  padding-bottom: 0.44vw;
+  border: none !important;
+  outline: none;
+  width: 100% !important;
+}
+.MultiCityTrip input {
+  padding-top: 0.44vw;
+  padding-bottom: 0.44vw;
+  border: none !important;
+  outline: none;
+  width: 100% !important;
+}
+.flightsSearchClearer {
+  margin-right: 0.2vw;
+}
+.flightsSearchClearerr {
+  margin-right: 0.7vw;
+}
+.flights-search-dropdown {
+  width: 100% !important;
+}
+
+.MultiCityTrip select {
+  width: 25.5vw;
+}
+
+.homePageSearchFormMultiCity {
+  margin-bottom: 1vw;
+}
+
+.homePageSearchFormMultiCityHead {
+  display: flex;
+  align-items: center;
+  gap: 1.5vw;
+  margin-bottom: 0.5vw;
+  margin-top: 1.5vw;
+}
+
+.homePageSearchFormMultiCityHead h2 {
+  margin-bottom: 0.5vw;
+  font-size: 1.04vw;
+  margin-bottom: 0;
+  font-weight: 600;
+  line-height: 1.6vw;
+  text-align: left;
+  color: var(--black-color);
+}
+
+.homePageSearchFormMultiCityHead p {
+  display: inline;
+  font-size: 1vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  letter-spacing: 0.0220000000298023224vw;
+  text-align: left;
+  color: var(--primary-color);
+  border-bottom: 0.15vw solid var(--primary-color);
+}
+
+.dropSelect {
+  background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/dropdown.png") !important;
+  background-size: 0.7vw 0.4vw !important;
+}
+
+.homePageSearchFormGroup .frontliner {
+  width: 1.5vw !important;
+  height: auto !important;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  left: 5%;
+  z-index: 1;
+}
+
+.hotelHomeMapper {
+  left: 3% !important;
+}
+
+.homePageSearchFormGroup .frontliner4 {
+  width: 1.5vw !important;
+  height: auto !important;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  left: 1%;
+  z-index: 1;
+}
+
+.collectiveTriper {
+  position: relative;
+  /* gap: 0.4vw; */
+}
+
+.Reverser {
+  position: absolute;
+  left: 18.2%;
+  z-index: 2;
+  border: 0.1vw solid #dadada;
+  background-color: var(--secondary-color);
+  border-radius: 50%;
+  padding: 0.32vw;
+}
+
+.flightsReverser {
+  left: 19%;
+}
+
+.Reverser img {
+  width: 1.3vw;
+  height: 1.3vw;
+}
+.Reverser svg {
+  width: 1.3vw !important;
+  height: 1.3vw !important;
+}
+
+.ReverserMulti {
+  position: absolute;
+  left: 27.8%;
+  z-index: 2;
+  border: 0.1vw solid #dadada;
+  background-color: var(--secondary-color);
+  border-radius: 50%;
+  padding: 0.32vw;
+}
+
+.ReverserMulti img {
+  width: 1.4vw;
+  height: 1.4vw;
+}
+
+.ReverserMulti svg {
+  width: 1.4vw;
+  height: 1.4vw;
+}
+
+.flightsReverserMultiCity {
+  left: 27%;
+}
+
+.homePageSearchFormGroupButton {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  padding: 0.6vw 2vw;
+  cursor: pointer;
+  border-radius: 1.5vw;
+  font-size: 1.04vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.homePageSearchFormGroupButton:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.AddRemoveMultiFlight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2vw;
+}
+
+.multiCityAddMoreFlightButton {
+  display: inline;
+  font-size: 1.04vw;
+  font-weight: 600;
+  margin-bottom: 0;
+  cursor: pointer;
+  line-height: 1.8vw;
+  letter-spacing: 0.0220000000298023224vw;
+  text-align: left;
+  color: var(--primary-color);
+  border-bottom: 0.15vw solid var(--primary-color);
+}
+
+.homePageRadioGroupContainer {
+  padding: 0.385vw 0.7vw;
+  border-radius: 0.3vw;
+  /* border: 0.1vw solid var(--lightgrey-color); */
+  display: flex;
+  gap: 1vw;
+  padding-left: 0;
+}
+
+.homePageRadiolabel {
+  position: relative;
+  cursor: pointer;
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.6vw;
+  display: flex;
+  align-items: center;
+  gap: 0.3vw;
+}
+
+.homePageRadiolabel input:checked + span {
+  font-weight: 600;
+}
+
+.homePageRadiolabel input[type="radio"] {
+  width: 1.1vw;
+  height: 1.1vw;
+  accent-color: var(--primary-color-light);
+}
+
+.umrahtab h1 {
+  font-size: 2vw;
+}
+
+.mainHomePage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+  padding-left: 7vw;
+  padding-right: 11vw;
+  padding-top: 5vw;
+  padding-bottom: 1vw;
+}
+
+.homePagePointsColImgHead {
+  border-left: 0.14vw solid var(--lightgrey-color);
+}
+.homepagepointerslefti {
+  border-left: 0 !important;
+}
+
+.homePagePointsColImgHead img {
+  width: 1.5vw;
+  height: 1.5vw;
+  margin-left: 1vw;
+  margin-bottom: 0.5vw;
+}
+.homePagePointsColImgHead svg {
+  width: 1.5vw;
+  height: 1.5vw;
+  margin-left: 1vw;
+  margin-bottom: 0.5vw;
+}
+
+.homePagePointsColImgHead h5 {
+  margin-bottom: 0.5vw;
+  margin-left: 1vw;
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: var(--primary-color-dark);
+}
+
+.homePagePointsCol p {
+  margin-left: 1vw;
+  font-size: 0.9vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  color: #737373;
+}
+
+.homePageBorderLine {
+  border: 0.1vw solid var(--lightgrey-color);
+  margin: 2vw 0vw;
+}
+
+.traveler-limit-message {
+  background-color: var(--primary-color);
+  border-radius: 0.5vw;
+  color: var(--secondary-color);
+  position: relative;
+  z-index: 9999;
+  font-size: 0.9vw;
+  padding: 0.5vw 1vw;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+.traveler-limit-message.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.hiddenIT {
+  display: none;
+}
+
+.homePageDiscovery {
+  padding-top: 0.6vw;
+}
+
+.homePageDiscovery h5 {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageDiscovery p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+  margin-bottom: 0;
+}
+
+.homePageDiscoveryOrange {
+  color: var(--primary-color);
+}
+
+.homePageDiscoveryRow {
+  margin-top: 2vw !important;
+}
+
+.homePageDiscoveryCol {
+  position: relative;
+}
+
+.homePageDiscoveryCol img {
+  height: 24vw;
+  width: 19vw;
+  object-fit: cover;
+  border-radius: 1vw;
+  filter: brightness(70%);
+  z-index: 1;
+}
+
+.homePageDiscoveryPicsDescription {
+  position: absolute;
+  bottom: 6%;
+  left: 10%;
+}
+
+.homePageDiscoveryPicsDescription h5 {
+  font-size: 1.3vw;
+  font-weight: 600;
+  line-height: 1vw;
+  text-align: left;
+  color: var(--secondary-color);
+}
+
+.homePageDiscoveryPicsDescription p {
+  font-size: 0.9vw;
+  font-weight: 400;
+  line-height: 1vw;
+  text-align: left;
+  color: var(--secondary-color);
+}
+
+.homePageBoderLineBottom {
+  border: 0.1vw solid var(--lightgrey-color);
+  margin-top: 4vw;
+  margin-bottom: 3vw;
+}
+
+.homePageFeaturedPartner {
+  padding-top: 0vw;
+  z-index: 1;
+}
+
+.homePageFeaturedPartner h5 {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageFeaturedPartnerRow {
+  margin-top: 2vw !important;
+}
+
+.homePageFeaturedPartnerCol {
+  width: 10.3vw !important;
+  margin-bottom: 3vw !important;
+}
+
+.homePageFeaturedPartnerCol img {
+  height: auto;
+  width: 7vw;
+}
+/* Auto Rotation Carusel  */
+.featured-partner-carousel {
+  overflow: hidden;
+  width: 100%;
+  background: #fff;
+  position: relative;
+  margin-top: 2vw;
+}
+
+.featured-partner-track {
+  display: flex;
+  width: max-content;
+  animation: scroll-left 100s linear infinite;
+}
+
+.featured-partner-logo {
+  flex: 0 0 auto;
+  width: 6vw;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4vw;
+}
+
+.featured-partner-logo img {
+  width: 100%;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.homePageExplore {
+  padding-bottom: 0vw;
+}
+
+.homePageExplore h5 {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageExplore p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+}
+
+.homePageExploreRow {
+  margin-top: 2vw !important;
+}
+
+.homePageExploreRowImageText {
+  display: flex;
+  width: 19vw;
+  margin-bottom: 1.7vw;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.homePageExploreRowImageText:hover {
+  background-color: var(--primary-color-dark-hover) !important;
+  border-radius: 0.5vw;
+}
+.multicityTraverlerTop {
+  margin-top: 2vw;
+}
+.homePageExploreRowImageText img {
+  height: auto;
+  width: 8vw;
+  object-fit: cover;
+  border-top-left-radius: 0.5vw;
+  border-bottom-left-radius: 0.5vw;
+}
+
+.homePageExploreRowText {
+  padding: 1vw 0vw;
+  padding-left: 1vw;
+  width: 16vw !important;
+  border-top-right-radius: 0.5vw;
+  border-bottom-right-radius: 0.5vw;
+}
+
+.homePageExploreRowText h6 {
+  margin: 0;
+  margin-top: 0.5vw;
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageExploreRowText p {
+  margin: 0;
+  margin-top: 0.7vw;
+  font-size: 0.9vw;
+  font-weight: 400;
+  line-height: 1vw;
+  text-align: left;
+  color: #737373;
+}
+
+.homePageOffers {
+  padding-bottom: 0vw;
+}
+
+.homePageOffers h5 {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageOffers p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+}
+
+.homePageOffersLeft {
+  background: linear-gradient(90deg, #052b05 0%, rgba(5, 43, 5, 0) 100.95%),
+    url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/homeDealsBG.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  padding: 1vw 2vw;
+  border-radius: 0.7vw;
+}
+
+.homePageOffersLeft h6 {
+  font-size: 2.25vw;
+  font-weight: 600;
+  line-height: 3vw;
+  text-align: left;
+  color: var(--secondary-color);
+  padding-right: 5vw;
+  margin-top: 1.7vw;
+}
+
+.homePageOffersLeft button {
+  font-size: 1.1vw;
+  padding: 0.6vw 2vw;
+  margin-bottom: 1.5vw;
+  margin-top: 0.7vw;
+  border-radius: 1.5vw;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.homePageOffersLeft button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.homePageOffersRight {
+  background-color: var(--secondary-color);
+  padding: 1vw 1vw;
+  border-radius: 0.7vw;
+  border: 0.1vw solid #7373736f;
+  display: flex;
+  gap: 1vw;
+  align-items: center;
+}
+
+.homePageOffersRight img {
+  height: 13.2vw;
+}
+
+.homePageOffersPackages h6 {
+  font-size: 1.5vw;
+  font-weight: 600;
+  line-height: 2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageOffersPackages p {
+  margin-top: 0vw;
+  margin-bottom: 0.6vw;
+  font-size: 1.02vw;
+  font-weight: 500;
+  line-height: 1.8vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageOffersPackages button {
+  font-size: 1.1vw;
+  padding: 0.6vw 2vw;
+  border-radius: 1.5vw;
+  cursor: pointer;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.homePageOffersPackages button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.homePageGetApps {
+  padding-bottom: 0vw;
+  padding-top: 2vw;
+}
+
+.homePageGetAppsColLeft h5 {
+  font-size: 1.53vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.homePageGetAppsColLeft p {
+  font-size: 0.99vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+  margin-top: 0.9vw;
+}
+
+.QrCodeAndAppLink {
+  display: flex;
+  gap: 1.7vw;
+  margin-top: 3vw;
+}
+
+.qrcode img {
+  width: 11.5vw;
+  height: 11.5vw;
+}
+
+.applinks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.61vw;
+}
+
+.appLinkGoogle {
+  width: 18vw;
+  height: 5.5vw;
+}
+
+.appLinkGoogle {
+  width: 18vw;
+  height: 5.5vw;
+}
+
+.appLinkApple {
+  width: 18vw;
+  height: 5.5vw;
+}
+
+.homePageGetAppsColRight img {
+  width: 28vw;
+  height: auto;
+  display: flex;
+  margin-left: 6vw;
+}
+
+.traveler-dropdown1 {
+  position: relative;
+  display: inline-block;
+}
+
+.travelerDropdownButton1 {
+  padding: 0.4354vw 2.5vw;
+  border-radius: 0.3vw;
+  font-size: 1vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  background-color: transparent;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 17.4vw;
+}
+
+.travelerDropdownButtonDemo {
+  padding: 0.4354vw 2.5vw;
+  border-radius: 0.3vw;
+  font-size: 1vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  background-color: transparent;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 16.4vw;
+}
+
+.travelerDropdownButton1 span {
+  position: relative;
+  left: 15%;
+  font-size: 0.9vw;
+  color: #c9c8c8;
+}
+
+.travelerDropdownButton1 span:hover {
+  color: #908e8e;
+}
+
+.traveler-dropdown1 .travelerDropdownMenu1 {
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  background-color: var(--secondary-color);
+  /* border: 0.1vw solid var(--lightgrey-color); */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: auto;
+  z-index: 9999;
+  /* Increased z-index */
+  display: flex;
+  flex-direction: column;
+  padding: 0.5vw;
+}
+
+.hotelerTraverlerDropScroll {
+  max-height: 50vh;
+  /* Maximum height */
+  overflow-y: auto;
+  overflow-x: hidden;
+  /* Enable vertical scrolling */
+}
+
+.travelerDropdownItem1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4vw 0.2vw;
+}
+
+.travelerDropdownItem1:last-child {
+  border-bottom: none;
+}
+
+.TravelersTextType1 {
+  width: 10vw;
+}
+
+.TravelersTextType1 h4 {
+  font-size: 1vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: left;
+  margin-bottom: 0;
+  color: #0c0c0c;
+}
+
+.TravelersTextType1 h6 {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.3vw;
+  text-align: left;
+  margin-bottom: 0;
+  color: #7a7e82;
+}
+
+.TravelersQuantity1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4vw;
+  border: 0.1vw solid #ccc;
+  border-radius: 0.3vw;
+  gap: 0.3vw;
+}
+
+.TravelersQuantity1 button.fa-minus {
+  background-color: var(--secondary-color);
+  border: 0.1vw solid #c2c2c2;
+  color: #202020;
+  padding: 0.5vw;
+  border-radius: 50%;
+  margin-bottom: 0;
+  cursor: pointer;
+  font-size: 1vw;
+}
+
+.TravelersQuantity1 button.fa-plus {
+  background-color: #fdf8fa;
+  border: 0.1vw solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.4vw;
+  border-radius: 50%;
+  margin-bottom: 0;
+  cursor: pointer;
+  font-size: 1vw;
+}
+
+.travelerDropdownItem1 button:focus {
+  outline: none;
+}
+
+.TravelersQuantity1 span {
+  color: #202020;
+  width: 1.2vw;
+  font-size: 0.9vw;
+  font-weight: 500;
+  line-height: 1.2vw;
+  text-align: center;
+  margin-left: 0vw;
+}
+
+.TravelersQuantityOnerow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  gap: 0;
+}
+
+.SelectedChildAge {
+  position: relative;
+}
+
+.SelectedChildAge select {
+  width: 100%;
+  padding: 0.9vw 0.4vw;
+  border: 0.1vw solid #ccc;
+  border-radius: 0.3vw;
+  font-size: 0.8vw;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg stroke='black' fill='none' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5' strokeWidth='2'/></svg>");
+  background-position: 5vw center;
+  background-repeat: no-repeat;
+  background-size: 2vw 1.5vw;
+  /* Add explicit size */
+  padding-left: 0.5vw;
+  /* Adjust this value to position text after the arrow */
+  margin-bottom: 0.3vw;
+}
+
+.SelectedChildAge select option {
+  font-size: 0.8vw;
+}
+
+.childAgesContainer {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+/* .childAgesContainer select {
+  width: 100%;
+  padding: 0.9vw 0.4vw;
+  border: 0.1vw solid #ccc;
+  border-radius: 0.3vw;
+  font-size: 0.8vw;
+  outline: none;
+  background-color: #EEEEEE;
+  appearance: none;
+} */
+
+.child-age-tag {
+  width: 100%;
+  padding: 0.9vw 0.4vw;
+  border: none;
+  border-radius: 0.3vw;
+  font-size: 0.8vw;
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Add margin only to child-age-tags that follow another child-age-tag */
+.child-age-tag + .child-age-tag,
+.childAgesContainer + .childAgesContainer .child-age-tag {
+  margin-top: 0.3vw;
+}
+
+.child-age-tag .remove-age {
+  background: #a9a9a9;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  color: var(--secondary-color);
+  font-size: 0.8vw;
+  width: 1.2vw;
+  height: 1.2vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+/* .childAgesContainer button {
+  position: absolute;
+  right: 10%;
+  top: 30%;
+  background: #5E7289;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  color: var(--secondary-color);
+  font-size: 0.8vw;
+  width: 1.2vw;
+  height: 1.2vw;
+} */
+
+.flightLoadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(0.2vw);
+  -webkit-backdrop-filter: blur(0.2vw);
+  z-index: 999999;
+}
+
+.flightLoadingOverlay svg {
+  width: 28vw !important;
+  height: auto;
+}
+.flightLoadingOverlay svg path {
+  stroke: var(--primary-color-dark) !important;
+}
+
+/* Hotel Loader  */
+.hotelLoadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(0.2vw);
+  -webkit-backdrop-filter: blur(0.2vw);
+  z-index: 999999;
+}
+
+.hotelLoadingOverlay svg path {
+  stroke: var(--primary-color-dark) !important;
+}
+
+/* Hotel Serach Location CSS */
+.hotel-search-dropdown-container {
+  position: relative;
+  width: 100%;
+  padding: 0.17vw 0vw;
+  padding-right: 0.5vw;
+  border-radius: 0.3vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  background-color: var(--secondary-color);
+}
+
+.hotel-search-box {
+  display: flex;
+  align-items: center;
+  border: 0.15vw solid #e5e7eb;
+  border-radius: 0.3vw;
+  padding: 1vw;
+  background: #fff;
+}
+
+.hotel-search-icon {
+  margin-right: 18px;
+  color: var(--primary-color);
+}
+
+.hotel-search-dropdown-container input {
+  border: none;
+  outline: none;
+  font-size: 1vw;
+  padding-left: 3vw;
+}
+
+.hotel-search-clear-btn {
+  background: #5e7289;
+  width: 1.7vw;
+  height: 1.5vw;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.suggested-searches h3 {
+  padding: 1vw;
+  padding-bottom: 0vw;
+  font-weight: 500;
+  font-size: 0.95vw;
+  line-height: 100%;
+  color: #0c0c0c;
+}
+
+.recent-searches h3 {
+  padding: 1vw;
+  padding-bottom: 0vw;
+  font-weight: 500;
+  font-size: 0.95vw;
+  line-height: 100%;
+  color: #0c0c0c;
+}
+
+.hotel-search-dropdown {
+  position: absolute;
+  top: 101%;
+  left: 0;
+  width: 26vw;
+  background: #fff;
+  /* border: 0.1vw solid var(--lightgrey-color); */
+  border-radius: 0.3vw;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.classNamehotelHomeInputDrop {
+  width: 31vw;
+}
+
+.hotel-search-dropdown-item {
+  display: flex;
+  align-items: center;
+  padding: 1vw;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hotel-search-dropdown-item:hover {
+  background: #f1f1f1;
+}
+
+.hotel-search-dropdown-icon {
+  margin-right: 0.7vw;
+  font-size: 1.4vw;
+  color: var(--primary-color);
+}
+
+.hotel-search-label {
+  font-weight: 400;
+  font-size: 0.95vw;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0c0c0c;
+}
+
+.hotel-search-location {
+  font-weight: 400;
+  font-size: 0.95vw;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0c0c0c;
+  margin-top: 0.4vw;
+}
+
+.no-results-message {
+  padding: 1vw;
+  font-size: 1.04vw;
+}
+
+/* Select Clear Button For Modification  */
+
+.css-15566be-indicatorContainer {
+  padding: 0 !important;
+  padding-right: 0.5vw !important;
+}
+
+.css-15566be-indicatorContainer svg {
+  width: 1.2vw !important;
+  height: 1.2vw !important;
+  background-color: #5e7289 !important;
+  border-radius: 50% !important;
+  color: var(--secondary-color) !important;
+  padding: 0.1vw !important;
+}
+
+.css-ivvczu-indicatorContainer {
+  padding: 0 !important;
+  padding-right: 0.5vw !important;
+}
+
+.css-ivvczu-indicatorContainer svg {
+  width: 1.2vw !important;
+  height: 1.2vw !important;
+  background-color: #5e7289 !important;
+  border-radius: 50% !important;
+  color: var(--secondary-color) !important;
+  padding: 0.1vw !important;
+}
+
+.css-crduus-indicatorContainer {
+  padding: 0 !important;
+}
+
+.css-1wmvynk-indicatorContainer {
+  padding: 0 !important;
+}
+
+.css-1wy0on6 {
+  padding: 0 !important;
+}
+
+/* elastic Laoder  */
+.elasticLoadingContainer img {
+  width: 18vw !important;
+  height: 5vw !important;
+  padding: 0vw 1vw;
+  margin-bottom: 4vw;
+  margin-top: 1vw;
+}
+.elasticLoadingContainerF img {
+  width: 13vw !important;
+  height: 5vw !important;
+  padding: 0vw 1vw;
+  margin-bottom: 4vw;
+  margin-top: 1vw;
+}
+
+@media (max-width: 600px) {
+  /* HomePage.css */
+  .homePage-page {
+    position: relative;
+  }
+
+  .homePageHead {
+    padding: 0vh 1vh;
+    padding-top: 3vh;
+  }
+
+  .homePageHead h4 {
+    font-size: 3vh;
+    font-weight: 700;
+    line-height: 3.7vh;
+    text-align: left;
+    color: var(--secondary-color);
+    padding-right: 1vh;
+  }
+
+  .scrolling-text {
+    display: inline-block;
+    height: 3.7vh;
+    overflow: hidden;
+    vertical-align: bottom;
+    margin-left: 0vh;
+  }
+
+  .scrolling-item {
+    display: block;
+    animation: scrollText 5s ease-in-out infinite;
+    color: var(--primary-color);
+  }
+
+  @keyframes scrollText {
+    0%,
+    20% {
+      transform: translateY(0);
+    }
+
+    33.33%,
+    53.33% {
+      transform: translateY(-3.7vh);
+    }
+
+    66.66%,
+    86.66% {
+      transform: translateY(-7.4vh);
+    }
+
+    100% {
+      transform: translateY(0);
+    }
+  }
+
+  /* SearchBar.css */
+  .homePageTabs {
+    display: flex;
+    justify-content: space-around;
+    width: 44vh;
+    margin-top: 6vh;
+  }
+
+  .homePageTab {
+    font-size: 1.4vh;
+    padding: 1vh 2vh;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 1.3vh 1.3vh 0 0;
+    background-color: var(--grey-color);
+    text-align: center;
+    flex: 1;
+    color: #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vh;
+  }
+
+  .homePageTabImg img {
+    width: 2.5vh;
+    height: 2.5vh;
+  }
+  .homePageTabImg svg {
+    width: 2.5vh;
+    height: 2.5vh;
+  }
+
+  .homePageTab.active {
+    background-color: var(--secondary-color);
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+
+  .search-bar-container {
+    width: 100%;
+    padding: 2vh 3vh;
+    background-color: var(--secondary-color);
+    box-shadow: 0 0.5vh 1vh rgba(0, 0, 0, 0.1);
+    border-radius: 0vh 1vh 1vh 1vh;
+    margin-bottom: 1vh;
+    z-index: 998;
+  }
+
+  /* Smooth transition effect for content */
+  .search-bar-container.transition .content-transition {
+    opacity: 0;
+    transform: translateY(10%);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .search-bar-container:not(.transition) .content-transition {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .homePageSearchForm {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    align-items: center;
+    margin-top: 1vh;
+  }
+  .recent-searches h3 {
+    padding: 1vh;
+    padding-bottom: 0vh;
+    font-weight: 500;
+    font-size: 1vh;
+    line-height: 100%;
+    color: #0c0c0c;
+  }
+
+  .homePageSearchForm1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    align-items: center;
+    margin-bottom: 1vh;
+  }
+
+  .homePageSearchFormGroup {
+    display: flex;
+    align-items: center;
+    gap: 0vh;
+    width: 100%;
+    position: relative;
+  }
+
+  .invlaidHotelSearchColor {
+    border: 0.1vh solid red !important;
+  }
+
+  .invlaidHotelSearchColor1 {
+    border: 0.1vh solid red;
+    border-radius: 0.3vh;
+  }
+
+  .invlaidFlightSearchColor1 {
+    border: 0.1vh solid red !important;
+    border-radius: 0.3vh !important;
+  }
+
+  .homeSearchErrorMessage {
+    font-size: 0.9vh;
+    color: red;
+    position: absolute;
+    bottom: -30%;
+  }
+
+  .homeSearchErrorMessage2 {
+    font-size: 0.9vh;
+    color: red;
+    position: absolute;
+    bottom: -70%;
+  }
+
+  .homeSearchErrorMessage3 {
+    bottom: 40%;
+  }
+
+  .homeSearchErrorMessage1 {
+    font-size: 0.9vh;
+    color: red;
+    position: absolute;
+    bottom: 8%;
+  }
+
+  .homePageSearchFormGroup .css-11u41wx-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .homePageSearchFormGroup .css-1yx2pdu-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+  }
+
+  .react-datepicker__input-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 3vh;
+    font-size: 1vh;
+    text-align: left;
+  }
+
+  #ReturnDates {
+    padding: 0.58vh 0vh;
+  }
+
+  .homePageSearchFormGroup input::placeholder {
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormGroup select {
+    text-align: left;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 2.2vh;
+    border-radius: 0.3vh;
+    font-size: 1.04vh;
+    border: 0.1vh solid var(--lightgrey-color);
+    color: var(--black-color);
+    font-weight: 400;
+  }
+
+  .css-yir7ni-placeholder {
+    color: #000 !important;
+  }
+
+  .oneWayTrip select {
+    width: 22.7vh;
+  }
+
+  .oneWayTrip {
+    border: 0.1vh solid var(--lightgrey-color) !important;
+    border-radius: 0.4vh;
+    width: 100% !important;
+  }
+  .MultiCityTrip {
+    border: 0.1vh solid var(--lightgrey-color) !important;
+    border-radius: 0.4vh;
+    width: 100% !important;
+  }
+  .classNameOneTriper {
+    width: 106.5% !important;
+    margin-left: 5%;
+  }
+  .oneWayTrip input {
+    padding-top: 0.44vh;
+    padding-bottom: 0.44vh;
+    border: none !important;
+    outline: none;
+    width: 100% !important;
+  }
+  .flightsSearchClearer {
+    margin-right: 0.2vh;
+  }
+  .flights-search-dropdown {
+    width: 100% !important;
+  }
+
+  .MultiCityTrip select {
+    width: 25.5vh;
+  }
+
+  .MultiCityTrip input {
+    padding-top: 0.44vh;
+    padding-bottom: 0.44vh;
+    border: none !important;
+    outline: none;
+    width: 100% !important;
+  }
+
+  .homePageSearchFormMultiCity {
+    margin-bottom: 1vh;
+  }
+
+  .homePageSearchFormMultiCityHead {
+    display: flex;
+    align-items: center;
+    gap: 1.5vh;
+    margin-bottom: 0.5vh;
+    margin-top: 1.5vh;
+  }
+
+  .homePageSearchFormMultiCityHead h2 {
+    margin-bottom: 0.5vh;
+    font-size: 1.04vh;
+    margin-bottom: 0;
+    font-weight: 600;
+    line-height: 1.6vh;
+    text-align: left;
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormMultiCityHead p {
+    display: inline;
+    font-size: 1vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    letter-spacing: 0.0220000000298023224vh;
+    text-align: left;
+    color: var(--primary-color);
+    border-bottom: 0.15vh solid var(--primary-color);
+  }
+
+  .dropSelect {
+    background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/dropdown.png") !important;
+    background-size: 0.7vh 0.4vh !important;
+  }
+
+  .homePageSearchFormGroup .frontliner {
+    width: 1.5vh !important;
+    height: auto !important;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left: 2%;
+    z-index: 1;
+  }
+
+  .homePageSearchFormGroup .frontliner1 {
+    top: 23%;
+  }
+
+  .homePageSearchFormGroupButton {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.6vh 2vh;
+    cursor: pointer;
+    border-radius: 1.5vh;
+    font-size: 1.04vh;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageSearchFormGroupButton:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .AddRemoveMultiFlight {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2vh;
+  }
+
+  .multiCityAddMoreFlightButton {
+    display: inline;
+    font-size: 1.04vh;
+    font-weight: 600;
+    margin-bottom: 0;
+    cursor: pointer;
+    line-height: 1.8vh;
+    letter-spacing: 0.0220000000298023224vh;
+    text-align: left;
+    color: var(--primary-color);
+    border-bottom: 0.15vh solid var(--primary-color);
+  }
+
+  .homePageRadiolabel {
+    position: relative;
+    cursor: pointer;
+    font-size: 1.04vh;
+    font-weight: 500;
+    line-height: 1.6vh;
+    display: flex;
+    align-items: center;
+    gap: 0.3vh;
+  }
+
+  .homePageRadiolabel input:checked + span {
+    font-weight: 600;
+  }
+
+  .homePageRadiolabel input[type="radio"] {
+    width: 1.1vh;
+    height: 1.1vh;
+  }
+
+  .umrahtab h1 {
+    font-size: 2vh;
+  }
+
+  .react-datepicker__input-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    top: -0.3vh;
+  }
+
+  .react-datepicker-wrapper {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    position: relative;
+  }
+
+  .homePageSearchFormGroupContainer {
+    width: 100%;
+    padding-top: 0.682vh;
+    padding-bottom: 0.482vh;
+    /* padding-left: 0.3vh; */
+    display: flex;
+    align-items: center;
+    /* border: 0.1vh solid var(--lightgrey-color); */
+    border-radius: 0.3vh;
+  }
+
+  .react-datepicker__input-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 2.3vh;
+    font-size: 1vh;
+    text-align: left;
+  }
+
+  .homePageSearchFormGroup input::placeholder {
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormArrow {
+    font-size: 1.8vh;
+    margin-right: 2vh;
+  }
+
+  .css-yir7ni-placeholder {
+    color: #000 !important;
+  }
+
+  .homePageSearchFormGroupButton {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.6vh 2vh;
+    cursor: pointer;
+    border-radius: 1.5vh;
+    font-size: 1.04vh;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 0;
+  }
+
+  .homePageSearchFormGroupButton:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .mainHomePage {
+    background-color: var(--secondary-color);
+    width: 100%;
+    height: auto;
+    padding-left: 2vh;
+    padding-right: 2vh;
+    padding-top: 5vh;
+    padding-bottom: 1vh;
+  }
+
+  .homePagePoints {
+    width: 100%;
+    gap: 1.3vh;
+  }
+
+  .homePagePointsCol {
+    width: 100% !important;
+    border-bottom: 0.1vh solid var(--lightgrey-color);
+  }
+
+  .homePagePointsCol:last-child {
+    border-bottom: none;
+  }
+
+  .homePagePointsColImgHead {
+    border-left: none;
+    display: flex;
+    align-items: center;
+  }
+
+  .homePagePointsColImgHead img {
+    width: 2vh;
+    height: 2vh;
+    margin-left: 0vh;
+    margin-bottom: 0.5vh;
+  }
+  .homePagePointsColImgHead svg {
+    width: 2vh;
+    height: 2vh;
+    margin-left: 0vh;
+    margin-bottom: 0.5vh;
+  }
+
+  .homePagePointsColImgHead h5 {
+    margin-bottom: 0.5vh;
+    margin-left: 1vh;
+    font-size: 1.5vh;
+    font-weight: 600;
+    line-height: 1.8vh;
+    text-align: left;
+    color: var(--primary-color-dark);
+  }
+
+  .homePagePointsCol p {
+    margin-left: 2.9vh;
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+    text-align: left;
+    color: #737373;
+  }
+
+  .homePageBorderLine {
+    border: 0.1vh solid var(--lightgrey-color);
+    margin: 2vh 0vh;
+  }
+
+  .traveler-limit-message {
+    background-color: var(--primary-color);
+    border-radius: 0.5vh;
+    color: var(--secondary-color);
+    position: relative;
+    z-index: 9999;
+    font-size: 0.9vh;
+    padding: 0.5vh 1vh;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+  }
+
+  .traveler-limit-message.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .hiddenIT {
+    display: none;
+  }
+
+  .homePageDiscovery {
+    padding-top: 0.6vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageDiscovery h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageDiscovery p {
+    font-size: 1.2vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .homePageDiscoveryOrange {
+    color: var(--primary-color);
+  }
+
+  .homePageDiscoveryRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageDiscoveryCol {
+    position: relative;
+    width: 50% !important;
+    margin-bottom: 2vh !important;
+  }
+
+  .homePageDiscoveryCol img {
+    height: 30vh;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1vh;
+    filter: brightness(70%);
+  }
+
+  .homePageDiscoveryPicsDescription {
+    position: absolute;
+    bottom: 6%;
+    left: 10%;
+  }
+
+  .homePageDiscoveryPicsDescription h5 {
+    font-size: 1.3vh;
+    font-weight: 600;
+    line-height: 1vh;
+    text-align: left;
+    color: var(--secondary-color);
+  }
+
+  .homePageDiscoveryPicsDescription p {
+    font-size: 0.9vh;
+    font-weight: 400;
+    line-height: 1vh;
+    text-align: left;
+    color: var(--secondary-color);
+  }
+
+  .homePageBoderLineBottom {
+    border: 0.1vh solid var(--lightgrey-color);
+    margin-top: 4vh;
+    margin-bottom: 3vh;
+  }
+
+  .homePageFeaturedPartner {
+    padding-top: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageFeaturedPartner h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .hotelHomeMapper {
+    left: 2% !important;
+  }
+
+  .homePageFeaturedPartnerRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageFeaturedPartnerCol {
+    width: 11vh !important;
+  }
+
+  .homePageFeaturedPartnerCol img {
+    height: auto;
+    width: 7vh;
+    margin-bottom: 2vh;
+  }
+
+  .homePageExplore {
+    padding-bottom: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageExplore h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageExplore p {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .homePageExploreRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageExploreRowCol {
+    width: 50% !important;
+  }
+
+  .homePageExploreRowImageText {
+    display: flex;
+    width: 19vh;
+    margin-bottom: 1.7vh;
+  }
+
+  .homePageExploreRowImageText img {
+    height: auto;
+    width: 8vh;
+    object-fit: cover;
+    border-top-left-radius: 0.5vh;
+    border-bottom-left-radius: 0.5vh;
+  }
+
+  .homePageExploreRowText {
+    background-color: var(--secondary-color);
+    padding: 1vh 0vh;
+    padding-left: 1vh;
+    width: 16vh !important;
+    border-top-right-radius: 0.5vh;
+    border-bottom-right-radius: 0.5vh;
+  }
+
+  .homePageExploreRowText h6 {
+    margin: 0;
+    margin-top: 0.5vh;
+    font-size: 1.1vh;
+    font-weight: 600;
+    line-height: 1vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageExploreRowText p {
+    margin: 0;
+    margin-top: 0.7vh;
+    font-size: 0.9vh;
+    font-weight: 400;
+    line-height: 1vh;
+    text-align: left;
+    color: #737373;
+  }
+
+  .homePageOffers {
+    padding-bottom: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageOffers h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffers p {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .homePageOffersLeft {
+    background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/homeDealsBG.png");
+    background-size: cover;
+    padding: 1vh 2vh;
+    border-radius: 0.7vh;
+  }
+
+  .homePageOffersLeft h6 {
+    font-size: 2.25vh;
+    font-weight: 600;
+    line-height: 3vh;
+    text-align: left;
+    color: var(--secondary-color);
+    padding-right: 5vh;
+    margin-top: 1.7vh;
+  }
+
+  .homePageOffersLeft button {
+    font-size: 1.1vh;
+    padding: 0.6vh 2vh;
+    margin-bottom: 1.5vh;
+    margin-top: 0.7vh;
+    border-radius: 1.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageOffersLeft button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .homePageOffersRight {
+    background-color: var(--secondary-color);
+    padding: 1vh 1vh;
+    border-radius: 0.7vh;
+    border: 0.1vh solid #7373736f;
+    display: flex;
+    gap: 1vh;
+    align-items: center;
+    margin-top: 2vh !important;
+  }
+
+  .homePageOffersRight img {
+    height: 13.2vh;
+  }
+
+  .homePageOffersPackages h6 {
+    font-size: 1.5vh;
+    font-weight: 600;
+    line-height: 2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffersPackages p {
+    margin-top: 0vh;
+    margin-bottom: 0.6vh;
+    font-size: 1.02vh;
+    font-weight: 500;
+    line-height: 1.8vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffersPackages button {
+    font-size: 1.1vh;
+    padding: 0.6vh 2vh;
+    border-radius: 1.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageOffersPackages button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .homePageGetApps {
+    padding-bottom: 0vh;
+    padding-top: 2vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageGetAppsColLeft h5 {
+    font-size: 1.53vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageGetAppsColLeft p {
+    font-size: 0.99vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .QrCodeAndAppLink {
+    display: flex;
+    gap: 2vh;
+    margin-top: 3vh;
+  }
+
+  .qrcode img {
+    width: 14vh;
+    height: 14vh;
+  }
+
+  .applinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4vh;
+  }
+
+  .appLinkGoogle {
+    width: 20vh;
+    height: 6.7vh;
+  }
+
+  .appLinkApple {
+    width: 20vh;
+    height: 6.7vh;
+  }
+
+  .homePageGetAppsColRight img {
+    width: 44vh;
+    height: auto;
+    display: flex;
+    margin-left: 0vh;
+    margin: auto;
+    margin-top: 4vh !important;
+  }
+
+  .css-tj5bde-Svg {
+    display: inline-block;
+    fill: currentColor;
+    line-height: 1;
+    stroke: currentColor;
+    stroke-width: 0;
+    width: 1.4vh;
+  }
+
+  .traveler-dropdown1 {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    z-index: 9999;
+    /* Added z-index */
+  }
+
+  .homePageSearchFormGroup .frontliner2 {
+    top: 25%;
+    width: 1.7vh !important;
+  }
+
+  .travelerDropdownButton1 {
+    padding: 1.182vh 2.5vh;
+    border-radius: 0.3vh;
+    font-size: 1vh;
+    border: 0.06vh solid var(--lightgrey-color);
+    background-color: transparent;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    z-index: 99999;
+  }
+
+  .flightsTravelers {
+    width: 106% !important;
+    margin-left: 2vh;
+  }
+
+  .flightsTravelersMultiCity {
+    width: 106% !important;
+  }
+
+  .travelerDropdownButton1 span {
+    position: relative;
+    left: 4%;
+    font-size: 0.9vh;
+    color: #c9c8c8;
+  }
+
+  .travelerDropdownButton1 span:hover {
+    color: #908e8e;
+  }
+
+  .traveler-dropdown1 .travelerDropdownMenu1 {
+    position: absolute;
+    top: 100%;
+    left: 0%;
+    background-color: var(--secondary-color);
+    /* border: 0.1vh solid var(--lightgrey-color); */
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5vh;
+  }
+
+  .travelerDropdownItem1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4vh 0.2vh;
+  }
+
+  .travelerDropdownItem1:last-child {
+    border-bottom: none;
+  }
+
+  .TravelersTextType1 {
+    width: 10vh;
+  }
+
+  .TravelersTextType1 h4 {
+    font-size: 1.3vh !important;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    margin-bottom: 0;
+    color: #0c0c0c;
+  }
+
+  .TravelersTextType1 h6 {
+    font-size: 0.95vh;
+    font-weight: 400;
+    line-height: 1.3vh;
+    text-align: left;
+    margin-bottom: 0;
+    color: #7a7e82;
+  }
+
+  .TravelersQuantity1 {
+    display: flex;
+    align-items: center;
+    gap: 0.3vh;
+  }
+
+  .TravelersQuantity1 button.fa-plus {
+    background-color: #fdf8fa;
+    border: 0.1vh solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.4vh;
+    border-radius: 50%;
+    margin-bottom: 0;
+    cursor: pointer;
+  }
+
+  .travelerDropdownItem1 button:focus {
+    outline: none;
+  }
+
+  .TravelersQuantity1 span {
+    color: #202020;
+    width: 1.2vh;
+    font-size: 0.9vh;
+    font-weight: 500;
+    line-height: 1.2vh;
+    text-align: center;
+    margin-left: 0vh;
+  }
+
+  .flightLoadingOverlay svg {
+    width: 28vh !important;
+    height: auto;
+  }
+}
+
+/* Hotel Loader  */
+.hotelLoadingOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(0.2vw);
+  -webkit-backdrop-filter: blur(0.2vw);
+  z-index: 999999;
+}
+
+.hotelLoadingOverlay svg {
+  width: 20vw !important;
+  height: auto;
+}
+
+.hotelLoadingOverlay svg path {
+  stroke: var(--primary-color-dark) !important;
+}
+
+@media (max-width: 600px) {
+  /* HomePage.css */
+  .homePage-page {
+    position: relative;
+  }
+
+  .homePageBGTopLeft {
+    display: none;
+  }
+
+  .hotelLoadingOverlay svg {
+    width: 25vh !important;
+    height: auto;
+  }
+
+  .homePageBGMidRight {
+    display: none;
+  }
+
+  .homePageBGBottomLeft {
+    display: none;
+  }
+
+  .homePageHead {
+    padding: 0vh 1vh;
+    padding-top: 3vh;
+  }
+
+  .homePageHead h4 {
+    font-size: 3vh;
+    font-weight: 700;
+    line-height: 3.7vh;
+    text-align: left;
+    color: var(--secondary-color);
+    padding-right: 1vh;
+  }
+
+  .scrolling-text {
+    display: inline-block;
+    height: 3.7vh;
+    overflow: hidden;
+    vertical-align: bottom;
+    margin-left: 0vh;
+  }
+
+  .scrolling-item {
+    display: block;
+    animation: scrollText 5s ease-in-out infinite;
+    color: var(--primary-color);
+  }
+
+  @keyframes scrollText {
+    0%,
+    20% {
+      transform: translateY(0);
+    }
+
+    33.33%,
+    53.33% {
+      transform: translateY(-3.7vh);
+    }
+
+    66.66%,
+    86.66% {
+      transform: translateY(-7.4vh);
+    }
+
+    100% {
+      transform: translateY(0);
+    }
+  }
+
+  /* SearchBar.css */
+  .homePageTabs {
+    display: flex;
+    justify-content: space-around;
+    width: 44vh;
+    margin-top: 6vh;
+  }
+
+  .homePageTab {
+    font-size: 1.4vh;
+    padding: 1vh 2vh;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 1.3vh 1.3vh 0 0;
+    background-color: var(--grey-color);
+    text-align: center;
+    flex: 1;
+    color: #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vh;
+  }
+
+  .homePageTab.active {
+    background-color: var(--secondary-color);
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+
+  .homePageSearchForm1 {
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    align-items: center;
+    margin-bottom: 1vh;
+  }
+
+  .invlaidHotelSearchColor {
+    border: 0.1vh solid red !important;
+  }
+
+  .invlaidHotelSearchColor1 {
+    border: 0.1vh solid red;
+    border-radius: 0.3vh;
+  }
+
+  .invlaidFlightSearchColor1 {
+    border: 0.1vh solid red !important;
+    border-radius: 0.3vh !important;
+  }
+
+  .homeSearchErrorMessage {
+    font-size: 0.9vh;
+    color: red;
+    position: absolute;
+    bottom: -49%;
+  }
+
+  .homeSearchErrorMessage2 {
+    font-size: 0.9vh;
+    color: red;
+    position: absolute;
+    bottom: -70%;
+  }
+
+  .homeSearchErrorMessage3 {
+    bottom: 40%;
+  }
+
+  .homePageSearchFormGroup input {
+    padding: 1vh 0vh;
+    padding-left: 2.5vh;
+    border-radius: 0.3vh;
+    font-size: 1.2vh;
+    cursor: pointer;
+  }
+
+  .no-results-message {
+    padding: 1vh;
+    font-size: 1.04vh;
+  }
+
+  .hotel-search-dropdown {
+    position: absolute;
+    top: 101%;
+    width: 100%;
+    background: #fff;
+    /* border: 0.1vh solid var(--lightgrey-color); */
+    border-radius: 0.3vh;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    max-height: auto;
+    overflow-y: auto;
+    z-index: 100000;
+  }
+
+  .hotel-search-clear-btn {
+    width: 1.8vh;
+    height: 1.8vh;
+    font-size: 1vh;
+    margin-right: 0.5vh;
+  }
+
+  .elasticLoadingContainer img {
+    width: 30vh !important;
+    height: 5vh !important;
+    padding: 0vh 1vh;
+    margin-bottom: 4vh;
+    margin-top: 2vh;
+  }
+
+  .suggested-searches h3 {
+    padding: 1vh;
+    font-size: 1.04vh;
+  }
+
+  .hotel-search-dropdown-item {
+    padding: 1vh;
+  }
+
+  .hotel-search-dropdown-icon {
+    margin-right: 0.5vh;
+    font-size: 1.4vh;
+  }
+
+  .hotel-search-label {
+    font-size: 1.04vh;
+  }
+
+  .hotel-search-location {
+    font-size: 1.04vh;
+    margin-top: 0.4vh;
+  }
+
+  .homePageSearchFormGroup .css-11u41wx-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .homePageSearchFormGroup .css-lq3p5s-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .homePageSearchFormGroup .css-13jhke1-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .homePageSearchFormGroup .css-1bl0anc-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .homePageSearchFormGroup .css-zra3jo-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+    min-height: 1vh !important;
+  }
+
+  .Reverser {
+    position: absolute;
+    left: 92%;
+    top: 12%;
+    z-index: 2;
+    border: 0.1vh solid #dadada;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    padding: 0.32vh;
+  }
+  .flightsReverser {
+    left: 96%;
+  }
+  .Reverser img {
+    width: 3vh;
+    height: auto;
+    rotate: 90deg;
+  }
+  .Reverser svg {
+    width: 3vh !important;
+    height: auto !important;
+    rotate: 90deg;
+  }
+
+  .ReverserMulti {
+    position: absolute;
+    left: 92%;
+    top: 5%;
+    z-index: 2;
+    border: 0.1vh solid #dadada;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    padding: 0.32vh;
+    margin-top: 2vh;
+  }
+
+  .ReverserMulti img {
+    width: 3vh;
+    height: auto;
+    rotate: 90deg;
+  }
+
+  .flightsReverserMultiCity {
+    left: 97%;
+    top: 6%;
+  }
+  .ReverserMulti svg {
+    width: 3vh;
+    height: auto;
+    rotate: 90deg;
+  }
+  .homePageSearchFormGroup .css-1y5o33s-menu {
+    z-index: 999999;
+  }
+
+  .homePageSearchFormGroup .css-1yx2pdu-control {
+    width: 83vw !important;
+    border-radius: 0.5vh !important;
+    font-size: 1.04vh !important;
+  }
+
+  .react-datepicker__input-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 3vh;
+    font-size: 1vh;
+    text-align: left;
+  }
+
+  #ReturnDates {
+    padding: 0.58vh 0vh;
+  }
+
+  .homePageSearchFormGroup input::placeholder {
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormGroup select {
+    text-align: left;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 2.2vh;
+    border-radius: 0.3vh;
+    font-size: 1.04vh;
+    border: 0.1vh solid var(--lightgrey-color);
+    color: var(--black-color);
+    font-weight: 400;
+  }
+
+  .css-yir7ni-placeholder {
+    color: #000 !important;
+  }
+
+  .oneWayTrip select {
+    width: 22.7vh;
+  }
+
+  .flightsDaterr {
+    margin-left: 2vh;
+  }
+
+  .MultiCityTrip select {
+    width: 25.5vh;
+  }
+
+  .homePageSearchFormMultiCity {
+    margin-bottom: 1vh;
+  }
+
+  .homePageSearchFormMultiCityHead {
+    display: flex;
+    align-items: center;
+    gap: 1.5vh;
+    margin-bottom: 0.5vh;
+    margin-top: 1.5vh;
+  }
+
+  .homePageSearchFormMultiCityHead h2 {
+    margin-bottom: 0.5vh;
+    font-size: 1.04vh;
+    margin-bottom: 0;
+    font-weight: 600;
+    line-height: 1.6vh;
+    text-align: left;
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormMultiCityHead p {
+    display: inline;
+    font-size: 1vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    letter-spacing: 0.0220000000298023224vh;
+    text-align: left;
+    color: var(--primary-color);
+    border-bottom: 0.15vh solid var(--primary-color);
+  }
+
+  .dropSelect {
+    background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/dropdown.png") !important;
+    background-size: 0.7vh 0.4vh !important;
+  }
+
+  .homePageSearchFormGroup .frontliner4 {
+    width: 1.5vh !important;
+    height: auto !important;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left: 2%;
+    z-index: 1;
+    top: 30%;
+  }
+
+  .frontliner4 {
+    z-index: 10000 !important;
+  }
+
+  .homePageSearchFormGroup .frontliner1 {
+    top: 23%;
+  }
+
+  .homePageSearchFormGroupButton {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.6vh 2vh;
+    cursor: pointer;
+    border-radius: 1.5vh;
+    font-size: 1.04vh;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageSearchFormGroupButton:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .AddRemoveMultiFlight {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2vh;
+  }
+
+  .multiCityAddMoreFlightButton {
+    display: inline;
+    font-size: 1.04vh;
+    font-weight: 600;
+    margin-bottom: 0;
+    cursor: pointer;
+    line-height: 1.8vh;
+    letter-spacing: 0.0220000000298023224vh;
+    text-align: left;
+    color: var(--primary-color);
+    border-bottom: 0.15vh solid var(--primary-color);
+  }
+
+  .homePageRadiolabel {
+    position: relative;
+    cursor: pointer;
+    font-size: 1.04vh;
+    font-weight: 500;
+    line-height: 1.6vh;
+    display: flex;
+    align-items: center;
+    gap: 0.3vh;
+  }
+
+  .homePageRadiolabel input:checked + span {
+    font-weight: 600;
+  }
+
+  .homePageRadiolabel input[type="radio"] {
+    width: 1.1vh;
+    height: 1.1vh;
+  }
+
+  .umrahtab h1 {
+    font-size: 2vh;
+  }
+
+  .react-datepicker__input-container {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    top: -0.3vh;
+  }
+
+  .react-datepicker-wrapper {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    position: relative;
+  }
+
+  .homePageSearchFormGroupContainer {
+    width: 100%;
+    padding-top: 0.682vh;
+    padding-bottom: 0.482vh;
+    /* padding-left: 0.3vh; */
+    display: flex;
+    align-items: center;
+    /* border: 0.1vh solid var(--lightgrey-color); */
+    border-radius: 0.3vh;
+  }
+
+  .react-datepicker__input-container input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.3vh 0vh;
+    padding-left: 2.3vh;
+    font-size: 1vh;
+    text-align: left;
+  }
+
+  .homePageSearchFormGroup input::placeholder {
+    color: var(--black-color);
+  }
+
+  .homePageSearchFormArrow {
+    font-size: 1.8vh;
+    margin-right: 2vh;
+  }
+
+  .css-yir7ni-placeholder {
+    color: #000 !important;
+  }
+
+  /* .homePageSearchFormGroup i {
+    font-size: 1.5vh;
+    color: var(--primary-color);
+    position: absolute;
+    display: flex;
+    align-items: center;
+    left: 1%;
+    z-index: 2;
+    pointer-events: none;
+  } */
+
+  .homePageSearchFormGroupButton {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.6vh 2vh;
+    cursor: pointer;
+    border-radius: 1.5vh;
+    font-size: 1.04vh;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 0;
+  }
+
+  .homePageSearchFormGroupButton:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .homePageRadioGroupContainer {
+    padding: 1.1vh 0.7vh;
+    width: 100% !important;
+    border-radius: 0.3vh;
+    /* border: 0.1vh solid var(--lightgrey-color); */
+    display: flex;
+    gap: 1vh;
+  }
+
+  .mainHomePage {
+    background-color: var(--secondary-color);
+    width: 100%;
+    height: auto;
+    padding-left: 2vh;
+    padding-right: 2vh;
+    padding-top: 5vh;
+    padding-bottom: 1vh;
+  }
+
+  .homePagePoints {
+    width: 100%;
+    gap: 1.3vh;
+  }
+
+  .homePagePointsCol {
+    width: 100% !important;
+    border-bottom: 0.1vh solid var(--lightgrey-color);
+  }
+
+  .homePagePointsCol:last-child {
+    border-bottom: none;
+  }
+
+  .homePagePointsColImgHead {
+    border-left: none;
+    display: flex;
+    align-items: center;
+  }
+
+  .homePagePointsColImgHead h5 {
+    margin-bottom: 0.5vh;
+    margin-left: 1vh;
+    font-size: 1.5vh;
+    font-weight: 600;
+    line-height: 1.8vh;
+    text-align: left;
+    color: var(--primary-color-dark);
+  }
+
+  .homePagePointsCol p {
+    margin-left: 2.9vh;
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.5vh;
+    text-align: left;
+    color: #737373;
+  }
+
+  .homePageBorderLine {
+    border: 0.1vh solid var(--lightgrey-color);
+    margin: 2vh 0vh;
+  }
+
+  .traveler-limit-message {
+    background-color: var(--primary-color);
+    border-radius: 0.5vh;
+    color: var(--secondary-color);
+    position: relative;
+    z-index: 9999;
+    font-size: 0.9vh;
+    padding: 0.5vh 1vh;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+  }
+
+  .traveler-limit-message.show {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .hiddenIT {
+    display: none;
+  }
+
+  .homePageDiscovery {
+    padding-top: 0.6vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageDiscovery h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageDiscoveryOrange {
+    color: var(--primary-color);
+  }
+
+  .homePageDiscoveryRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageDiscoveryCol {
+    position: relative;
+    width: 50% !important;
+    margin-bottom: 2vh !important;
+  }
+
+  .homePageDiscoveryCol img {
+    height: 30vh;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 1vh;
+    filter: brightness(70%);
+  }
+
+  .homePageDiscoveryPicsDescription {
+    position: absolute;
+    bottom: 6%;
+    left: 10%;
+  }
+
+  .homePageDiscoveryPicsDescription h5 {
+    font-size: 1.3vh;
+    font-weight: 600;
+    line-height: 1vh;
+    text-align: left;
+    color: var(--secondary-color);
+  }
+
+  .homePageDiscoveryPicsDescription p {
+    font-size: 0.9vh;
+    font-weight: 400;
+    line-height: 1vh;
+    text-align: left;
+    color: var(--secondary-color);
+  }
+
+  .homePageBoderLineBottom {
+    border: 0.1vh solid var(--lightgrey-color);
+    margin-top: 4vh;
+    margin-bottom: 3vh;
+  }
+
+  .homePageFeaturedPartner {
+    padding-top: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageFeaturedPartner h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageFeaturedPartnerRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageFeaturedPartnerCol {
+    width: 11vh !important;
+  }
+
+  .homePageFeaturedPartnerCol img {
+    height: auto;
+    width: 7vh;
+    margin-bottom: 2vh;
+  }
+
+  .homePageExplore {
+    padding-bottom: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageExplore h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageExplore p {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .homePageExploreRow {
+    margin-top: 2vh !important;
+  }
+
+  .homePageExploreRowCol {
+    width: 50% !important;
+  }
+
+  .homePageExploreRowImageText {
+    display: flex;
+    width: 19vh;
+    margin-bottom: 1.7vh;
+  }
+
+  .homePageExploreRowImageText img {
+    height: auto;
+    width: 8vh;
+    object-fit: cover;
+    border-top-left-radius: 0.5vh;
+    border-bottom-left-radius: 0.5vh;
+  }
+
+  .homePageExploreRowText {
+    background-color: var(--secondary-color);
+    padding: 1vh 0vh;
+    padding-left: 1vh;
+    width: 16vh !important;
+    border-top-right-radius: 0.5vh;
+    border-bottom-right-radius: 0.5vh;
+  }
+
+  .homePageExploreRowText h6 {
+    margin: 0;
+    margin-top: 0.5vh;
+    font-size: 1.1vh;
+    font-weight: 600;
+    line-height: 1vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageExploreRowText p {
+    margin: 0;
+    margin-top: 0.7vh;
+    font-size: 0.9vh;
+    font-weight: 400;
+    line-height: 1vh;
+    text-align: left;
+    color: #737373;
+  }
+
+  .homePageOffers {
+    padding-bottom: 0vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageOffers h5 {
+    font-size: 1.63vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffers p {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .homePageOffersLeft {
+    background-image: url("https://escapra-assets.s3.eu-west-1.amazonaws.com/public/homeDealsBG.png");
+    background-size: cover;
+    padding: 1vh 2vh;
+    border-radius: 0.7vh;
+  }
+
+  .homePageOffersLeft h6 {
+    font-size: 2.25vh;
+    font-weight: 600;
+    line-height: 3vh;
+    text-align: left;
+    color: var(--secondary-color);
+    padding-right: 5vh;
+    margin-top: 1.7vh;
+  }
+
+  .homePageOffersLeft button {
+    font-size: 1.1vh;
+    padding: 0.6vh 2vh;
+    margin-bottom: 1.5vh;
+    margin-top: 0.7vh;
+    border-radius: 1.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageOffersLeft button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .homePageOffersRight {
+    background-color: var(--secondary-color);
+    padding: 1vh 1vh;
+    border-radius: 0.7vh;
+    border: 0.1vh solid #7373736f;
+    display: flex;
+    gap: 1vh;
+    align-items: center;
+    margin-top: 2vh !important;
+  }
+
+  .homePageOffersRight img {
+    height: 13.2vh;
+  }
+
+  .homePageOffersPackages h6 {
+    font-size: 1.5vh;
+    font-weight: 600;
+    line-height: 2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffersPackages p {
+    margin-top: 0vh;
+    margin-bottom: 0.6vh;
+    font-size: 1.02vh;
+    font-weight: 500;
+    line-height: 1.8vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageOffersPackages button {
+    font-size: 1.1vh;
+    padding: 0.6vh 2vh;
+    border-radius: 1.5vh;
+    cursor: pointer;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .homePageOffersPackages button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .homePageGetApps {
+    padding-bottom: 0vh;
+    padding-top: 2vh;
+    position: relative;
+    z-index: 1;
+  }
+
+  .homePageGetAppsColLeft h5 {
+    font-size: 1.53vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .homePageGetAppsColLeft p {
+    font-size: 0.99vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    color: #737373;
+    margin-top: 0.9vh;
+  }
+
+  .QrCodeAndAppLink {
+    display: flex;
+    gap: 2vh;
+    margin-top: 3vh;
+  }
+
+  .qrcode img {
+    width: 14vh;
+    height: 14vh;
+  }
+
+  .applinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4vh;
+  }
+
+  .appLinkGoogle {
+    width: 20vh;
+    height: 6.7vh;
+  }
+
+  .appLinkApple {
+    width: 20vh;
+    height: 6.7vh;
+  }
+
+  .homePageGetAppsColRight img {
+    width: 44vh;
+    height: auto;
+    display: flex;
+    margin-left: 0vh;
+    margin: auto;
+    margin-top: 4vh !important;
+  }
+
+  .css-tj5bde-Svg {
+    display: inline-block;
+    fill: currentColor;
+    line-height: 1;
+    stroke: currentColor;
+    stroke-width: 0;
+    width: 1.4vh;
+  }
+
+  .traveler-dropdown1 {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    z-index: 9999;
+    /* Added z-index */
+  }
+
+  .homePageSearchFormGroup .frontliner2 {
+    top: 25%;
+    width: 1.7vh !important;
+  }
+
+  .travelerDropdownItem1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4vh 0.2vh;
+  }
+
+  .travelerDropdownItem1:last-child {
+    border-bottom: none;
+  }
+
+  .TravelersTextType1 {
+    width: 10vh;
+  }
+
+  .TravelersTextType1 h4 {
+    font-size: 1.3vh !important;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: left;
+    margin-bottom: 0;
+    color: #0c0c0c;
+  }
+
+  .TravelersTextType1 h6 {
+    font-size: 0.95vh;
+    font-weight: 400;
+    line-height: 1.3vh;
+    text-align: left;
+    margin-bottom: 0;
+    color: #7a7e82;
+  }
+
+  .TravelersQuantity1 {
+    display: flex;
+    align-items: center;
+    gap: 0.3vh;
+    margin-top: 0.9vh;
+    padding: 0.32vh;
+  }
+
+  .TravelersQuantity1 button.fa-minus {
+    background-color: var(--secondary-color);
+    border: 0.1vh solid #c2c2c2;
+    color: #202020;
+    padding: 0.4vh;
+    border-radius: 50%;
+    margin-bottom: 0;
+    cursor: pointer;
+    font-size: 0.8vh;
+  }
+
+  .TravelersQuantity1 button.fa-plus {
+    background-color: #fdf8fa;
+    border: 0.1vh solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.4vh;
+    border-radius: 50%;
+    margin-bottom: 0;
+    cursor: pointer;
+    font-size: 0.8vh;
+  }
+
+  .travelerDropdownItem1 button:focus {
+    outline: none;
+  }
+
+  .TravelersQuantity1 span {
+    color: #202020;
+    width: 1.2vh;
+    font-size: 0.9vh;
+    font-weight: 500;
+    line-height: 1.2vh;
+    text-align: center;
+    margin-left: 0vh;
+  }
+
+  .flightLoadingOverlay svg {
+    width: 28vh !important;
+    height: auto;
+  }
+
+  .css-15566be-indicatorContainer {
+    padding: 0 !important;
+    padding-right: 0.5vh !important;
+  }
+
+  .css-15566be-indicatorContainer svg {
+    width: 1.3vh !important;
+    height: 1.3vh !important;
+    background-color: #5e7289 !important;
+    border-radius: 50% !important;
+    color: var(--secondary-color) !important;
+    padding: 0.1vw !important;
+  }
+
+  .css-ivvczu-indicatorContainer {
+    padding: 0 !important;
+    padding-right: 0.5vh !important;
+  }
+
+  .css-ivvczu-indicatorContainer svg {
+    width: 1.3vh !important;
+    height: 1.3vh !important;
+    background-color: #5e7289 !important;
+    border-radius: 50% !important;
+    color: var(--secondary-color) !important;
+    padding: 0.1vh !important;
+  }
+  /* Auto Rotation Carusel  */
+  .featured-partner-carousel {
+    overflow: hidden;
+    width: 100%;
+    background: #fff;
+    position: relative;
+    margin-top: 2vh;
+  }
+
+  .featured-partner-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-left 100s linear infinite;
+  }
+
+  .featured-partner-logo {
+    flex: 0 0 auto;
+    width: 5vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 4vh;
+  }
+
+  .featured-partner-logo img {
+    width: 100%;
+  }
+}
+
+/******Hotel Form Stylr*****/
+.room-container {
+  padding: 1vw;
+  border-bottom: 0.15vw solid #eee;
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8vw;
+}
+
+.room-header h4 {
+  margin: 0;
+  color: black;
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 0.95vw;
+  line-height: 1.4vw;
+  display: inline-block;
+  padding: 0 0.8vw 0 0;
+}
+
+.remove-room-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+.remove-room-btn p {
+  color: var(--primary-color);
+  cursor: pointer;
+  font-size: 1vw;
+  margin-bottom: 0;
+  border-bottom: 0.15vw solid var(--primary-color);
+}
+.add-another-child-text {
+  color: var(--primary-color);
+  cursor: pointer;
+  font-size: 0.7vw;
+  font-weight: 600;
+  margin-bottom: 0;
+  border-bottom: 0.15vw solid var(--primary-color);
+  display: inline;
+  margin: 1vw 0vw;
+}
+.addRoomDone {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5vw;
+  margin-bottom: 0.5vw;
+}
+
+.add-room-btn {
+  padding: 0.3vw 0;
+  margin-top: 0.5vw;
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  border-bottom: 0.15vw solid var(--primary-color);
+  padding-bottom: 0;
+  cursor: pointer;
+  text-align: right;
+  font-weight: 500;
+  font-size: 0.95vw;
+  transition: background-color 0.2s;
+  margin-bottom: 0.5vw;
+  display: inline-block;
+}
+.addRoomDone p {
+  margin-bottom: 0;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 1.3vw;
+  padding: 0.4vw 1.2vw;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.04vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.total-count {
+  padding: 15px;
+  text-align: center;
+  color: var(--primary-color);
+  font-weight: 500;
+  border-top: 1px solid #eee;
+  margin-top: 10px;
+}
+
+/* Date Picker Styling */
+
+.react-datepicker {
+  padding: 20px !important;
+  font-size: 14px !important;
+  /* Padding for the entire calendar */
+}
+
+.react-datepicker__day--in-range {
+  background-color: #b3e5fc !important;
+  /* Background color for dates in range */
+  color: #000000 !important;
+  /* Text color for dates in range */
+}
+
+.react-datepicker__day--selected {
+  background-color: #ff5014 !important;
+  /* Background color for selected date */
+  color: #ffffff !important;
+  /* Text color for selected date */
+}
+
+.react-datepicker__day:hover {
+  background-color: #e0f7fa;
+  /* Background color on hover */
+}
+
+.react-datepicker__day--highlighted {
+  background-color: #ffe1d5 !important;
+  /* Light blue */
+  color: black !important;
+  /* Blue text */
+  border-radius: 50%;
+}
+
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  color: #000;
+  display: inline-block !important;
+  width: 2rem !important;
+  line-height: 1.7rem !important;
+  text-align: center;
+  margin: 0.166rem;
+  font-size: 13px !important;
+  margin-top: 7px !important;
+  margin-left: 5px !important;
+  margin-right: 5px !important;
+}
+
+.hotelTravelersDropContainer {
+  display: flex;
+  width: 100%;
+  gap: 1vw;
+}
+
+.adultsDropdownItem1 {
+  flex: 1 1 50%;
+  min-width: 50%;
+}
+
+@media (max-width: 600px) {
+  .room-container {
+    padding: 1vh;
+    border-bottom: 0.15vh solid #eee;
+  }
+
+  .room-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8vh;
+  }
+
+  .room-header h4 {
+    margin: 0;
+    color: black;
+    font-family: "Inter";
+    font-weight: 500;
+    font-size: 0.95vh;
+    line-height: 1.4vh;
+    display: inline-block;
+    padding: 0 0.8vh 0 0;
+  }
+
+  .hotelTravelersDropContainer {
+    display: flex;
+    width: 100%;
+    gap: 1vh;
+  }
+
+  .SelectedChildAge select {
+    width: 100%;
+    padding: 0.6vh 0.4vh;
+    border: 0.1vh solid #ccc;
+    border-radius: 0.3vh;
+    font-size: 0.8vh;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg stroke='black' fill='none' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5' strokeWidth='2'/></svg>");
+    background-position: 15vh center;
+    background-repeat: no-repeat;
+    background-size: 2vh 1.5vh;
+    /* Add explicit size */
+    padding-left: 0.5vh;
+    /* Adjust this value to position text after the arrow */
+    margin-bottom: 0.3vh;
+  }
+
+  .SelectedChildAge select option {
+    font-size: 0.8vh;
+  }
+
+  .child-age-tag {
+    width: 100%;
+    padding: 0.6vh 0.4vh;
+    border: 0.1vh solid #ccc;
+    border-radius: 0.3vh;
+    font-size: 0.8vh;
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Add margin only to child-age-tags that follow another child-age-tag */
+  .child-age-tag + .child-age-tag,
+  .childAgesContainer + .childAgesContainer .child-age-tag {
+    margin-top: 0.3vh;
+  }
+
+  .child-age-tag .remove-age {
+    background: #5e7289;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    color: var(--secondary-color);
+    font-size: 0.8vh;
+    width: 1.2vh;
+    height: 1.2vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .remove-room-btn p {
+    color: var(--primary-color);
+    cursor: pointer;
+    font-size: 1vh;
+    margin-bottom: 0;
+    border-bottom: 0.15vh solid var(--primary-color);
+  }
+  .add-another-child-text {
+    color: var(--primary-color);
+    cursor: pointer;
+    font-size: 1vh;
+    font-weight: 600;
+    margin-bottom: 0;
+    border-bottom: 0.15vh solid var(--primary-color);
+    display: inline;
+    margin: auto;
+    margin: 1vh 0vh;
+  }
+  .addRoomDone {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 0.5vh;
+    margin-bottom: 0.5vh;
+  }
+  .add-room-btn {
+    padding: 0.3vh 0vh;
+    margin-top: 0.5vh;
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    cursor: pointer;
+    text-align: right;
+    font-weight: 500;
+    font-size: 0.95vh;
+    border-bottom: 0.15vh solid var(--primary-color);
+    padding-bottom: 0vh;
+    transition: background-color 0.2s;
+  }
+  .addRoomDone p {
+    margin-bottom: 0;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 1.3vh;
+    padding: 0.4vh 1.2vh;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.2vh;
+    transition: all 0.3s ease-in-out;
+  }
+}

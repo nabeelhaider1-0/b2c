@@ -1,0 +1,147 @@
+/* styles.css */
+
+.star-rating {
+  display: flex;
+  cursor: pointer;
+  gap: 0.3vw;
+}
+
+.star {
+  font-size: 1.5vw;
+  color: var(--secondary-color);
+  transition: color 0.3s;
+}
+
+.star i {
+  -webkit-text-stroke: 0.03vw black;
+}
+
+.star.selected {
+  color: gold;
+}
+
+.star:hover {
+  color: gold;
+}
+
+.hotelListingAccordianButton::after {
+  display: none !important;
+}
+
+.hotelListingFilterBorderr {
+  border: 0.07vw solid var(--lightgrey-color);
+  margin-bottom: 0.8vw;
+}
+
+.hotelListingAccordianr {
+  margin-bottom: 0 !important;
+}
+
+.refundLeftFilterHeading {
+  margin-bottom: 1vw;
+}
+
+.property-search-container {
+  position: relative;
+}
+
+.property-search-container h4 {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+  /* padding: 1vw 0vw; */
+}
+
+.clearHotelButtonSearch {
+  position: absolute;
+  top: 43%;
+  right: 2%;
+  width: 1.5vw;
+  height: 1.5vw;
+  font-size: 0.8vw;
+}
+
+.hotel-search-dropdownLeftFilter {
+  top: 89% !important;
+  width: 18vw !important;
+}
+
+.ratePlanLeftFilterRadios {
+  margin-top: 1vw;
+}
+
+.ratePlanLeftFilter {
+  margin-bottom: 0.4vw;
+}
+
+.ratePlanLeftFilter label {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #202020;
+}
+
+.ratePlanLeftFilter input[type="radio"] {
+  margin-right: 0.4vw;
+  accent-color: var(--primary-color-light);
+  width: 1vw;
+  height: 1vw;
+}
+.inclusionHotelListingFilterIcon {
+  margin-left: 0.2vw;
+  margin-right: 0.2vw;
+  margin-bottom: 0.2vw;
+  width: 1.1vw;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .star {
+    font-size: 2vh;
+    /* Adjust the size for smaller screens */
+  }
+
+  .star i {
+    -webkit-text-stroke: 0.03vh black;
+  }
+
+  .property-search-container h4 {
+    font-size: 1.04vh;
+    font-weight: 600;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .ratePlanLeftFilterRadios {
+    margin-top: 1vh;
+  }
+
+  .ratePlanLeftFilter {
+    margin-bottom: 0vh;
+  }
+
+  .ratePlanLeftFilter label {
+    font-size: 1.04vh;
+    font-weight: 400;
+    line-height: 1.2vh;
+    text-align: left;
+    color: #202020;
+  }
+
+  .ratePlanLeftFilter input[type="radio"] {
+    margin-right: 0.4vh;
+    width: 1vh;
+    height: 1vh;
+  }
+  .inclusionHotelListingFilterIcon {
+    margin-left: 0.2vh;
+    margin-right: 0.2vh;
+    margin-bottom: 0.2vh;
+    width: 1.1vh;
+    height: auto;
+  }
+}

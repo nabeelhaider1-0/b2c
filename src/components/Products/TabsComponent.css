@@ -1,0 +1,548 @@
+.refundTabsHeader {
+  background-color: #f2f7ff !important;
+  border-radius: 1vw !important;
+}
+
+.MuiTab-root {
+  font-size: 1vw !important;
+  font-weight: 600 !important;
+  line-height: 2vw !important;
+  text-align: left !important;
+  text-transform: capitalize !important;
+}
+
+.MuiTab-root.Mui-selected {
+  color: var(--primary-color) !important;
+}
+
+.MuiTabs-indicator {
+  background-color: var(--primary-color) !important;
+}
+
+.upcomingBookings {
+  margin-top: 1.5vw;
+}
+
+.sort-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.5vw;
+}
+
+.sort-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.sort-label {
+  margin-right: 0.5vw;
+  font-size: 1vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #737373;
+}
+
+.allBookingSorter .css-t3ipsp-control {
+  padding: 0vw 0vw;
+  padding-right: 0vw;
+  background-color: #f5faff;
+  width: 10vw;
+}
+
+.allBookingSorter .css-13cymwt-control {
+  padding: 0vw 0vw !important;
+  padding-right: 0vw;
+  background-color: #f5faff;
+  width: 10vw;
+}
+
+.allBookingSorter .css-1jqq78o-placeholder {
+  grid-area: 1 / 1 / 2 / 3;
+  color: #737373 !important;
+  margin-left: 0vw !important;
+  margin-right: 0vw !important;
+  padding-left: 0vw !important;
+  box-sizing: border-box;
+}
+
+.allBookingSorter .css-1dimb5e-singleValue {
+  padding-left: 0vw !important;
+}
+
+.allBookingSorter1 {
+  padding: 0.4vw 1vw !important;
+  padding-left: 2.3vw !important;
+  border-radius: 0.4vw !important;
+  padding-right: 0vw !important;
+  background-color: #f5faff !important;
+  width: 10vw !important;
+  border: 0.15vw solid var(--lightgrey-color) !important;
+}
+
+.allBookingSorter1::placeholder {
+  font-size: 0.95vw;
+}
+
+.upcomingsBookingDateWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.upcomingsBookingDateWrapper img {
+  width: 1.2vw;
+  height: auto;
+  position: absolute;
+  z-index: 2;
+  left: 5%;
+}
+
+.upcomingsBookingDateWrapper i {
+  font-size: 0.9vw;
+  position: absolute;
+  color: #c9c8c8;
+  right: 7%;
+}
+
+.upcomingsBookingDateWrapper i:hover {
+  color: #908e8e;
+}
+
+.flightsListingFilterResults1 {
+  margin-top: 2vw;
+}
+
+.myBookingFlightsResultsCard {
+  border: 0.15vw solid var(--lightgrey-color);
+  border-radius: 0.8vw;
+  padding: 0vw 2vw;
+  padding-top: 1vw;
+  padding-bottom: 1vw;
+  margin-bottom: 1.8vw;
+}
+
+.myBookingFlightsResultsType {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.myBookingFlightsResultsIdTypeClassDate {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.6vw;
+  text-align: left;
+  width: 20%;
+  color: #202020;
+  border-right: 0.1vw solid #7a7e82;
+}
+
+.myBookingFlightsResultsIdTypeClassDate p {
+  margin-bottom: 0;
+  text-align: end;
+}
+
+.myBookingFlightsResultsIdTypeClassDate h1 {
+  margin-bottom: 0;
+  font-size: 1.55vw;
+  font-weight: 700;
+  line-height: 2vw;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+  letter-spacing: -0.02em;
+  text-align: end;
+}
+
+.myBookingFlightsResultsIdTypeClassDate:last-child {
+  border-right: none;
+}
+
+.myBookingFlightsResultsCardTop {
+  width: 100%;
+  display: flex;
+  text-align: right;
+  justify-content: end;
+}
+
+.myBookingFlightsResultsCardIMG {
+  width: 20%;
+  display: flex;
+  margin: auto;
+}
+
+.myBookingFlightsResultsCardIMG img {
+  width: 8vw;
+  height: auto;
+  display: flex;
+  margin-left: 1vw;
+}
+
+.myBookingFlightsResultsCardDestination {
+  width: 80%;
+  border-left: 0.15vw solid var(--lightgrey-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.myBookingTimeDateLocationArrival {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7vw;
+  margin-left: 1vw;
+}
+
+.myBookingTimeDateLocationArrival h5 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.6vw;
+  text-align: left;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+  margin-left: 2vw;
+}
+
+.myBookingTimeDateLocationArrival p {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  margin-left: 2vw;
+  text-align: left;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.myBookingTimeDateLocationDestination {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7vw;
+}
+
+.myBookingTimeDateLocationDestination h5 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.6vw;
+  text-align: right;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.myBookingTimeDateLocationDestination p {
+  font-size: 1.04vw;
+  font-weight: 500;
+  line-height: 1.4vw;
+  text-align: right;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.destinationFlightPointsDistance {
+  display: flex;
+  gap: 0.3vw;
+  align-items: center;
+}
+
+.destinationFlightPointsDistance img {
+  width: 1.2vw;
+  height: auto;
+}
+
+.distanceTimeAndFlightType h5 {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: center;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.myBookingDistanceTimeAndFlightTypeBorder {
+  border-top: 0.2vw solid var(--lightgrey-color);
+  width: 35vw;
+  margin: 0.4vw 0vw;
+}
+
+.distanceTimeAndFlightType h6 {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: center;
+  color: #737373;
+  margin-bottom: 0;
+}
+
+.myBookingFlightsResultsCardTopBorder {
+  border-top: 0.15vw solid var(--lightgrey-color);
+  margin-top: 2vw;
+  margin-bottom: 1.5vw;
+}
+
+.myBookingFlightsResultsCardTopBorder1 {
+  border-top: 0.15vw solid var(--lightgrey-color);
+  margin-top: 1vw;
+  margin-bottom: 1.5vw;
+}
+
+.myBookingFlightsResultsCardIncluded {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flightsListingBaggageInculded h2 {
+  font-size: 1.3vw;
+  font-weight: 600;
+  line-height: 1.9vw;
+  color: #202020;
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.myBookingFlightsResultsCardLocCheck {
+  display: flex;
+  align-items: center;
+}
+
+.myBookingFlightsResultsCardLocation {
+  width: 19vw;
+}
+
+.myBookingFlightsResultsCardLocation h3 {
+  font-size: 1.3vw;
+  font-weight: 600;
+  line-height: 1.9vw;
+  text-align: left;
+  padding-right: 5vw;
+  color: #202020;
+  margin-bottom: 0;
+}
+
+.myBookingFlightsResultsCardCheckInOut {
+  width: 19.3vw;
+  border-right: 0.1vw solid var(--lightgrey-color);
+  border-left: 0.1vw solid var(--lightgrey-color);
+}
+
+.myBookingFlightsResultsCardCheckInOut:last-child {
+  border-right: none;
+  border-left: none;
+}
+
+.myBookingFlightsResultsCardCheckInOut p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  text-align: left;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+  margin-left: 3vw;
+}
+
+.myBookingFlightsResultsCardCheckInOut h6 {
+  font-size: 1.1vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  text-align: left;
+  color: #343434;
+  margin-bottom: 0.3vw;
+  margin-top: 0.3vw;
+  margin-left: 3vw;
+}
+
+@media (max-width: 600px) {
+  .refundTabsHeader {
+    background-color: #f2f7ff !important;
+    border-radius: 1vh !important;
+  }
+
+  .MuiTab-root {
+    font-size: 1vh !important;
+    font-weight: 600 !important;
+    line-height: 2vh !important;
+    text-align: left !important;
+    text-transform: capitalize !important;
+  }
+
+  .MuiTab-root.Mui-selected {
+    color: var(--primary-color) !important;
+  }
+
+  .MuiTabs-indicator {
+    background-color: var(--primary-color) !important;
+  }
+
+  .pieceOfMind {
+    margin-top: 3vh;
+    padding-right: 2vh;
+  }
+
+  .pieceOfMind h3 {
+    font-size: 1.57vh;
+    font-weight: 600;
+    line-height: 2.2vh;
+    letter-spacing: -0.02em;
+    text-align: left;
+    color: #343434;
+  }
+
+  .pieceOfMind p {
+    font-size: 1.18vh;
+    font-weight: 400;
+    line-height: 1.8vh;
+    text-align: left;
+    color: #475467;
+    margin-top: 1.5vh;
+    margin-bottom: 2vh;
+  }
+
+  .refundProtectPoints ul {
+    margin: 0;
+    padding: 0;
+    padding-left: 1.1vh;
+  }
+
+  .refundProtectPoints ul li {
+    font-size: 1.2vh;
+    font-weight: 400;
+    line-height: 2.2vh;
+    text-align: left;
+    color: #475467;
+    margin-top: 1.5vh;
+    margin-bottom: 1.5vh;
+    padding-right: 2vh;
+  }
+
+  .refundProtectPointsBold {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 2.2vh;
+    text-align: left;
+    color: #343434;
+  }
+
+  .signupRefund {
+    margin-top: 5vh;
+    background-color: #f2f7ff;
+    padding: 2vh 2vh;
+    border-radius: 0.5vw;
+  }
+
+  .signupRefundPortions {
+    align-items: center;
+  }
+
+  .signupRefundPortionsColLeft h3 {
+    font-size: 1.6vh;
+    font-weight: 600;
+    line-height: 2.2h;
+    text-align: left;
+    color: var(--primary-color-dark);
+  }
+
+  .signupRefundPortionsColLeft p {
+    font-size: 1.1vh;
+    font-weight: 500;
+    line-height: 1.8vh;
+    text-align: left;
+    color: var(--primary-color-dark);
+    padding-right: 0vh;
+  }
+
+  .signupRefundPortionsColRight button {
+    font-size: 1.03vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+    color: var(--secondary-color);
+    background-color: var(--primary-color);
+    padding: 0.4vh 2vh;
+    border: none;
+    border-radius: 0.5vh;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .signupRefundPortionsColRight button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .howItWorksRefund {
+    margin-top: 2vh;
+    padding-right: 0vh;
+  }
+
+  .howItWorksRefund p {
+    font-size: 1.18vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+    color: #475467;
+  }
+
+  .smartStepByStep {
+    font-size: 1.5vh;
+    font-weight: 600;
+    line-height: 2.2vh;
+    letter-spacing: -0.02em;
+    text-align: left;
+    color: #343434;
+    margin-top: 3vh;
+    margin-bottom: 2vh;
+  }
+
+  .refundSteps {
+    display: flex;
+    align-items: center;
+    padding: 1.5vh 0vh;
+    padding-right: 1vh;
+    gap: 3vh;
+  }
+
+  .stepRefund h1 {
+    background-color: var(--primary-color);
+    padding: 0.6vh 2vh;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    font-size: 2.5vh;
+    font-weight: 600;
+    line-height: 4vh;
+    text-align: center;
+    color: var(--secondary-color);
+  }
+
+  .stepRefund p {
+    font-size: 1.05vh;
+    font-weight: 600;
+    line-height: 2vh;
+    text-align: center;
+  }
+
+  .stepRefundDescription {
+    background-color: var(--grey-color);
+    padding: 1.2vh 2vh;
+    border-radius: 1vh;
+  }
+
+  .stepRefundDescription h3 {
+    font-size: 1.4vh;
+    font-weight: 600;
+    line-height: 2.3vh;
+    letter-spacing: -0.02em;
+    text-align: left;
+    color: #343434;
+  }
+
+  .stepRefundDescription p {
+    font-size: 1.2vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+    color: #475467;
+  }
+
+  .signupRefundPortionsPara {
+    margin-top: 2vh;
+  }
+}

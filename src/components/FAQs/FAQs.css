@@ -1,0 +1,182 @@
+.faqPage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.faqPageMain {
+  border-top: 0.2vw solid #e4e4e4;
+  position: relative;
+}
+
+.faqTopLeft {
+  width: 5vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 40%;
+  left: 0%;
+}
+
+.faqBottomRight {
+  width: 7% !important;
+  height: auto !important;
+  position: absolute;
+  top: 70%;
+  right: 0%;
+}
+
+.faqPageHead {
+  padding: 3vw 0vw;
+  padding-left: 7.3vw;
+  padding-right: 10vw;
+}
+
+.FAQs h1 {
+  color: #374150;
+  font-size: 2.65vw;
+  font-weight: 700;
+  line-height: 3vw;
+  word-wrap: break-word;
+  margin-bottom: 0;
+}
+
+.borderfaqHead {
+  border-top: 0.1vw solid #999999;
+  margin-top: 1vw;
+}
+
+.faq-container {
+  margin: 2vw auto;
+  margin-top: 2vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1vw;
+}
+
+.faq-card {
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.borderLiner {
+  border: 0.1vw solid #c2c2c2;
+  margin-top: 1vw;
+}
+
+.faq-card-header {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-card-header h5 {
+  margin: 0;
+  font-size: 1.17vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  text-align: left;
+  color: #052460;
+}
+
+.faq-card-header i {
+  font-size: 1.3vw;
+  color: #7a7e82;
+}
+
+.faq-card-body {
+  font-size: 1.1vw;
+  font-weight: 400;
+  line-height: 1.7vw;
+  text-align: left;
+  color: #202020;
+}
+
+.faq-card-body.show {
+  display: block;
+}
+
+.collapse-content {
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  max-height: 0;
+  padding: 0vw 0vw;
+  opacity: 0;
+}
+
+.collapse-content.show {
+  max-height: 50vw;
+  padding: 0vw 0vw;
+  padding-top: 1vw;
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .faqPageMain {
+    border-top: 0.2vh solid #e4e4e4;
+  }
+
+  .faqTopLeft {
+    display: none;
+  }
+
+  .faqBottomRight {
+    display: none;
+  }
+
+  .faqPageHead {
+    padding: 3vh 0vh;
+    padding-left: 2vh;
+    padding-right: 2vh;
+  }
+
+  .FAQs h1 {
+    font-size: 2.7vh;
+    line-height: 3vh;
+    word-wrap: break-word;
+    margin-bottom: 0;
+  }
+
+  .borderfaqHead {
+    border-top: 0.15vh solid #999999;
+    margin-top: 1vh;
+  }
+
+  .faq-container {
+    margin: 2vh auto;
+    margin-top: 2vh;
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+  }
+
+  .borderLiner {
+    border: 0.1vh solid #c2c2c2;
+    margin-top: 2vh;
+  }
+
+  .faq-card-header {
+    align-items: baseline;
+  }
+
+  .faq-card-header h5 {
+    font-size: 1.5vh;
+    line-height: 2vh;
+  }
+
+  .faq-card-header i {
+    font-size: 1.8vh;
+  }
+
+  .faq-card-body {
+    font-size: 1.5vh;
+    line-height: 1.7vh;
+  }
+
+  .collapse-content.show {
+    max-height: 50vh;
+    padding: 0vh 0vh;
+    padding-top: 1vh;
+    opacity: 1;
+  }
+}

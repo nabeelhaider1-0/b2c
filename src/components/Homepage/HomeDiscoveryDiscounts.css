@@ -1,0 +1,466 @@
+/* .homePageDiscoveryDicounts {
+  margin-top: 4vw;
+} */
+
+.discount-cards-row {
+  display: flex;
+  gap: 1.5vw;
+  margin-top: 3vw;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.discount-card {
+  position: relative;
+  flex: 1 1 22%;
+  max-width: 1fr;
+  height: 100%;
+  border-radius: 1.2vw;
+  overflow: hidden;
+  cursor: pointer;
+  margin-bottom: 1.2vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.discount-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 0;
+  right: 1vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  pointer-events: none; /* So it doesn't block hover on card */
+}
+.discount-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 43, 5, 0) 0%,
+    /* Transparent at the top */ rgba(5, 43, 5, 0.105) 35%,
+    /* Light green with slight opacity */ #052b05 100%
+      /* Solid green at the bottom */
+  );
+  z-index: 0; /* Ensures the gradient overlay is on top of the image */
+  pointer-events: none; /* Allows interaction with the image and other elements */
+}
+.discount-badge,
+.discount-badge-text,
+.discount-card-content {
+  z-index: 2; /* Ensures that these elements are above the gradient */
+}
+.discount-badge-img {
+  width: 4vw;
+  height: auto;
+}
+
+.discount-badge-text {
+  position: absolute;
+  top: 0%; /* Adjust as needed to center text vertically */
+  left: 0%;
+  color: #fff;
+  font-size: 1.2vw;
+  font-weight: bold;
+  text-align: center;
+  width: 100%;
+  line-height: 1.1vw;
+  pointer-events: none;
+  padding-top: 1vw;
+}
+
+.discount-card-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+.discount-card-content {
+  width: 100%;
+  padding: 1vw;
+  transform: translateY(0%);
+  transition: transform 0.4s cubic-bezier(0.4, 2, 0.6, 1);
+  pointer-events: auto;
+}
+.discount-card-title {
+  display: flex;
+  gap: 0.4vw;
+}
+.discount-card-title img {
+  width: 1vw;
+  height: 1vw;
+}
+.discount-card-title h5 {
+  font-weight: 600;
+  font-size: 1.2vw;
+  line-height: 1.2vw;
+  letter-spacing: 0%;
+  color: var(--secondary-color);
+  margin-bottom: 0;
+}
+.discount-card-content p {
+  font-weight: 400;
+  font-size: 1.1vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  padding-right: 1vw;
+  margin-bottom: 0.5vw;
+  color: var(--secondary-color);
+}
+.discount-card-content h6 {
+  font-weight: 400;
+  font-size: 0.93vw;
+  line-height: 1.2vw;
+  color: var(--secondary-color);
+}
+.discount-card-content h6 span {
+  color: var(--secondary-color);
+}
+.discount-card:hover .discount-card-img {
+  transform: scale(1.05);
+}
+
+.discount-card:hover .discount-card-content {
+  transform: translateY(0);
+}
+@media (max-width: 600px) {
+  .discount-cards-row {
+    gap: 1vh;
+  }
+
+  .discount-card {
+    flex: 1 1 48%;
+  }
+  .discount-card-title img {
+    width: 1vh;
+    height: 1vh;
+  }
+  .discount-card-title h5 {
+    font-weight: 600;
+    font-size: 1.2vh;
+    line-height: 1.2vh;
+  }
+  .discount-card-content p {
+    font-size: 1.1vh;
+    line-height: 1.3vh;
+    padding-right: 1vh;
+    margin-bottom: 0.5vh;
+  }
+  .discount-card-content h6 {
+    font-size: 0.93vh;
+    line-height: 1.2vh;
+  }
+  .discount-badge {
+    right: 1vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    pointer-events: none; /* So it doesn't block hover on card */
+  }
+
+  .discount-badge-img {
+    width: 4vh;
+    height: auto;
+  }
+
+  .discount-badge-text {
+    font-size: 1.2vh;
+    width: 100%;
+    line-height: 1.1vh;
+    pointer-events: none;
+    padding-top: 1vh;
+  }
+}
+
+/* Hotel Deals  */
+.discountHotels-cards-row {
+  display: flex;
+  gap: 1.5vw;
+  margin-top: 3vw;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.discountHotel-card {
+  position: relative;
+  flex: 1 1 22%;
+  max-width: 1fr;
+  height: 100%;
+  border-radius: 1.2vw;
+  overflow: hidden;
+  cursor: pointer;
+  margin-bottom: 1.2vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.discountHotel-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s;
+}
+
+.discountHotel-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 11%;
+  height: 50%; /* Controls how far up the gradient extends */
+  /* background: linear-gradient(180deg, rgba(13, 44, 87, 0) 0%, #0d2c57 100%); */
+  background: linear-gradient(
+    180deg,
+    rgba(5, 43, 5, 0) 0%,
+    rgba(5, 43, 5, 0.105) 0%,
+    #052b05 100%
+  );
+  border-radius: 1vw;
+  pointer-events: none;
+}
+
+.discountHotel-card-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: flex-end;
+  pointer-events: none;
+  z-index: 1; /* Makes sure the content appears above the gradient */
+}
+
+.discountHotel-card-content {
+  width: 100%;
+  padding: 1vw;
+  transform: translateY(-35%);
+  pointer-events: auto;
+}
+.discountHotel-card-title {
+  display: flex;
+  gap: 0.4vw;
+}
+.discountHotel-card-title h5 {
+  font-weight: 600;
+  font-size: 1.2vw;
+  line-height: 1.2vw;
+  letter-spacing: 0%;
+  color: var(--secondary-color);
+  margin-bottom: 0;
+  text-align: center;
+}
+.discountHotel-card-content p {
+  font-weight: 400;
+  font-size: 0.98vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  padding-right: 1vw;
+  margin-bottom: 0.5vw;
+  color: var(--secondary-color);
+  text-align: center;
+}
+.HotelDealsPriceContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1vw;
+  gap: 0.5vw;
+}
+.HotelDealsPriceFrom {
+  font-weight: 500;
+  font-size: 1.04vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  color: #202020;
+}
+.HotelDealsPriceCurrentPrice {
+  font-weight: 600;
+  font-size: 1.5vw;
+  line-height: 1.5vw;
+  letter-spacing: 0%;
+  color: #202020;
+}
+.HotelDealsPriceOriginalPrice {
+  font-weight: 500;
+  font-size: 1.3vw;
+  line-height: 1.3vw;
+  letter-spacing: 0%;
+  text-decoration: line-through;
+  color: #979797;
+}
+
+@media (max-width: 600px) {
+  .discount-cards-row {
+    gap: 1vh;
+  }
+
+  .discount-card {
+    flex: 1 1 48%;
+  }
+  .discount-card-title img {
+    width: 1vh;
+    height: 1vh;
+  }
+  .discount-card-title h5 {
+    font-weight: 600;
+    font-size: 1.2vh;
+    line-height: 1.2vh;
+  }
+  .discount-card-content p {
+    font-size: 1.1vh;
+    line-height: 1.3vh;
+    padding-right: 1vh;
+    margin-bottom: 0.5vh;
+  }
+  .discount-card-content h6 {
+    font-size: 0.93vh;
+    line-height: 1.2vh;
+  }
+  .discount-badge {
+    right: 1vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    pointer-events: none; /* So it doesn't block hover on card */
+  }
+
+  .discount-badge-img {
+    width: 4vh;
+    height: auto;
+  }
+
+  .discount-badge-text {
+    font-size: 1.2vh;
+    width: 100%;
+    line-height: 1.1vh;
+    pointer-events: none;
+    padding-top: 1vh;
+  }
+
+  /* Hotel Deals  */
+  .discountHotels-cards-row {
+    gap: 1.5vh;
+    margin-top: 3vh;
+  }
+
+  .discountHotel-card {
+    flex: 1 1 48%;
+    max-width: 1fr;
+    height: 100%;
+    border-radius: 1.2vh;
+    margin-bottom: 1.2vh;
+    overflow: visible;
+  }
+
+  .discountHotel-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s;
+  }
+
+  .discountHotel-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4%;
+    height: 50%; /* Controls how far up the gradient extends */
+    background: linear-gradient(180deg, rgba(13, 44, 87, 0) 0%, #0d2c57 100%);
+    border-radius: 1.2vh;
+    pointer-events: none;
+  }
+
+  .discountHotel-card-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    pointer-events: none;
+    z-index: 1; /* Makes sure the content appears above the gradient */
+  }
+
+  .discountHotel-card-content {
+    width: 100%;
+    padding: 1vh;
+    transform: translateY(-10%);
+    pointer-events: auto;
+  }
+  .discountHotel-card-title {
+    display: flex;
+    gap: 0.4vh;
+  }
+  .discountHotel-card-title h5 {
+    font-weight: 600;
+    font-size: 1.2vh;
+    line-height: 1.2vh;
+    letter-spacing: 0%;
+    color: var(--secondary-color);
+    margin-bottom: 0;
+    text-align: center;
+  }
+  .discountHotel-card-content p {
+    font-weight: 400;
+    font-size: 0.98vh;
+    line-height: 1.3vh;
+    letter-spacing: 0%;
+    padding-right: 1vw;
+    margin-bottom: 0.5vh;
+    color: var(--secondary-color);
+    text-align: center;
+  }
+  .HotelDealsPriceContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0vh;
+    gap: 0.5vh;
+    position: relative;
+    top: 1vh;
+  }
+  .HotelDealsPriceFrom {
+    font-weight: 500;
+    font-size: 1.04vh;
+    line-height: 1.3vh;
+    letter-spacing: 0%;
+    color: #202020;
+  }
+  .HotelDealsPriceCurrentPrice {
+    font-weight: 600;
+    font-size: 1.5vh;
+    line-height: 1.5vh;
+    letter-spacing: 0%;
+    color: #202020;
+  }
+  .HotelDealsPriceOriginalPrice {
+    font-weight: 500;
+    font-size: 1.3vh;
+    line-height: 1.3vh;
+    letter-spacing: 0%;
+    text-decoration: line-through;
+    color: #979797;
+  }
+}

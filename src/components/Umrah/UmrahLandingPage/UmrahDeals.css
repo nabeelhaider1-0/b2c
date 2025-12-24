@@ -1,0 +1,29 @@
+.umrahDealPointsFlexer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.umrahDealPointsFlexer h2 {
+  color: var(--primary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 0.15vw solid var(--primary-color);
+  margin: 0;
+  cursor: pointer;
+}
+.umrahDealPointsFlexer a {
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .umrahDealPointsFlexer h2 {
+    color: var(--primary-color);
+    font-size: 1.04vh;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 0.15vh solid var(--primary-color);
+    margin: 0;
+    cursor: pointer;
+  }
+}

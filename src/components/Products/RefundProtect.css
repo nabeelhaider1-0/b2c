@@ -1,0 +1,192 @@
+.refundProtectPage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.refundProtectPageMain {
+  border-top: 0.2vw solid #e4e4e4;
+  position: relative;
+}
+
+.RefundBGFlight {
+  width: 5vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 28%;
+  left: 0%;
+}
+
+.RefundBGRefund {
+  width: 11vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 81.5%;
+  right: 0%;
+}
+
+.refundProtectHead {
+  padding: 3vw 7vw;
+}
+
+.refundProtectLeftCol {
+  padding-right: 0 !important;
+}
+
+.refundProtectLeftCol h1 {
+  color: #374150;
+  font-size: 2.55vw;
+  font-weight: 700;
+  line-height: 3vw;
+  margin-bottom: 0;
+  word-wrap: break-word;
+}
+
+.refundProtectLeftCol p {
+  color: #000000de;
+  font-size: 1.22vw;
+  font-weight: 400;
+  word-wrap: break-word;
+  margin-bottom: 0;
+  margin-top: 0.8vw;
+}
+
+.refundProtectExperienceDiv {
+  margin-top: 2vw;
+}
+
+.refundProtectExperienceDiv h4 {
+  color: #343434;
+  font-size: 1.5vw;
+  font-weight: 600;
+  letter-spacing: -0.05vw;
+  word-wrap: break-word;
+}
+
+.refundProtectExperienceDiv p {
+  color: #475467;
+  font-size: 1.11vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  word-wrap: break-word;
+}
+
+.refundProtectWhyChooseDiv {
+  margin-top: 2vw;
+}
+
+.refundProtectWhyChooseDiv h4 {
+  color: #343434;
+  font-size: 1.5vw;
+  font-weight: 600;
+  letter-spacing: -0.05vw;
+  word-wrap: break-word;
+}
+
+.refundProtectWhyChooseDiv p {
+  color: #475467;
+  font-size: 1.11vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  word-wrap: break-word;
+}
+
+.refundProtectWhyChooseDiv ul {
+  padding: 0;
+  padding-left: 1.1vw;
+}
+
+.refundProtectWhyChooseDiv ul li {
+  color: #475467;
+  font-size: 1.1vw;
+  font-weight: 400;
+  line-height: 1.8vw;
+  margin-top: 2vw;
+  word-wrap: break-word;
+}
+
+.refundProtectTabs {
+  padding: 2vw 0vw;
+  padding-left: 12vw;
+  padding-right: 2vw;
+}
+
+@media (max-width: 600px) {
+  .refundProtectPageMain {
+    border-top: 0.2vh solid #e4e4e4;
+  }
+
+  .RefundBGFlight {
+    display: none;
+  }
+
+  .RefundBGRefund {
+    display: none;
+  }
+
+  .refundProtectHead {
+    padding: 3vh 2vh;
+  }
+
+  .refundProtectLeftCol {
+    padding-right: 0 !important;
+  }
+
+  .refundProtectLeftCol h1 {
+    font-size: 2.55vh;
+    font-weight: 700;
+    line-height: 3vh;
+    margin-bottom: 0;
+  }
+
+  .refundProtectLeftCol p {
+    font-size: 1.22vh;
+    font-weight: 400;
+    margin-bottom: 0;
+    margin-top: 0.8vh;
+  }
+
+  .refundProtectExperienceDiv {
+    margin-top: 2vh;
+  }
+
+  .refundProtectExperienceDiv h4 {
+    font-size: 1.5vh;
+    font-weight: 600;
+    letter-spacing: -0.05vh;
+  }
+
+  .refundProtectExperienceDiv p {
+    font-size: 1.11vh;
+    font-weight: 400;
+    line-height: 1.8vh;
+  }
+
+  .refundProtectWhyChooseDiv {
+    margin-top: 2vh;
+  }
+
+  .refundProtectWhyChooseDiv h4 {
+    font-size: 1.5vh;
+    font-weight: 600;
+    letter-spacing: -0.05vh;
+  }
+
+  .refundProtectWhyChooseDiv p {
+    font-size: 1.11vh;
+    font-weight: 400;
+    line-height: 1.8vh;
+  }
+
+  .refundProtectWhyChooseDiv ul {
+    padding: 0;
+    padding-left: 1.1vh;
+  }
+
+  .refundProtectWhyChooseDiv ul li {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 1.8vh;
+    margin-top: 2vh;
+  }
+}

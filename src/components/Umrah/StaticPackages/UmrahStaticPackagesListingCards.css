@@ -1,0 +1,138 @@
+.umrahStaticListingViewResults {
+  margin-top: 0;
+  margin-bottom: 1vw;
+}
+.umrahStaticListingtaxes {
+  font-weight: 400;
+  font-size: 0.88vw !important;
+  line-height: 100% !important;
+  letter-spacing: 0% !important;
+}
+.hotelListingResultLabel.trending {
+  background-color: #e4f1ff;
+  color: #205a9c;
+}
+.umrahStaticPackageStartnerNamer {
+  margin-bottom: 0.5vw;
+}
+.umrahstaticListingResultLocation {
+  color: #737373;
+}
+.umrahstaticListingResultdistance {
+  color: #737373;
+  margin-top: 0.7vw;
+}
+.umrahPackagesInclusionsMain {
+  display: flex;
+  gap: 1vw;
+  margin-top: 0.7vw;
+}
+.umrahInclusions {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+.umrahInclusions svg {
+  width: 2.2vw;
+  height: auto;
+}
+.umrahInclusions p {
+  margin-bottom: 0;
+  font-weight: 400;
+  font-size: 0.95vw !important;
+  line-height: 100% !important;
+  letter-spacing: 0% !important;
+}
+.umrahStaticReviews {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  margin-top: 1vw;
+}
+.umrahStaticReviews h1 {
+  padding: 0.5vw 0.6vw;
+  font-weight: 600;
+  font-size: 0.95vw;
+  line-height: 100%;
+  background-color: var(--primary-color-dark);
+  color: var(--secondary-color);
+  border-radius: 0.5vw;
+  margin-bottom: 0;
+}
+.umrahStaticReviews p {
+  font-weight: 400;
+  font-size: 0.95vw;
+  line-height: 100%;
+  margin-bottom: 0;
+  color: #343434;
+}
+@media (max-width: 600px) {
+  .umrahStaticListingViewResults {
+    margin-top: 0;
+    margin-bottom: 1vh;
+  }
+  .umrahStaticListingtaxes {
+    font-weight: 400;
+    font-size: 0.88vh !important;
+    line-height: 100% !important;
+    letter-spacing: 0% !important;
+  }
+  .hotelListingResultLabel.trending {
+    background-color: #e4f1ff;
+    color: #205a9c;
+  }
+  .umrahStaticPackageStartnerNamer {
+    margin-bottom: 0.5vh;
+  }
+  .umrahstaticListingResultLocation {
+    color: #737373;
+  }
+  .umrahstaticListingResultdistance {
+    color: #737373;
+    margin-top: 0.7vh;
+  }
+  .umrahPackagesInclusionsMain {
+    display: flex;
+    gap: 1vh;
+    margin-top: 0.7vh;
+  }
+  .umrahInclusions {
+    display: flex;
+    align-items: center;
+    gap: 0.5vh;
+  }
+  .umrahInclusions svg {
+    width: 2.2vh;
+    height: auto;
+  }
+  .umrahInclusions p {
+    margin-bottom: 0;
+    font-weight: 400;
+    font-size: 0.95vh !important;
+    line-height: 100% !important;
+    letter-spacing: 0% !important;
+  }
+  .umrahStaticReviews {
+    display: flex;
+    align-items: center;
+    gap: 0.5vh;
+    margin-top: 1vh;
+  }
+  .umrahStaticReviews h1 {
+    padding: 0.5vh 0.6vh;
+    font-weight: 600;
+    font-size: 0.95vh;
+    line-height: 100%;
+    background-color: var(--primary-color-dark);
+    color: var(--secondary-color);
+    border-radius: 0.5vh;
+    margin-bottom: 0;
+  }
+  .umrahStaticReviews p {
+    font-weight: 400;
+    font-size: 0.95vh;
+    line-height: 100%;
+    margin-bottom: 0;
+    color: #343434;
+  }
+}

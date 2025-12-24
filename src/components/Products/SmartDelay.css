@@ -1,0 +1,31 @@
+.smartDelayPage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+.smartDelayBGFlight {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 15%;
+  left: 0%;
+}
+
+.smartDelayBGDelay {
+  width: 11vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 77.5%;
+  right: 0%;
+}
+
+@media (max-width: 600px) {
+  .smartDelayBGFlight {
+    display: none;
+  }
+
+  .smartDelayBGDelay {
+    display: none;
+  }
+}

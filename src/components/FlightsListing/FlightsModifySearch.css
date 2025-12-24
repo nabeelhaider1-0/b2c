@@ -1,0 +1,143 @@
+.search-collapse-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5vw 1vw;
+  background: #ececec;
+  border-radius: 0.5vw;
+  cursor: pointer;
+  border: 0.15vw solid #ebebeb;
+  transition: all 0.3s ease;
+}
+
+.search-collapse-header.expanded {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.search-summary {
+  display: flex;
+  gap: 0.4vw;
+  align-items: center;
+}
+
+.trip-summary {
+  font-weight: 600;
+  color: #202020;
+  font-size: 1.04vw;
+}
+
+.travelers-summary {
+  font-weight: 600;
+  color: #202020;
+  font-size: 1.04vw;
+}
+
+.ModifyFormColor {
+  background-color: #ececec;
+  border: 0.15vw solid #ebebeb;
+  padding-bottom: 0.8vw;
+}
+
+.traveler-dropdown1 {
+  background-color: white;
+}
+
+/* .homePageSearchFormGroupContainer {
+    background-color: white;
+} */
+
+.collapse-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  color: #737373;
+  transition: transform 0.3s ease;
+  font-size: 1.1vw;
+}
+
+.collapse-toggle:hover {
+  opacity: 0.8;
+}
+
+/* Adjust the existing form styles */
+.flightsListingPageSearch form {
+  border-bottom-left-radius: 0.5vw;
+  border-bottom-right-radius: 0.5vw;
+  padding: 1vw;
+}
+
+@media (max-width: 600px) {
+  .search-collapse-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5vh 1vh;
+    background: #f5faff;
+    border-radius: 0.5vh;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .search-collapse-header.expanded {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .search-summary {
+    display: flex;
+    gap: 0.4vh;
+    align-items: center;
+  }
+
+  .trip-summary {
+    font-weight: 600;
+    color: #202020;
+    font-size: 1.04vh;
+  }
+
+  .travelers-summary {
+    font-weight: 600;
+    color: #202020;
+    font-size: 1.04vh;
+  }
+
+  .ModifyFormColor {
+    background-color: #f5faff;
+    border: 0.15vh solid #ebebeb;
+    width: 100%;
+    z-index: 998;
+    position: relative;
+    padding: 2vh 3vh;
+  }
+
+  .frontliner3 {
+    z-index: 10000 !important;
+  }
+
+  /* .homePageSearchFormGroupContainer {
+        background-color: white;
+    } */
+
+  .collapse-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    color: #737373;
+    transition: transform 0.3s ease;
+    font-size: 1.5vh;
+  }
+
+  .collapse-toggle:hover {
+    opacity: 0.8;
+  }
+
+  /* Adjust the existing form styles */
+  .flightsListingPageSearch form {
+    border-bottom-left-radius: 0.5vh;
+    border-bottom-right-radius: 0.5vh;
+    padding: 1vh;
+  }
+}

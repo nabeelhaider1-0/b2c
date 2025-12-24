@@ -1,0 +1,145 @@
+.MyBookingsMainPage {
+    background-color: var(--secondary-color);
+    width: 100%;
+    height: auto;
+}
+
+.MyBookingsMainPageMain {
+    border-top: 0.2vw solid #e4e4e4;
+    position: relative;
+}
+
+.MyBookingsMainBGTopLeft {
+    width: 8vw !important;
+    height: auto !important;
+    position: absolute;
+    top: 16%;
+    left: 0%;
+}
+
+.MyBookingsMainBGBottomRight {
+    width: 8vw !important;
+    height: auto !important;
+    position: absolute;
+    bottom: 0;
+    right: 0%;
+}
+
+.myBookingsparentTabsHeader {
+    margin-top: 4vw !important;
+    margin-left: 7.2vw !important;
+    display: flex;
+    justify-content: space-around;
+    width: 30vw;
+    border: 0.15vw solid #D0D5DD;
+    border-radius: 0.7vw;
+}
+
+.myBookingsparentTab {
+    font-size: 1.1vw;
+    padding: 0.4vw 1vw;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: var(--secondary-colo);
+    text-align: center;
+    flex: 1;
+    color: #505050;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9vw;
+    padding-top: 0.3vw;
+    border-right: 0.15vw solid #D0D5DD;
+}
+
+.myBookingsparentTab:first-child {
+    border-top-left-radius: 0.7vw;
+    border-bottom-left-radius: 0.7vw;
+}
+
+.myBookingsparentTab:last-child {
+    border-top-right-radius: 0.7vw;
+    border-bottom-right-radius: 0.7vw;
+    border-right: none;
+}
+
+.myBookingsparentTab.active {
+    background-color: #F2F7FF;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.myBookingsDetailsTabs {
+    margin-top: 1vw;
+}
+
+.myBookingsDetailsTab {
+    padding-right: 9.5vw;
+    padding-left: 7.6vw;
+    padding-top: 2vw;
+    padding-bottom: 1vw;
+}
+
+
+/* Booking Search Filters */
+.BookingFiltersContainer {
+    width: 82.5%;
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    margin-left: 7.5%;
+    margin-top: 1.5vw;
+}
+
+.BookingFiltersContainerInput {
+    width: 70%;
+    border: 0.15vw solid #D0D5DD;
+    border-radius: 0.3vw;
+
+}
+
+.BookingFiltersContainerDateRange {
+    width: 30%;
+}
+
+.BookingFiltersContainerDateRange .datePicker-trigger {
+    width: 100% !important;
+    border: 0.15vw solid #D0D5DD;
+    padding: 0.5vw;
+}
+
+.BookingFiltersContainerDateRange .datePicker-popup {
+    left: -60%;
+}
+
+.BookingFiltersContainerInputContainerField {
+    display: flex;
+    align-items: center;
+    padding: 0.5vw 0vw;
+}
+
+.BookingFiltersContainerInputContainerField i {
+    color: var(--primary-color);
+    font-size: 1.2vw;
+    margin-left: 1vw;
+}
+
+.BookingFiltersContainerInputContainerField input {
+    width: 93%;
+    border: none;
+    outline: none;
+    margin-left: 0.8vw;
+    font-size: 1.04vw;
+}
+
+.BookingFiltersContainerDateRange {
+    display: flex;
+    align-items: center;
+}
+
+
+@media (max-width: 600px) {
+    .MyBookingsMainPageMain {
+        border-top: 0.2vh solid #e4e4e4;
+    }
+}

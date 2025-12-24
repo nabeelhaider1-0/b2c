@@ -1,0 +1,370 @@
+.guestFlowHead {
+  padding: 0vw 8vw;
+  padding-top: 3.5vw;
+  padding-bottom: 5vw;
+}
+
+.guestFlowMain {
+  position: relative;
+  border-top: 0.2vw solid #e4e4e4;
+}
+
+.guestFlowHead h4 {
+  font-size: 2.7vw;
+  font-weight: 700;
+  line-height: 3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #374150;
+}
+
+.guestFlowTabs {
+  margin-top: 4vw !important;
+}
+
+.homePageTab.active {
+  box-shadow: -0.5vw -0.5vw 2vw #00000030;
+  /* Updated to apply shadow from left and top */
+}
+
+.guestFieldsContainer {
+  display: flex;
+  gap: 1vw;
+  align-items: end;
+}
+
+.guestFlowFields {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3vw;
+  position: relative;
+}
+
+.invalidGuestMessage {
+  position: absolute;
+  bottom: -36%;
+  color: red;
+  font-size: 0.9vw;
+  font-weight: 500;
+}
+
+.guestFlowFields label {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+}
+
+.guestFlowFields label span {
+  color: red;
+}
+
+.guestFlowFields input {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  outline: none;
+  padding: 0.5vw 0.6vw;
+  border-radius: 0.4vw;
+  border: 0.15vw solid var(--lightgrey-color);
+}
+
+.invalidErrorGuest {
+  border: 0.15vw solid red !important;
+}
+
+.guestFlowFields input::placeholder {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  color: #737373;
+}
+
+.guestFlowFieldsFirst input {
+  width: 29vw;
+}
+
+.guestFlowFieldsSecond input {
+  width: 30vw;
+}
+
+.guestFieldsContainer button {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border: none;
+  padding: 0.6vw 2vw;
+  cursor: pointer;
+  border-radius: 1.5vw;
+  font-size: 1.04vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.guestFieldsContainer button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.guestPopUpPara {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 0;
+  color: #374150;
+}
+
+.guestPopUpHeading {
+  margin-bottom: 0.5vw !important;
+  margin-top: 1vw !important;
+}
+
+.modalButtonGuestsGo {
+  background-color: transparent;
+  border: none;
+  color: var(--primary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  letter-spacing: 0.20000000298023224px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 1vw;
+  border-bottom: 0.2vw solid var(--primary-color);
+}
+
+.modalButtonGoTo1 {
+  margin-bottom: 1.5vw !important;
+  margin-top: 1vw !important;
+}
+
+.modalButtonGuestsGo:hover {
+  background-color: transparent !important;
+}
+.loading-texter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.loading-spinnerr {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.search-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+  .insurancePageMain {
+    border-top: 0.2vh solid #e4e4e4;
+  }
+  .guestFlowHead h4 {
+    font-size: 2.7vh;
+    font-weight: 700;
+    line-height: 3vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #374150;
+  }
+  .guestFlowHead {
+    padding: 0vh 2vh;
+    padding-top: 3.5vh;
+    padding-bottom: 5vh;
+  }
+  .guestSearchContainer {
+    padding: 2vh 0vh !important;
+    box-shadow: none !important;
+  }
+
+  .guestFlowMain {
+    position: relative;
+    border-top: 0.2vw solid #e4e4e4;
+  }
+
+  .isuranceBGTopLeft {
+    width: 6vh !important;
+    height: auto !important;
+    position: absolute;
+    top: 13%;
+    left: 0%;
+  }
+
+  .isuranceBGBottomRight {
+    width: 9vh !important;
+    height: auto !important;
+    position: absolute;
+    top: 65%;
+    right: 0%;
+  }
+
+  .insurancePageHead {
+    height: 60vh;
+  }
+
+  .insurancePageHead img {
+    width: 18vh;
+  }
+
+  .insurancePageHead h4 {
+    font-size: 3vh;
+    margin-top: 1vh;
+    line-height: 3vh;
+    margin-bottom: 0;
+  }
+
+  .insurancePageHead p {
+    font-size: 1.4vh;
+    margin-top: 1vh;
+    margin-bottom: 0;
+  }
+
+  .insurancePageHead button {
+    padding: 0.8vh 1.5vh;
+    font-size: 1.4vh;
+    margin-top: 1vh;
+    border-radius: 1.5vh;
+  }
+  .guestFieldsContainer {
+    display: flex;
+    gap: 1vw;
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .guestFlowFields {
+    display: flex;
+    flex-direction: column;
+    gap: 1vh;
+    position: relative;
+    width: 100%;
+  }
+
+  .invalidGuestMessage {
+    position: absolute;
+    bottom: 1%;
+    color: red;
+    font-size: 1.2vh;
+    font-weight: 500;
+  }
+
+  .guestFlowFields label {
+    font-size: 1.5vh;
+    font-weight: 400;
+    line-height: 1.7vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #343434;
+  }
+
+  .guestFlowFields label span {
+    color: red;
+  }
+
+  .guestFlowFields input {
+    font-size: 1.5vh;
+    font-weight: 400;
+    line-height: 1.9vh;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    outline: none;
+    padding: 0.8vh 1vh;
+    border-radius: 0.4vh;
+    border: 0.15vh solid var(--lightgrey-color);
+    margin-bottom: 2vh;
+  }
+
+  .invalidErrorGuest {
+    border: 0.15vh solid red !important;
+  }
+
+  .guestFlowFields input::placeholder {
+    font-size: 1.5vh;
+    font-weight: 400;
+    line-height: 1.9vh;
+    color: #737373;
+  }
+
+  .guestFlowFieldsFirst input {
+    width: 100%;
+  }
+
+  .guestFlowFieldsSecond input {
+    width: 100%;
+  }
+
+  .guestFieldsContainer button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.8vh 1.5vh;
+    cursor: pointer;
+    border-radius: 2vh;
+    font-size: 1.5vh;
+    transition: all 0.3s ease-in-out;
+    width: 100%;
+    margin-top: 1h;
+  }
+
+  .guestFieldsContainer button:hover {
+    background-color: var(--primary-color-hover);
+  }
+
+  .guestPopUpPara {
+    font-size: 1.2vh;
+    font-weight: 400;
+    line-height: 1.4vh;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-bottom: 0;
+    color: #374150;
+  }
+
+  .guestPopUpHeading {
+    margin-bottom: 0.5vh !important;
+    margin-top: 1vh !important;
+  }
+  .modalButtonGuestsGo {
+    background-color: transparent;
+    border: none;
+    color: var(--primary-color);
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 1.4vh;
+    letter-spacing: 0.20000000298023224px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-bottom: 1vh;
+    border-bottom: 0.2vh solid var(--primary-color);
+  }
+
+  .modalButtonGoTo1 {
+    margin-bottom: 1.5vh !important;
+    margin-top: 1vh !important;
+  }
+}

@@ -1,0 +1,1592 @@
+.profilePage {
+  background-color: var(--secondary-color);
+  width: 100%;
+  height: auto;
+}
+
+/* Profile.css */
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+}
+
+.headernav {
+  width: 100%;
+}
+
+.profileWrapper {
+  border-top: 0.15vw solid #e4e4e4;
+  position: relative;
+}
+
+.profileBGTopLeft {
+  width: 6vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 18%;
+  left: 0%;
+}
+
+.profileBGBottomRight {
+  width: 7vw !important;
+  height: auto !important;
+  position: absolute;
+  top: 44.5%;
+  right: 0%;
+}
+
+.profile-menu {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  padding: 3vw 0vw;
+  padding-left: 6.7vw;
+  gap: 1vw;
+}
+
+.profileSidebar {
+  width: 20vw;
+  background-color: var(--secondary-color);
+  padding: 0vw 1vw;
+  padding-top: 0vw;
+  border-right: 0.15vw solid #e4e4e4;
+  min-height: 70vh;
+}
+
+.profileSidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.profileSidebar ul li {
+  padding: 0.5vw 0vw;
+  cursor: pointer;
+  color: #202020;
+  font-size: 1vw;
+  font-weight: 400;
+  line-height: 2vw;
+  text-align: left;
+  background-color: var(--secondary-color);
+  border-radius: 0.5vw;
+  border: 0.1vw solid transparent;
+  display: flex;
+  align-items: center;
+}
+
+.profileSidebar ul li i {
+  margin-left: 1vw;
+  margin-right: 0.7vw;
+  font-size: 1.4vw;
+}
+
+.profileSidebar ul li.active {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  border: 0.1vw solid var(--primary-color);
+  border-radius: 0.5vw;
+}
+
+.profileContent {
+  width: 80vw;
+  padding: 0vw 2vw;
+  transition: opacity 0.5s ease-in-out;
+  opacity: 1;
+  /* Initial opacity set to 1 */
+}
+
+.profileTabFadeIn {
+  opacity: 1;
+}
+
+.profileTabFadeOut {
+  opacity: 0;
+}
+
+/* Profile Tabs Content Screens  */
+
+/* Edit Profile Screen */
+
+.profileEditScreen h2 {
+  font-size: 2.75vw;
+  font-weight: 700;
+  line-height: 2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.profileEditForm {
+  width: 100%;
+  margin-top: 2vw;
+}
+
+.profileEditScreenfields {
+  display: flex;
+  gap: 8vw;
+}
+
+.profileEditForm label {
+  display: block;
+  font-size: 1.05vw;
+  font-weight: 400;
+  line-height: 2vw;
+  text-align: left;
+}
+
+.profileEditForm input {
+  width: 112%;
+  font-size: 1.05vw;
+  padding: 0.2vw 0.5vw;
+  margin-bottom: 1vw;
+  border-radius: 0.5vw;
+  border: 0.1vw solid var(--lightgrey-color);
+}
+
+.ReactTelNumber {
+  font-family: inter !important;
+  font-size: 1.05vw !important;
+  width: 100% !important;
+}
+
+.ReactTelNumber .form-control {
+  position: relative;
+  font-size: 1.05vw !important;
+  letter-spacing: 0.01rem;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-left: 3vw !important;
+  margin-left: 0;
+  background: var(--secondary-color);
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.5vw !important;
+  line-height: 0 !important;
+  height: 2.55vw !important;
+  width: 110% !important;
+  outline: none;
+}
+.ReactTelNumberr .form-control {
+  position: relative;
+  font-size: 1.05vw !important;
+  letter-spacing: 0.01rem;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-left: 3vw !important;
+  margin-left: 0;
+  background: var(--secondary-color);
+  border: 0.1vw solid var(--lightgrey-color);
+  border-radius: 0.5vw !important;
+  line-height: 0 !important;
+  height: 2.55vw !important;
+  width: 110% !important;
+  outline: none;
+}
+
+.ReactTelNumberr .form-control {
+  width: 100% !important;
+}
+
+.ReactTelNumberSignUp {
+  margin-bottom: 1.3vw !important;
+}
+
+.ReactTelNumberSignUp .form-control:not(.ReactTelNumberSignUp .form-control) {
+  position: relative;
+  font-size: 1.05vw !important;
+  letter-spacing: 0.01rem;
+  margin-top: 0 !important;
+  margin-bottom: 0vw !important;
+  padding-left: 3vw !important;
+  margin-left: 0;
+  background: var(--secondary-color);
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.5vw !important;
+  line-height: 0 !important;
+  height: 2.55vw !important;
+  width: 183% !important;
+  outline: none;
+}
+
+.ReactTelNumber .form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: #86b7fe;
+  outline: 0;
+  box-shadow: none !important;
+}
+
+.ReactTelNumber .flag-dropdown {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  padding: 0;
+  background-color: var(--grey-color);
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.5vw 0 0 0.5vw !important;
+}
+
+.ReactTelNumber .selected-flag {
+  outline: none;
+  position: relative;
+  width: 2.5vw !important;
+  height: 100%;
+  padding: 0 0 0 0.5vw !important;
+  border-radius: 0.1vw 0 0 0.1vw !important;
+}
+
+.ReactTelNumber .selected-flag {
+  border-radius: 0.5vw 0 0 0.5vw !important;
+}
+
+.ReactTelNumber .selected-flag .flag {
+  position: absolute;
+  top: 50%;
+  margin-top: -0.27vw !important;
+}
+
+.ReactTelNumber .flag {
+  width: 1.04vw !important;
+  height: 0.7vw !important;
+}
+
+.ReactTelNumber .selected-flag .arrow {
+  position: relative;
+  top: 50%;
+  margin-top: -0.1vw !important;
+  left: -3.6vw !important;
+  width: 0;
+  height: 0;
+  border-left: 0.2vw solid transparent !important;
+  border-right: 0.2vw solid transparent !important;
+}
+.ReactTelNumberr .form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: #86b7fe;
+  outline: 0;
+  box-shadow: none !important;
+}
+
+.ReactTelNumberr .flag-dropdown {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  padding: 0;
+  background-color: var(--grey-color);
+  border: 0.1vw solid var(--lightgrey-color) !important;
+  border-radius: 0.5vw 0 0 0.5vw !important;
+}
+.contactError .flag-dropdown {
+  border: 0.1vw solid red !important;
+  border-right: 0.1vw solid transparent !important;
+}
+
+.ReactTelNumberr .selected-flag {
+  outline: none;
+  position: relative;
+  width: 2.5vw !important;
+  height: 100%;
+  padding: 0 0 0 0.5vw !important;
+  border-radius: 0.1vw 0 0 0.1vw !important;
+}
+
+.ReactTelNumberr .selected-flag {
+  border-radius: 0.5vw 0 0 0.5vw !important;
+}
+
+.ReactTelNumberr .selected-flag .flag {
+  position: absolute;
+  top: 50%;
+  margin-top: -0.27vw !important;
+}
+
+.ReactTelNumberr .flag {
+  width: 1.04vw !important;
+  height: 0.7vw !important;
+}
+
+.ReactTelNumberr .selected-flag .arrow {
+  position: relative;
+  top: 50%;
+  margin-top: -0.1vw !important;
+  left: -3.6vw !important;
+  width: 0;
+  height: 0;
+  border-left: 0.2vw solid transparent !important;
+  border-right: 0.2vw solid transparent !important;
+}
+
+.profileEditForm button {
+  padding: 0.6vw 1.5vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 2vw;
+  border: none;
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+  margin-top: 1vw;
+}
+
+.profileEditForm button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+/* Trasaction History Profile Screen */
+.profileTransactionHistory {
+  width: 89%;
+}
+
+.profileTransactionHistory h3 {
+  font-size: 2.75vw;
+  font-weight: 700;
+  line-height: 2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.profileTransactionHistorySearchAndDate {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5vw;
+  margin-top: 2.2vw;
+}
+
+.profileTransactionHistorySearchBar {
+  position: relative;
+}
+
+.profileTransactionHistorySearchBar input {
+  width: 112%;
+  font-size: 1.05vw;
+  padding: 0.4vw 0vw;
+  padding-left: 2vw;
+  border-radius: 0.5vw;
+  border: 0.15vw solid var(--lightgrey-color);
+}
+
+.profileTransactionHistorySearchBar input::placeholder {
+  font-size: 1.05vw;
+  font-weight: 400;
+  text-align: left;
+  color: #202020;
+}
+
+.profileTransactionHistorySearchBar .fa-search {
+  position: absolute;
+  left: 0.71vw;
+  font-size: 1.05vw;
+  bottom: 28%;
+  color: #667085;
+}
+
+.profileTransactionsAllFilter button {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  background-color: transparent;
+  border-radius: 0.5vw;
+  border: 0.15vw solid var(--lightgrey-color);
+  padding: 0.49vw 1vw;
+  font-size: 1.04vw;
+  font-weight: 400;
+  color: #202020;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.profileTransactionsAllFilter button:hover {
+  background-color: #f0f0f0;
+}
+
+.profileTransactionsAllFilter button i {
+  font-size: 1vw;
+  color: #667085;
+}
+
+.transactionFiltersModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.transactionFiltersModalContent {
+  background: white;
+  padding: 1.5vw;
+  border-radius: 0.6vw;
+  width: 23vw;
+  position: relative;
+}
+
+.crossFilterButton i {
+  border-radius: 50%;
+  padding: 0.45vw 0.6vw;
+  font-size: 1vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  cursor: pointer;
+  position: absolute;
+  left: 96%;
+  top: -2.2% !important;
+  transition: all 0.5s ease-in-out;
+}
+
+.crossFilterButton i:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.transactionFiltersHeading h3 {
+  text-align: center;
+  font-size: 1.3vw;
+  font-weight: 600;
+  line-height: 1.7vw;
+  color: var(--primary-color-dark);
+  margin-bottom: 0;
+}
+
+.trasactionFilterBorder {
+  border-bottom: 0.15vw solid var(--lightgrey-color);
+  margin-top: 0.5vw;
+  margin-bottom: 1vw;
+}
+
+.trasactionFilterBorder1 {
+  border-bottom: 0.15vw solid var(--lightgrey-color);
+  margin-top: 1vw;
+  margin-bottom: 1vw;
+}
+
+.trasactionFilterChecks h4 {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+  margin-bottom: 0;
+}
+
+.trasactionFilterCheckerLabeler {
+  display: flex;
+  align-items: center;
+  gap: 0.3vw;
+  margin-top: 0.5vw;
+}
+
+.trasactionFilterCheckerLabeler input {
+  position: relative;
+  width: 0.95vw;
+  height: 0.95vw;
+  accent-color: var(--primary-color-dark);
+  border-radius: 0.3vw;
+  border: 0.12vw solid #b8b8b8;
+  cursor: pointer;
+  outline: none;
+}
+
+.trasactionFilterCheckerLabeler label {
+  font-size: 0.95vw;
+  font-weight: 400;
+  line-height: 1.2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.trasactionFilterCheckerDater {
+  margin-bottom: 2vw;
+}
+
+.trasactionFilterCheckerDater h4 {
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+  margin-bottom: 1vw;
+}
+
+.dateLabel {
+  display: block;
+  margin-bottom: 1.5vw;
+}
+
+.dateInputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 0.5vw;
+  border: 1px solid #ccc;
+  border-radius: 0.4vw;
+  padding-left: 0.3vw;
+  /* Add margin for spacing */
+}
+
+.dateInputContainer i {
+  margin-right: 0.5vw;
+  /* Space between icon and label */
+}
+
+.datePickerInput {
+  width: 100%;
+  padding: 0.5vw;
+
+  border-radius: 4px;
+  font-size: 1vw;
+}
+
+.dateIcon {
+  color: #343434;
+  font-size: 1.2vw;
+  pointer-events: none;
+}
+
+.transactionFilterButtons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2vw;
+}
+
+.transactionFilterButtons button {
+  padding: 0.3vw 1.7vw;
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 2vw;
+  border: 0.15vw solid var(--primary-color);
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.transactionFilterButtonsReset {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.transactionFilterButtonsShowResult {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+.profiletransactionList {
+  width: 100%;
+  border: 0.15vw solid var(--lightgrey-color);
+  border-radius: 0.7vw;
+  overflow: hidden;
+  padding: 0vw 1.7vw;
+  padding-top: 1vw;
+  padding-bottom: 0.5vw;
+}
+
+.profiletransactionListHeader {
+  display: flex;
+  font-size: 1.3vw;
+  font-weight: 600;
+  line-height: 1.5vw;
+  color: #343434;
+  padding-bottom: 1vw;
+  text-align: left;
+}
+
+.profiletransactionListHeader > div {
+  flex: none;
+}
+
+/* ID */
+.profiletransactionListHeader > div:nth-child(1) {
+  width: 10%;
+}
+
+/* Date */
+
+.profiletransactionListHeader > div:nth-child(2) {
+  width: 14%;
+}
+
+/* Amount */
+.profiletransactionListHeader > div:nth-child(3) {
+  width: 10%;
+}
+
+/* Used For */
+.profiletransactionListHeader > div:nth-child(4) {
+  width: 15%;
+}
+
+/* Method */
+.profiletransactionListHeader > div:nth-child(5) {
+  width: 12%;
+}
+
+/* Name/ID */
+.profiletransactionListHeader > div:nth-child(6) {
+  width: 28%;
+}
+
+/* Status */
+
+.profiletransactionListHeader > div:nth-child(7) {
+  width: 8%;
+}
+
+.profiletransactionListItem {
+  display: flex;
+  border-top: 0.15vw solid var(--lightgrey-color);
+  padding: 0.3vw 0vw;
+}
+
+.profiletransactionListItem > div {
+  flex: none;
+  padding: 0.3vw 0vw;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  text-align: left;
+}
+
+/* ID */
+.profiletransactionListItem > div:nth-child(1) {
+  width: 10%;
+}
+
+/* Date */
+
+.profiletransactionListItem > div:nth-child(2) {
+  width: 14%;
+}
+
+/* Amount */
+.profiletransactionListItem > div:nth-child(3) {
+  width: 10%;
+}
+
+/* Used For */
+
+.profiletransactionListItem > div:nth-child(4) {
+  width: 15%;
+}
+
+/* Method */
+
+.profiletransactionListItem > div:nth-child(5) {
+  width: 12%;
+}
+
+/* Name/ID */
+.profiletransactionListItem > div:nth-child(6) {
+  width: 28%;
+}
+
+/* Status */
+.profiletransactionListItem > div:nth-child(7) {
+  width: auto;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+  margin-top: 0.5vw;
+}
+
+.profiletransactionListItemsmall {
+  font-size: 0.9vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  color: #343434;
+}
+
+.status-received {
+  color: #0d9d3e;
+  font-weight: 500 !important;
+  border: 0.15vw solid #0d9d3e;
+  background-color: #f2ffe4;
+  border-radius: 0.4vw;
+  padding: 0.5vw !important;
+}
+
+.status-declined {
+  color: #d61639;
+  font-weight: 500 !important;
+  border: 0.15vw solid #d61639;
+  border-radius: 0.4vw;
+  background-color: #fff3f9;
+  padding: 0.5vw !important;
+}
+
+.payment-method-icon {
+  width: 45%;
+  margin-left: 5%;
+  height: auto;
+}
+
+/* Profile Change Password Screen */
+
+.profileChangePasswordScreen h2 {
+  font-size: 2.75vw;
+  font-weight: 700;
+  line-height: 2vw;
+  text-align: left;
+  color: #343434;
+}
+
+.profileChangePasswordForm {
+  width: 45%;
+  margin-top: 2vw;
+}
+
+.profileChangePasswordForm label {
+  display: block;
+  font-size: 1.05vw;
+  font-weight: 400;
+  line-height: 2vw;
+  text-align: left;
+}
+
+.profileChangePasswordForm input {
+  width: 100%;
+  padding: 0.2vw 0.5vw;
+  margin-bottom: 1.4vw;
+  border-radius: 0.5vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  outline: none;
+}
+
+.errorInputer {
+  border: 0.1vw solid red !important;
+}
+
+.changePasswordError {
+  font-size: 0.7vw !important;
+  line-height: 1vw !important;
+  color: red !important;
+  position: absolute;
+  bottom: -0.8vw;
+}
+
+.changePasswordSuccess {
+  font-size: 0.7vw !important;
+  line-height: 1vw !important;
+  color: green !important;
+  position: absolute;
+  bottom: -0.8vw;
+}
+
+.profileChangePasswordForm button {
+  padding: 0.6vw 1.5vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 2vw;
+  border: none;
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+  margin-top: 1vw;
+}
+
+.profileChangePasswordForm button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.changePasswordContainer {
+  position: relative;
+}
+
+.changePasswordEyeIcon {
+  position: absolute;
+  right: 1vw;
+  top: 34%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #6a6a6a;
+  font-weight: 400;
+  font-size: 1.5vw;
+}
+
+/* Profile Logout Screen */
+
+.profileLogoutModalContent {
+  border-radius: 1vw !important;
+  margin-top: 45% !important;
+  width: 89% !important;
+}
+
+.profileLogoutModalContent1 {
+  border-radius: 1vw !important;
+  margin-top: 45% !important;
+  width: 45vw !important;
+}
+
+.profileLogoutModalHeader {
+  padding: 0vw 1vw !important;
+  padding-top: 1vw !important;
+  border-bottom: none !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+}
+
+.profileLogoutModalHeader i {
+  font-size: 1.2vw;
+  color: #979797;
+}
+
+.profileLogoutModalBorder {
+  border: 0.1vw solid var(--lightgrey-color);
+}
+
+.profileLogoutModalBody {
+  padding: 0vw 3vw !important;
+  padding-bottom: 0vw !important;
+}
+
+.profileLogoutModalBody1 {
+  padding: 0vw 3vw !important;
+  padding-bottom: 0vw !important;
+}
+
+.profileLogoutModaltitle {
+  color: var(--primary-color-dark);
+  font-size: 1.3vw;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.5vw;
+}
+
+.profileLogoutModal {
+  margin-top: 1vw;
+}
+
+.logoutConfirmationDiv {
+  padding: 2vw 3vw;
+}
+
+.logoutConfirmationDiv1 {
+  padding: 2vw 0vw;
+}
+
+.logoutConfirmationDiv p {
+  text-align: center;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  text-align: left;
+}
+
+.yesNoDiv {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.yesNoDel {
+  justify-content: center;
+  gap: 3vw;
+}
+
+.yesNoDiv button {
+  padding: 0.6vw 2vw;
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 2vw;
+  border: 0.15vw solid var(--primary-color);
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.yesNoDiv .noButton {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+}
+
+.yesNoDiv .noButton:hover {
+  background-color: white;
+  color: var(--primary-color-hover);
+  border: 0.15vw solid var(--primary-color-hover);
+}
+
+.yesNoDiv .yesButton {
+  background-color: white;
+  color: var(--primary-color);
+}
+
+.yesNoDiv .yesButton:hover {
+  background-color: var(--primary-color-hover);
+  color: var(--secondary-color);
+  border: 0.15vw solid var(--primary-color-hover);
+}
+
+.password-erroror,
+.password-successer {
+  font-size: 1.04vw;
+  margin-top: 1vw;
+  margin-bottom: 0;
+  opacity: 0;
+  transform: translateY(-1vw);
+  animation: messageSlideIn 0.3s ease forwards;
+}
+
+.password-erroror {
+  color: #ff0000;
+}
+
+.password-successer {
+  color: #28a745;
+}
+
+.confirmation-popup {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-40%, -50%);
+  background-color: white;
+  border-radius: 1vw;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 1.5vw;
+  z-index: 1000;
+  width: 37vw;
+}
+
+.cancelButtonCross {
+  border-radius: 50%;
+  padding: 0.45vw 0.6vw;
+  font-size: 1vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  cursor: pointer;
+  position: absolute;
+  left: 96%;
+  top: -2% !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.cancelButtonCross:hover {
+  background-color: var(--primary-color-hover);
+}
+
+.cancelButtonCross {
+  border-radius: 50%;
+  padding: 0.45vw 0.6vw;
+  font-size: 1vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  cursor: pointer;
+  position: absolute;
+  left: 97%;
+  top: -2% !important;
+}
+
+.confirmation-popup h2 {
+  color: var(--primary-color-dark);
+  font-size: 1.3vw;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 0.5vw;
+  margin-bottom: 0;
+}
+
+.profileConfirmModalBorder {
+  border: 0.1vw solid var(--lightgrey-color);
+  margin-top: 0.6vw;
+  margin-bottom: 1vw;
+}
+
+.confirmation-popup p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.6vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 1vw;
+  margin-top: 1vw;
+}
+
+.delPasswordContainer {
+  position: relative;
+}
+
+.delPasswordContainer label {
+  font-size: 1vw;
+  font-weight: 400;
+  line-height: 2vw;
+  word-wrap: break-word;
+}
+
+.passwordEyeContainer {
+  display: flex;
+  align-items: center;
+}
+
+.passwordEyeContainer input {
+  width: 100%;
+  padding: 0.5vw;
+  /* margin-bottom: 1vw; */
+  border: 0.1vw solid #ccc;
+  border-radius: 0.5vw;
+  font-size: 1vw;
+  padding-right: 2.5vw;
+  outline: none;
+}
+
+.passwordEyeContainer .eye-icon {
+  position: absolute;
+  right: 2%;
+  top: 35%;
+  cursor: pointer;
+  font-size: 1.2vw;
+  color: #aaa;
+}
+.deleteEyeicon {
+  top: 50% !important;
+}
+
+.delPasswordContainer input::placeholder {
+  font-size: 1vw;
+}
+
+.WhyLeaveEscapra h5 {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 1.3vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #0c0c0c;
+  margin-bottom: 0;
+  margin-top: 1.5vw;
+}
+
+.WhyLeaveEscapra p {
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #343434;
+  margin-top: 0.4vw;
+  margin-bottom: 0.4vw;
+}
+
+.confirmation-popup button {
+  margin-right: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.confirmation-popup button:hover {
+  background-color: #f0f0f0;
+}
+
+.reasonsChecks {
+  display: flex;
+  flex-direction: column;
+  gap: 1vw;
+  margin-top: 1vw;
+}
+
+.reasonLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  font-family: Inter;
+  font-size: 1.04vw;
+  font-weight: 400;
+  line-height: 1.4vw;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+.reasonInput {
+  width: 1.1vw;
+  height: 1.1vw;
+  accent-color: var(--primary-color-light);
+}
+
+.deleteUserButtoner {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 1.4vw;
+  border-radius: 1.2vw !important;
+  width: 100%;
+  margin-top: 2.2vw !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.deleteUserButtoner:hover {
+  background-color: var(--primary-color-hover) !important;
+}
+
+.reasonsChecksWrapper {
+  position: relative;
+}
+
+.delUserDelete {
+  position: absolute;
+  color: red;
+  font-size: 0.8vw !important;
+  font-weight: 500 !important;
+  bottom: -26%;
+}
+
+.delUserPass {
+  position: absolute;
+  color: red;
+  font-size: 0.7vw !important;
+  font-weight: 400 !important;
+  bottom: -54%;
+}
+.delUserPass {
+  position: absolute;
+  color: red;
+  font-size: 0.7vw !important;
+  font-weight: 400 !important;
+  bottom: -54%;
+}
+
+.signUpplaceholder.errorInput {
+  border: 1px solid red;
+}
+
+@keyframes messageSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Add fade-out animation for when messages are removed */
+.password-erroror.fade-out,
+.password-successer.fade-out {
+  animation: messageSlideOut 0.3s ease forwards;
+}
+
+@keyframes messageSlideOut {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-1vw);
+  }
+}
+
+/* Saved Cards  */
+.profileSavedCardsContainer {
+  width: 100%;
+  padding: 0vw;
+  margin-top: 2vw;
+  display: flex;
+  gap: 4%;
+}
+
+.savedCardBlue {
+  background: linear-gradient(180deg, #6470d6 0%, #7b51b5 100%);
+  width: 48%;
+  padding: 1vw;
+  border-radius: 0.7vw;
+}
+
+.savedCardOrange {
+  background: linear-gradient(180deg, #fc7b43 0%, #ff455e 100%);
+  width: 48%;
+  padding: 1vw;
+  border-radius: 0.7vw;
+}
+
+.chipVisa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5vw;
+}
+
+.chipVisa img {
+  width: 3vw;
+  height: auto;
+}
+
+.savedCardNumber {
+  font-weight: 700;
+  font-size: 1.2vw;
+  line-height: 1.5vw;
+  margin-top: 1vw;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: var(--secondary-color);
+}
+
+.savedCardName {
+  font-weight: 600;
+  font-size: 1vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  margin-top: 1vw;
+  vertical-align: middle;
+  color: var(--secondary-color);
+}
+
+.savedCardValditiyMain {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1vw;
+}
+
+.savedCardValidity h3 {
+  font-weight: 500;
+  font-size: 0.95vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+  margin-bottom: 0;
+  color: var(--secondary-color);
+}
+
+.savedCardValidity p {
+  font-weight: 600;
+  font-size: 1vw;
+  line-height: 1.4vw;
+  letter-spacing: 0%;
+  margin-top: 0.2vw;
+  vertical-align: middle;
+  margin-bottom: 0.4vw;
+  color: var(--secondary-color);
+}
+
+.savedCardValidityDelete i {
+  font-size: 1.5vw;
+  color: var(--secondary-color);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.profileAddCardMain button {
+  padding: 0.6vw 1.5vw;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-size: 1.04vw;
+  font-weight: 600;
+  line-height: 2vw;
+  border: none;
+  border-radius: 1.5vw;
+  transition: all 0.3s ease-in-out;
+  margin-top: 2vw;
+}
+
+.profileAddCardMain button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+@media (max-width: 600px) {
+  .profilePage {
+    background-color: #f2f7ff;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Profile.css */
+  .profile-page {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+
+  .headernav {
+    width: 100%;
+  }
+
+  .profile-menu {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    padding: 4vh 0vh;
+    padding-left: 1vh;
+    gap: 1vh;
+  }
+
+  .profileSidebar {
+    width: 38vw;
+    background-color: #f2f7ff;
+    padding: 1.5vh 1vh;
+    border-radius: 0.7vh;
+  }
+
+  .profileSidebar ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  .profileSidebar ul li {
+    padding: 0.5vh 0vh;
+    cursor: pointer;
+    color: #202020;
+    font-size: 1vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+    background-color: white;
+    margin-bottom: 1vh;
+    border-radius: 0.5vh;
+    border: 0.1vw solid #eeeeee;
+    display: flex;
+    align-items: center;
+  }
+
+  .profileSidebar ul li i {
+    margin-left: 1vh;
+    margin-right: 0.7vh;
+    font-size: 1.2vh;
+  }
+
+  .profileSidebar ul li.active {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 0.1vh solid var(--primary-color);
+    border-radius: 0.5vh;
+  }
+
+  .profileContent {
+    width: 80vw;
+    padding: 0vh 2vh;
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+    /* Initial opacity set to 1 */
+  }
+
+  .profileTabFadeIn {
+    opacity: 1;
+  }
+
+  .profileTabFadeOut {
+    opacity: 0;
+  }
+
+  .profileEditScreen h2 {
+    font-size: 1.6vh;
+    font-weight: 600;
+    line-height: 2vh;
+    letter-spacing: -0.02em;
+    text-align: left;
+    color: #343434;
+  }
+
+  .profileEditScreen p {
+    font-size: 1.1vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+    color: #737373;
+  }
+
+  .profileEditForm {
+    width: 100%;
+  }
+
+  .profileImageUpload {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .profileImage {
+    width: 7vh;
+    height: 7vh;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 2vh;
+  }
+
+  .profileImageUploadLabel {
+    position: absolute;
+    bottom: 23%;
+    left: 56%;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    width: 2vh;
+    height: 2vh;
+    cursor: pointer;
+    border: 0.1vh solid var(--lightgrey-color);
+    color: var(--secondary-color);
+    text-align: center !important;
+  }
+
+  .fileInput {
+    display: none;
+  }
+
+  .profileEditForm label {
+    display: block;
+    font-size: 1.05vh;
+    font-weight: 400;
+    line-height: 2vh;
+    text-align: left;
+  }
+
+  .profileEditForm input {
+    width: 100%;
+    padding: 0.4vw 0.5vw;
+    margin-bottom: 1vw;
+    border-radius: 0.5vw;
+    border: 0.1vw solid var(--lightgrey-color);
+  }
+
+  .profileEditForm button {
+    width: 100%;
+    padding: 0.6vh 0.6vh;
+    background-color: var(--primary-color-dark);
+    color: var(--secondary-color);
+    font-size: 1.1vh;
+    font-weight: 600;
+    line-height: 2vh;
+    border: none;
+    border-radius: 0.5vh;
+    transition: all 0.3s ease-in-out;
+    margin-top: 0.5vh;
+  }
+
+  .profileEditForm button:hover {
+    background-color: #142c47;
+  }
+
+  .ReactTelNumber {
+    font-family: inter !important;
+    font-size: 1.05vh !important;
+    width: 100% !important;
+  }
+
+  .ReactTelNumber .form-control {
+    position: relative;
+    font-size: 1.5vh !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-left: 5vh !important;
+    margin-left: 0;
+    background: var(--secondary-color);
+    border: 0.1vh solid var(--lightgrey-color) !important;
+    border-radius: 0.5vw !important;
+    line-height: 0 !important;
+    height: 3.5vh !important;
+    width: 100% !important;
+    outline: none;
+  }
+
+  .ReactTelNumber .flag-dropdown {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    padding: 0;
+    background-color: var(--grey-color);
+    border: 0.1vh solid var(--lightgrey-color) !important;
+    border-radius: 0.1vh 0 0 0.1vh !important;
+  }
+
+  .ReactTelNumber .selected-flag {
+    outline: none;
+    position: relative;
+    width: 4vh !important;
+    height: 100%;
+    padding: 0 0 0 0.7vh !important;
+    border-radius: 0.1vh 0 0 0.1vh !important;
+  }
+
+  .ReactTelNumber .selected-flag .flag {
+    position: absolute;
+    top: 50%;
+    margin-top: -0.7vh !important;
+  }
+
+  .ReactTelNumber .flag {
+    width: 2vh !important;
+    height: 1.4vh !important;
+  }
+
+  .ReactTelNumber .selected-flag .arrow {
+    position: relative;
+    top: 50%;
+    margin-top: -0.2vh !important;
+    left: 2.4vh !important;
+    width: 0;
+    height: 0;
+    border-left: 0.3vh solid transparent !important;
+    border-right: 0.3vh solid transparent !important;
+  }
+}
+.customModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.customModalContent {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.delete-account-form {
+  max-width: 500px; /* or whatever width you want */
+  margin: auto; /* centers horizontally */
+  background: #fff; /* optional */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Ensure parent takes full height and centers child */
+.deleteAccountWrapper {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  min-height: 100vh; /* full screen height */
+}
+
+.deleteUserButtoner {
+  display: inline-block; /* shrink to content */
+  margin: 20px auto 0 auto; /* top margin + center horizontally */
+  padding: 10px 20px;
+  border-radius: 6px; /* your button color */
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  text-align: center;
+}
+.ReactTelNumberSignUp .form-control {
+  width: 100% !important;
+}

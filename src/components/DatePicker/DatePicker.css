@@ -1,0 +1,402 @@
+.MainPickerDate {
+  height: 100%;
+  width: 100%;
+  padding: 6vw 24.5vw;
+}
+
+.oneWayTripPicker .datePicker-trigger {
+  width: 20.3vw;
+}
+.hotelsearchFormDaterPicker .datePicker-trigger {
+  width: 23vw;
+}
+
+.picker-section h2 {
+  margin-bottom: 0.5vw;
+  color: #fff;
+  font-size: 2vw;
+}
+
+.datePicker {
+  position: relative;
+  width: 100%;
+}
+
+.datePicker-trigger {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  padding: 0.44vw 1vw;
+  border: 0.1vw solid var(--lightgrey-color);
+  border-radius: 0.3vw;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  background: white;
+  width: 30vw;
+}
+
+.dateRangeArrow {
+  font-size: 1vw;
+  margin-left: 1vw;
+  margin-right: 1vw;
+}
+
+.datePicker-text {
+  font-size: 0.95vw;
+  color: #374151;
+  font-weight: 500;
+  min-width: 200px;
+}
+
+.iconer {
+  width: 1.5vw;
+  height: 1.5vw;
+  color: var(--primary-color);
+}
+
+.datePicker-popup {
+  position: absolute;
+  top: calc(100% + 0.4vw);
+  left: -10%;
+  background: white;
+  border-radius: 1vw;
+  box-shadow: 0 0.2vw 1vw rgba(0, 0, 0, 0.3);
+  border: 1px solid rgb(195, 194, 194);
+  z-index: 50;
+  width: 45vw;
+}
+
+.datePicker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0vw 1vw;
+  position: absolute;
+  width: 100%;
+  top: 6%;
+}
+
+.nav-button {
+  color: #343434;
+  border: none;
+  font-size: 1.04vw;
+  background: transparent;
+  cursor: pointer;
+  margin-top: -0.2vw;
+  transition: all 0.2s;
+}
+
+.calendars-container {
+  display: flex;
+  /* border-right: 0.15vw solid #e5e7eb; */
+}
+
+.calendar {
+  padding: 1.04vw;
+  padding-bottom: 0;
+  width: 100%;
+  border-right: none;
+}
+
+.calendar:last-child {
+  border-right: none;
+}
+
+.calendar-month {
+  font-size: 1.2vw;
+  font-weight: 600;
+  line-height: 2.5vw;
+  color: var(--primary-color-dark);
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin-bottom: 1vw;
+  border-bottom: 0.1vw solid #bdbdbd;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.4vw;
+}
+
+.weekday {
+  text-align: center;
+  font-size: 0.9vw;
+  font-weight: 500;
+  color: #343434;
+  margin-bottom: 0.8vw;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.calendar-day {
+  position: relative;
+  text-align: center;
+  font-size: 0.95vw;
+  padding: 0.5vw;
+  cursor: pointer;
+  color: #374151;
+  border-radius: 0.4vw;
+  transition: all 0.2s;
+}
+
+.calendar-day:hover:not(.selected):not(.in-range) {
+  background: #f3f4f6;
+}
+
+.calendar-day.selected {
+  color: white;
+  background: var(--primary-color);
+}
+
+.calendar-day.in-range {
+  background: var(--primary-color-muted);
+  color: #343434;
+}
+
+.calendar-day.range-start {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.calendar-day.range-end {
+  background-color: var(--primary-color);
+  color: white;
+}
+/* Highlight unselected visible dates */
+.calendar-day.current-view {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.calendar-day.disabled {
+  color: #00000066;
+}
+
+/* Empty placeholders for days outside the current month */
+.calendar-day.empty {
+  visibility: hidden;
+}
+
+.datePicker-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.9vw;
+  border-top: 0.15vw solid #eeeeee;
+  padding-top: 0.5vw;
+  margin-top: 1vw;
+}
+
+.done-button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 1.3vw;
+  padding: 0.5vw 2vw;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.04vw;
+  transition: all 0.3s ease-in-out;
+}
+
+.done-button:hover {
+  background-color: var(--primary-color-hover);
+}
+
+@media (max-width: 600px) {
+  .MainPickerDate {
+    height: 100%;
+    width: 100%;
+    padding: 6vh 24.5vh;
+  }
+
+  .oneWayTripPicker .datePicker-trigger {
+    width: 83vw;
+  }
+
+  .picker-section h2 {
+    margin-bottom: 0.5vh;
+    color: #fff;
+    font-size: 2vh;
+  }
+
+  .datePicker {
+    position: relative;
+    width: 100%;
+  }
+  .hotelsearchFormDaterPicker .datePicker-trigger {
+    width: 23vw;
+  }
+
+  .datePicker-trigger {
+    display: flex;
+    align-items: center;
+    gap: 1vh;
+    padding: 1.14vh 1vh;
+    border: 0.06vh solid var(--lightgrey-color);
+    border-radius: 0.3vh;
+    cursor: pointer;
+    transition: border-color 0.2s;
+    background: white;
+    width: 38.2vh !important;
+  }
+
+  .dateRangeArrow {
+    font-size: 1vh;
+    margin-left: 1vh;
+    margin-right: 1vh;
+  }
+
+  .datePicker-text {
+    font-size: 0.95vh;
+    color: #374151;
+    font-weight: 500;
+    min-width: 200px;
+  }
+
+  .iconer {
+    width: 1.5vh;
+    height: 1.5vh;
+  }
+
+  .datePicker-popup {
+    position: absolute;
+    top: calc(100% + 0.4vh);
+    left: 15%;
+    background: white;
+    border-radius: 1vh;
+    box-shadow: 0 0.2vh 1vh rgba(0, 0, 0, 0.3);
+    border: 1px solid rgb(195, 194, 194);
+    z-index: 11150;
+    width: 69%;
+    overflow: hidden;
+  }
+
+  .datePicker-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vh 1vh;
+    position: absolute;
+    width: 100%;
+    top: 4%;
+  }
+
+  .classNamehotelLocationer {
+    width: 108% !important;
+  }
+
+  .nav-button {
+    color: #343434;
+    border: none;
+    font-size: 1.04vh;
+    background: transparent;
+    cursor: pointer;
+    margin-top: 0.2vh;
+    transition: all 0.2s;
+  }
+
+  .calendars-container {
+    display: flex;
+    /* border-right: 0.15vh solid #e5e7eb; */
+  }
+
+  .calendar {
+    padding: 1.04vh;
+    padding-bottom: 0;
+    width: 100%;
+    border-right: none;
+  }
+
+  .calendar:last-child {
+    border-right: none;
+  }
+
+  .calendar-month {
+    font-size: 1.2vh;
+    font-weight: 600;
+    line-height: 2.5vh;
+    color: var(--primary-color-dark);
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    margin-bottom: 1vh;
+    border-bottom: 0.15vh solid #bdbdbd;
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.4vh;
+  }
+
+  .weekday {
+    text-align: center;
+    font-size: 0.9vh;
+    font-weight: 500;
+    color: #343434;
+    margin-bottom: 0.8vh;
+    letter-spacing: 0.03em;
+  }
+
+  .calendar-day {
+    position: relative;
+    text-align: center;
+    font-size: 0.95vh;
+    padding: 8px;
+    cursor: pointer;
+    color: #374151;
+    border-radius: 4px;
+    transition: all 0.2s;
+  }
+
+  .calendar-day:hover:not(.selected):not(.in-range) {
+    background: #f3f4f6;
+  }
+
+  .calendar-day.selected {
+    color: white;
+  }
+
+  .calendar-day.range-start {
+    color: white;
+  }
+
+  .calendar-day.range-end {
+    color: white;
+  }
+
+  .calendar-day.disabled {
+    color: #00000066;
+  }
+
+  /* Empty placeholders for days outside the current month (mobile) */
+  .calendar-day.empty {
+    visibility: hidden;
+  }
+
+  .datePicker-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px;
+    border-top: 0.15vh solid #eeeeee;
+    padding-top: 0.5vh;
+    margin-top: 1vh;
+  }
+
+  .done-button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 1.3vh;
+    padding: 0.7vh 1.8vh;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.04vh;
+  }
+
+  .done-button:hover {
+    background-color: var(--primary-color-hover);
+  }
+}
